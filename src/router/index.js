@@ -49,6 +49,8 @@ const router = createRouter({
     { path: '/ogg', name: 'ogg', component: () => import('../views/OggScheduleView.vue'), meta: { seoKey: 'ogg', section: 'security' } },
     { path: '/ogg/:slug', name: 'ogg-lesson', component: () => import('../views/OggLessonView.vue'), meta: { seoKey: 'ogg', section: 'security' } },
 
+    { path: '/kpss', name: 'kpss', component: () => import('../views/KpssView.vue'), meta: { seoKey: 'kpss', section: 'lab', noindex: true } },
+
     { path: '/:pathMatch(.*)*', name: 'not-found', component: () => import('../views/NotFoundView.vue'), meta: { seoKey: 'notFound', section: 'studio', noindex: true } },
   ],
 })
