@@ -1,7 +1,11 @@
 <script setup>
 import { computed, ref, watch } from 'vue'
+import { useRoute } from 'vue-router'
+import KpssGeographyIndex from '../components/KpssGeographyIndex.vue'
 import { archive, guide, observed, subjects, mapPoints } from '../data/kpss.js'
-const current=ref('turkce')
+const route=useRoute()
+const current=ref(subjects.some(s=>s.id===route.query.subject)?route.query.subject:'turkce')
+const geoMode=ref('index')
 const search=ref('')
 const selected=ref(1)
 const layer=ref('uc')
@@ -36,8 +40,12 @@ const coastal=[[26.8,38.7],[27.5,37.1],[29.7,36.5],[31,37.0],[33,36.6],[35.2,37.
   </nav>
   <p class="kpss-caption">Soru sayıları dersler için yaklaşık çalışma hedefidir. ÖSYM soruları kaynak bağlantılarında; buradaki alıştırmalar özgündür.</p>
   <template v-if="subject">
-   <div class="kpss-subhead"><h2>{{subject.title}}</h2><label>Konu ara <input v-model="search" placeholder="Örn. fiilimsi"></label></div>
-   <article v-if="current==='cografya'" class="kpss-card">
+   <div class="kpss-subhead"><h2>{{subject.title}}</h2><label v-if="current!=='cografya' || geoMode==='practice'">Konu ara <input v-model="search" placeholder="Konu adı"></label></div>
+   <nav v-if="current==='cografya'" class="kpss-tabs" aria-label="Coğrafya çalışma biçimi">
+    <button v-for="m in [['index','Konu indeksi'],['map','Harita'],['practice','Örnek sorular']]" :key="m[0]" type="button" :aria-pressed="geoMode===m[0]" :class="{active:geoMode===m[0]}" @click="geoMode=m[0];search=''">{{m[1]}}</button>
+   </nav>
+   <KpssGeographyIndex v-if="current==='cografya' && geoMode==='index'" />
+   <article v-if="current==='cografya' && geoMode==='map'" class="kpss-card">
     <h3>Türkiye • temsili harita</h3><div class="kpss-tabs">
      <button type="button" :aria-pressed="layer==='uc'" :class="{active:layer==='uc'}" @click="changeLayer('uc')">Uç noktalar</button>
      <button type="button" :aria-pressed="layer==='iklim'" :class="{active:layer==='iklim'}" @click="changeLayer('iklim')">Yaz kuraklığı</button>
@@ -53,6 +61,7 @@ const coastal=[[26.8,38.7],[27.5,37.1],[29.7,36.5],[31,37.0],[33,36.6],[35.2,37.
     <div class="kpss-tabs"><button v-for="p in points" :key="p.id" type="button" :class="{active:p.id===point?.id}" :aria-pressed="p.id===point?.id" @click="selected=p.id">{{p.id}} · {{p.name}}</button></div>
     <p v-if="point"><strong>{{point.name}}:</strong> {{point.note}}</p><small>Konumlar, sınırlar ve tarama temsili olup ölçekli veya resmî harita değildir.</small>
    </article>
+   <template v-if="current!=='cografya' || geoMode==='practice'">
    <p v-if="!topics.length">Aramanla eşleşen konu yok.</p>
    <article v-for="t in topics" :key="t.id" class="kpss-card">
     <div class="kpss-subhead"><h3>{{t.title}}</h3><button type="button" :aria-pressed="completed.includes(t.id)" @click="toggle(t.id)">{{completed.includes(t.id)?'✓ Çalışıldı':'Çalışıldı olarak işaretle'}}</button></div>
@@ -60,6 +69,7 @@ const coastal=[[26.8,38.7],[27.5,37.1],[29.7,36.5],[31,37.0],[33,36.6],[35.2,37.
     <p v-if="sources(t).length" class="kpss-evidence"><span>Doğrulanmış çıkmış soru referansı: </span><a v-for="o in sources(t)" :key="o.number" :href="o.url" target="_blank" rel="noopener noreferrer">{{o.year}} · {{o.test}} {{o.number}} ↗</a></p>
     <div v-if="t.question" class="kpss-quiz"><small>ÖZGÜN ALIŞTIRMA</small><p>{{t.question}}</p><div class="kpss-options"><button v-for="(option,i) in t.options" :key="i" type="button" :class="{correct:answers[t.id]!==undefined&&i===t.answer,wrong:answers[t.id]===i&&i!==t.answer}" :aria-pressed="answers[t.id]===i" @click="choose(t,i)">{{'ABCDE'[i]}} · {{option}}</button></div><p v-if="answers[t.id]!==undefined" aria-live="polite"><strong>{{answers[t.id]===t.answer?'Doğru.':'Doğru cevap: '+ 'ABCDE'[t.answer]+'.'}}</strong> {{t.reason}}</p></div>
    </article>
+   </template>
   </template>
   <template v-else>
    <h2>Resmî kaynak arşivi</h2><p>10 sınav yılı. Kaynak bulunması, bütün soruların incelendiği anlamına gelmez. 2024 kitapçığında 7 soru referansı doğrulandı. ÖSYM’nin kamuya açık kitapçıkları kısmi yayımlardır.</p>
