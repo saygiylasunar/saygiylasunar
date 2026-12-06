@@ -7,7 +7,7 @@ import KpssGeographyIndex from '../components/KpssGeographyIndex.vue'
 import { archive, guide, observed, subjects, mapPoints } from '../data/kpss.js'
 const route=useRoute()
 const current=ref(subjects.some(s=>s.id===route.query.subject)?route.query.subject:'turkce')
-const geoMode=ref('index')
+const geoMode=ref(current.value==='cografya' && route.query.mode==='map'?'map':'index')
 const selected=ref(1)
 const layer=ref('uc')
 let savedPalette='atlas'
@@ -69,7 +69,7 @@ const coastal=[[26.8,38.7],[27.5,37.1],[29.7,36.5],[31,37.0],[33,36.6],[35.2,37.
    </template>
   </template>
   <template v-else>
-   <h2>Resmî kaynak arşivi</h2><p>10 sınav yılı. Kaynak bulunması, bütün soruların incelendiği anlamına gelmez. 2024 ve 2025 kitapçıklarından tek tek kontrol edilen konu referansları ayrı listelenmiştir. ÖSYM’nin kamuya açık kitapçıkları kısmi yayımlardır.</p>
+   <h2>Resmî kaynak arşivi</h2><p>10 sınav yılı. Kaynak bulunması, bütün soruların incelendiği anlamına gelmez. 2023–2025 kitapçıklarından seçilmiş konu referansları ayrı listelenmiştir. ÖSYM’nin kamuya açık kitapçıkları kısmi yayımlardır.</p>
    <p><a :href="guide" target="_blank" rel="noopener noreferrer">2026 ÖSYM başvuru kılavuzu ↗</a></p>
    <div class="kpss-archive"><article v-for="a in archive" :key="a.year" class="kpss-card"><h3>{{a.year}} <small>%{{a.percent}} yayın</small></h3><p>{{a.status}}<br>{{a.note}}</p><a :href="a.url" target="_blank" rel="noopener noreferrer">ÖSYM kaynağı ↗</a></article></div>
    <h2>İncelenen soru referansları</h2><article v-for="o in observed" :key="o.year+o.test+o.number" class="kpss-card kpss-ref"><span>{{o.year}} · {{o.test}} {{o.number}} — {{o.topic}}</span><a :href="o.url" target="_blank" rel="noopener noreferrer">Kitapçığa git ↗</a></article>
