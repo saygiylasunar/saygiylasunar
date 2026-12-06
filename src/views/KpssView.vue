@@ -9,6 +9,7 @@ const current=ref(subjects.some(s=>s.id===route.query.subject)?route.query.subje
 const geoMode=ref('index')
 const selected=ref(1)
 const layer=ref('uc')
+const mapLayers=[['uc','Uç noktalar'],['iklim','Yaz kuraklığı'],['dag','Dağlar'],['plato','Platolar'],['su','Su kaynakları'],['maden','Madenler'],['enerji','Enerji'],['tarim','Tarım']]
 const answers=ref({})
 const subject=computed(()=>subjects.find(s=>s.id===current.value))
 const topics=computed(()=>subject.value?.topics.filter(t=>t.question)||[])
@@ -16,7 +17,7 @@ const points=computed(()=>mapPoints.filter(p=>p.topic===layer.value))
 const point=computed(()=>points.value.find(p=>p.id===selected.value)||points.value[0])
 function changeLayer(value){layer.value=value;selected.value=mapPoints.find(p=>p.topic===value).id}
 function choose(t,i){answers.value={...answers.value,[t.id]:i}}
-function sources(t){return observed.filter(o=>o.test===(subject.value.group==='Genel Yetenek'?'GY':'GK')&&t.evidence?.includes(o.number))}
+function sources(t){return observed.filter(o=>o.year===2024&&o.subject===current.value&&t.evidence?.includes(o.number))}
 const x=lon=>35+(lon-25.5)*32
 const y=lat=>25+(42.2-lat)*32
 // Simplified, original schematic outline; not an official boundary dataset.
@@ -30,7 +31,7 @@ const coastal=[[26.8,38.7],[27.5,37.1],[29.7,36.5],[31,37.0],[33,36.6],[35.2,37.
    <button v-for="s in subjects" :key="s.id" type="button" :class="{active:current===s.id}" :aria-pressed="current===s.id" @click="current=s.id;geoMode='index'">{{s.title}} <small>{{s.target}}</small></button>
    <button type="button" :class="{active:current==='archive'}" :aria-pressed="current==='archive'" @click="current='archive'">Çıkmış sorular</button>
   </nav>
-  <p class="kpss-caption">Soru sayıları dersler için yaklaşık çalışma hedefidir. ÖSYM soruları kaynak bağlantılarında; buradaki alıştırmalar özgündür.</p>
+  <p v-if="geoMode==='practice' || !subject" class="kpss-caption">ÖSYM soruları kaynak bağlantılarında; alıştırmalar özgündür.</p>
   <template v-if="subject">
    <nav class="kpss-tabs" aria-label="Çalışma biçimi">
     <button v-for="m in (current==='cografya' ? [['index','Ders notları'],['map','Harita'],['practice','Örnek sorular']] : [['index','Ders notları'],['practice','Örnek sorular']])" :key="m[0]" type="button" :aria-pressed="geoMode===m[0]" :class="{active:geoMode===m[0]}" @click="geoMode=m[0]">{{m[1]}}</button>
@@ -38,18 +39,17 @@ const coastal=[[26.8,38.7],[27.5,37.1],[29.7,36.5],[31,37.0],[33,36.6],[35.2,37.
    <KpssGeographyIndex v-if="geoMode==='index'" :key="current" :groups="studyGroups[current]" :title="current==='cografya'?'Türkiye Coğrafyası':subject.title" :subject="current" />
    <article v-if="current==='cografya' && geoMode==='map'" class="kpss-card">
     <h3>Türkiye • temsili harita</h3><div class="kpss-tabs">
-     <button type="button" :aria-pressed="layer==='uc'" :class="{active:layer==='uc'}" @click="changeLayer('uc')">Uç noktalar</button>
-     <button type="button" :aria-pressed="layer==='iklim'" :class="{active:layer==='iklim'}" @click="changeLayer('iklim')">Yaz kuraklığı</button>
+     <button v-for="[id,label] in mapLayers" :key="id" type="button" :aria-pressed="layer===id" :class="{active:layer===id}" @click="changeLayer(id)">{{label}}</button>
     </div>
     <svg viewBox="0 0 680 260" aria-label="Türkiye temsili coğrafya şeması" class="kpss-map">
      <defs><pattern id="kpss-hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V7" stroke="#ef9d57" stroke-width="3"/></pattern><clipPath id="kpss-boundary"><polygon :points="outline"/></clipPath></defs>
      <polygon :points="outline" fill="#294d53" stroke="#a8d1ce" stroke-width="1.5"/><ellipse :cx="x(25.85)" :cy="y(40.15)" rx="6" ry="3" fill="#294d53" stroke="#a8d1ce"/>
      <polygon v-if="layer==='iklim'" :points="coastal" fill="url(#kpss-hatch)" clip-path="url(#kpss-boundary)"/>
      <g v-for="p in points" :key="p.id" role="button" tabindex="0" :aria-label="p.name" :aria-pressed="p.id===point?.id" @click="selected=p.id" @keydown.enter.prevent="selected=p.id" @keydown.space.prevent="selected=p.id">
-      <circle :cx="x(p.lon)" :cy="y(p.lat)" r="13" :fill="p.id===point?.id?'#f9cc70':'#e7f0ed'" stroke="#163238" stroke-width="2"/><text :x="x(p.lon)" :y="y(p.lat)+4" text-anchor="middle" fill="#163238" font-size="12" font-weight="700">{{p.id}}</text>
+      <circle :cx="x(p.lon)" :cy="y(p.lat)" r="13" :fill="p.id===point?.id?'#f9cc70':'#e7f0ed'" stroke="#163238" stroke-width="2"/><text :x="x(p.lon)" :y="y(p.lat)+4" text-anchor="middle" fill="#163238" font-size="12" font-weight="700">{{points.indexOf(p)+1}}</text>
      </g>
     </svg>
-    <div class="kpss-tabs"><button v-for="p in points" :key="p.id" type="button" :class="{active:p.id===point?.id}" :aria-pressed="p.id===point?.id" @click="selected=p.id">{{p.id}} · {{p.name}}</button></div>
+    <div class="kpss-tabs"><button v-for="p in points" :key="p.id" type="button" :class="{active:p.id===point?.id}" :aria-pressed="p.id===point?.id" @click="selected=p.id">{{points.indexOf(p)+1}} · {{p.name}}</button></div>
     <p v-if="point"><strong>{{point.name}}:</strong> {{point.note}}</p><small>Konumlar, sınırlar ve tarama temsili olup ölçekli veya resmî harita değildir.</small>
    </article>
    <template v-if="geoMode==='practice'">
@@ -63,10 +63,10 @@ const coastal=[[26.8,38.7],[27.5,37.1],[29.7,36.5],[31,37.0],[33,36.6],[35.2,37.
    </template>
   </template>
   <template v-else>
-   <h2>Resmî kaynak arşivi</h2><p>10 sınav yılı. Kaynak bulunması, bütün soruların incelendiği anlamına gelmez. 2024 kitapçığındaki konu referansları ayrı listelenmiştir. ÖSYM’nin kamuya açık kitapçıkları kısmi yayımlardır.</p>
+   <h2>Resmî kaynak arşivi</h2><p>10 sınav yılı. Kaynak bulunması, bütün soruların incelendiği anlamına gelmez. 2024 ve 2025 kitapçıklarından tek tek kontrol edilen konu referansları ayrı listelenmiştir. ÖSYM’nin kamuya açık kitapçıkları kısmi yayımlardır.</p>
    <p><a :href="guide" target="_blank" rel="noopener noreferrer">2026 ÖSYM başvuru kılavuzu ↗</a></p>
    <div class="kpss-archive"><article v-for="a in archive" :key="a.year" class="kpss-card"><h3>{{a.year}} <small>%{{a.percent}} yayın</small></h3><p>{{a.status}}<br>{{a.note}}</p><a :href="a.url" target="_blank" rel="noopener noreferrer">ÖSYM kaynağı ↗</a></article></div>
-   <h2>İncelenen soru referansları</h2><article v-for="o in observed" :key="o.test+o.number" class="kpss-card kpss-ref"><span>{{o.year}} · {{o.test}} {{o.number}} — {{o.topic}}</span><a :href="o.url" target="_blank" rel="noopener noreferrer">Kitapçığa git ↗</a></article>
+   <h2>İncelenen soru referansları</h2><article v-for="o in observed" :key="o.year+o.test+o.number" class="kpss-card kpss-ref"><span>{{o.year}} · {{o.test}} {{o.number}} — {{o.topic}}</span><a :href="o.url" target="_blank" rel="noopener noreferrer">Kitapçığa git ↗</a></article>
   </template>
  </section>
 </template>
