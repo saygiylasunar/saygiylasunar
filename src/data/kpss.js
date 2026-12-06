@@ -3,16 +3,16 @@ const osym = 'https://www.osym.gov.tr/'
 export const guide = osym + '2026kpss-lisans-kilavuz-ve-basvuru-bilgileri'
 export const archive = [
  [2026,10,'2026-kpss-lisansgenel-yetenek-genel-kultur-temel-soru-kitapcigi-ve-cevap-anahtari-10'],
- [2025,10,'2025kpss-a-grubu-sinavi-genel-yetenekgenel-kultur-oturumunun-temel-soru-kitapcigi-ve-cevap-anahtari-yayimlandi'],
+ [2025,10,'2025kpss-a-grubu-sinavi-genel-yetenekgenel-kultur-temel-soru-kitapcigi-ve-cevap-anahtari-10'],
  [2024,10,'2024kpss-lisans-genel-yetenekgenel-kultur-ve-egitim-bilimleri-temel-soru-kitapciklari-ve-cevap-anahtarlari-10'],
- [2023,10,'2023kpss-a-grubu-ve-ogretmenlik-sinavi-genel-yetenekgenel-kulturegitim-bilimleri-oturumlarinin-temel-soru-kitapciklari-ve-cevap-anahtarlari-yayimlandi'],
- [2022,10,'2022kpss-lisans-genel-yetenekgenel-kultur-ve-egitim-bilimleri-oturumlarinin-temel-soru-kitapciklari-ve-cevap-anahtarlari-yayimlandi-20260508153321386','18 Eylül tekrar sınavı; iptal edilen 31 Temmuz oturumu hariç'],
+ [2023,10,'2023kpss-a-grubu-ve-ogretmenlik-sinavigenel-yetenekgenel-kultur-ve-egitim-bilimleri-temel-soru-kitapciklari-ve-cevap-anahtarlari-10'],
+ [2022,10,'2022kpss-lisans-genel-yetenekgenel-kultur-ve-egitim-bilimleri-temel-soru-kitapciklari-ve-cevap-anahtarlari-10','18 Eylül tekrar sınavı; iptal edilen 31 Temmuz oturumu hariç'],
  [2021,10,'2021kpss-lisans-genel-yetenekgenel-kultur-ve-egitim-bilimleri-temel-soru-kitapciklari-ve-cevap-anahtarlari-10'],
  [2020,10,'2020kpss-lisans-genel-yetenekgenel-kultur-ve-egitim-bilimleri-temel-soru-kitapciklari-ve-cevap-anahtarlari-10'],
  [2019,10,'2019kpss-lisans-genel-yetenekgenel-kultur-ve-egitim-bilimleri-temel-soru-kitapciklari-ve-cevap-anahtarlari-10'],
  [2018,10,'2018kpss-lisans-genel-yetenekgenel-kultur-ve-egitim-bilimleri-temel-soru-kitapciklari-ve-cevap-anahtarlari-10'],
  [2017,20,'2017kpss-a-grubu-ve-ogretmenlik-genel-yetenekgenel-kultur-egitim-bilimleri-temel-soru-kitapciklarinin-ve-cevap-anahtarinin-yayimlanmasi'],
-].map(([year,percent,path,note]) => ({year,percent,url:osym+path,note:note||'',status:year===2024?'Kısmen incelendi':'Resmî kaynak bulundu'}))
+].map(([year,percent,path,note]) => ({year,percent,url:osym+path,note:note||'',status:[2024,2025].includes(year)?'Seçilmiş sorular incelendi':year===2026?'Duyuru doğrulandı; PDF bu incelemede açılamadı':'Resmî kaynak sayfası doğrulandı'}))
 const pdf2024='https://dokuman.osym.gov.tr/pdfdokuman/2024/KPSS/LISANS/GYGK14072024.pdf'
 const evidence=(test,number,page,topic)=>({year:2024,test,number,page,topic,url:pdf2024+'#page='+page})
 export const observed=[
@@ -24,6 +24,9 @@ export const observed=[
  evidence('GK',49,29,'İdare hukukunda hiyerarşi'),
  evidence('GK',56,30,'Kültürel ve tarihî mekân bilgisi'),
 ]
+const studyIds=[["turkce","anlatim"],["matematik","fonksiyon"],["tarih","toprak"],["cografya","uc"],["cografya","iklim"],["vatandaslik","vesayet"],["guncel","miras"]]
+observed.forEach((o,i)=>{[o.subject,o.studyId]=studyIds[i]})
+observed.push(...[[2025,"GY",2,3,"Deyimlerin bağlamsal anlamı","turkce","sozcuk"],[2025,"GY",14,6,"Paragraf sıralama","turkce","yapi"],[2025,"GY",16,6,"Paragrafta çıkarım","turkce","cikarim"],[2025,"GY",45,15,"Basamak değeri ve denklem","matematik","basamak"],[2025,"GK",9,22,"XVII. yüzyıl Osmanlı ıslahatları","tarih","yenilik"],[2025,"GK",30,27,"Platoların coğrafi dağılışı","cografya","plato"],[2025,"GK",43,30,"Kültürel turizm ve şehir eşleştirmesi","cografya","turizm"],[2025,"GK",51,31,"Mahallî idare organları","vatandaslik","merkez"]].map(([year,test,number,page,topic,subject,studyId])=>({year,test,number,page,topic,subject,studyId,url:'https://dokuman.osym.gov.tr/pdfdokuman/2025/KPSS/GY-GK/gygk_07092025lsy.pdf#page='+page})))
 export const subjects=[
  {id:'turkce',title:'Türkçe',group:'Genel Yetenek',target:30,topics:[
  {id:'anlatim',title:'Paragraf • anlatım özellikleri',note:'Tanımlama bir kavramın ne olduğunu açıklar; örnekleme düşünceyi somutlaştırır; karşılaştırma benzerlik veya fark kurar. Tahmin kesin olmayan bir öngörüdür.',evidence:[12],question:'“Bazı kuşlar uzun göç yollarını izler; örneğin leylekler ilkbaharda kuzeye döner.” İkinci bölümde hangi yöntem kullanılmıştır?',options:['Tanımlama','Örnekleme','Tanık gösterme','Sayısal veri','Benzetme'],answer:1,reason:'Leylekler, genel yargıyı somutlaştıran örnektir.'},
