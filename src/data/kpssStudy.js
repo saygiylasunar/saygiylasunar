@@ -882,6 +882,60 @@ export const studyGroups = {
             "MEB · OGM Materyal",
             "https://ogmmateryal.eba.gov.tr/"
           ]
+        },
+        {
+          "id": "kosedag",
+          "title": "Kösedağ Savaşı (1243)",
+          "note": "II. Gıyâseddin Keyhusrev döneminde Anadolu Selçukluları, Baycu Noyan yönetimindeki Moğol kuvvetlerine yenildi. Yenilgi Selçuklu sultanlığını hemen ortadan kaldırmadı; Moğol nüfuzu ve vergi yükümlülüğü altında siyasi karar alma bağımsızlığı daraldı. Selçuklu merkezî yönetiminin zayıflaması, daha sonraki yerel hanedanların güç kazanmasının koşullarından biriydi.\n\n1243'te henüz İran merkezli İlhanlı Devleti kurulmamıştı. Kösedağ'ı 1256 sonrasındaki İlhanlı yönetimiyle ilişkilendirirken bu kronoloji korunmalıdır. Ankara Savaşı ise 159 yıl sonra Osmanlı ve Timurlu siyasi güçleri arasında yaşandı. İki yenilgi de Anadolu'da merkezî otoriteyi sarstı fakat tarafları, dönemleri ve yönetim sonuçları farklıdır.",
+          "source": [
+            "TDV İslâm Ansiklopedisi · Kösedağ Savaşı",
+            "https://islamansiklopedisi.org.tr/kosedag-savasi"
+          ]
+        },
+        {
+          "id": "ilhanlilar",
+          "title": "İlhanlılar ve Anadolu'daki siyasi düzen",
+          "note": "Hülâgû'nun 1256'da İran merkezli kurduğu İlhanlı Devleti, Moğol İmparatorluğu'nun batıdaki siyasi miraslarından biriydi. Anadolu Selçuklu sultanlığı üzerindeki nüfuz, vergi ve yönetici atamaları aracılığıyla pekişti. Gāzân Han döneminde İslam devletin resmî dini olarak kabul edildi. Ebû Said Bahadır Han'ın 1335'te ölümü ardından merkezî hanedan otoritesi parçalandı.\n\nAnadolu'da Eretna gibi yerel güçlerin ortaya çıkışı ve Türkmen beyliklerinin hareket alanının genişlemesi bu parçalanmayla bağlantılıdır. Timur'un XIV. yüzyıl sonundaki hâkimiyet iddiaları daha eski siyasi miraslardan yararlandı; ancak Timur'u İlhanlı hükümdarı olarak adlandırmak yanlıştır.",
+          "source": [
+            "TDV İslâm Ansiklopedisi · İlhanlılar",
+            "https://islamansiklopedisi.org.tr/ilhanlilar"
+          ]
+        },
+        {
+          "id": "anadolu-beylikleri",
+          "title": "Anadolu beyliklerinin oluşumu ve yeniden güçlenmesi",
+          "note": "Anadolu'daki beylikler aynı anda kurulmuş tek bir siyasi teşkilat değildi. Selçuklu fetihleriyle oluşan erken yerel hanedanlar ile XIII. yüzyılın sonlarından itibaren merkezî otoritenin zayıflamasıyla gelişen Türkmen beylikleri farklı tarihsel evreleri temsil eder. Karamanoğulları, Germiyanoğulları, Aydınoğulları, Saruhanoğulları ve Menteşeoğulları farklı bölgelerde kendi güç ağlarını geliştirdi.\n\nOsmanlı genişlemesi bu yerel siyasi özerklikleri kademeli biçimde sınırladı. 1402'den sonra Timur'un eski beyleri yeniden yönetimlerine getirmesi, daha önce Osmanlı'ya katılan bazı sahalarda beyliklerin tekrar canlanmasını sağladı. Beyliklerin ilk ortaya çıkışı ile Ankara sonrasındaki ihyası aynı kuruluş süreci değildir.",
+          "source": [
+            "TDV İslâm Ansiklopedisi · Anadolu beylikleri",
+            "https://islamansiklopedisi.org.tr/anadolu-beylikleri"
+          ]
+        },
+        {
+          "id": "eretna-kadi",
+          "title": "Eretna Devleti ve Kadı Burhâneddin",
+          "note": "İlhanlı yönetiminin çözülmesiyle Anadolu'nun orta ve doğu kesimlerindeki yönetim ağları yeniden şekillendi. İlhanlı hizmetinde bulunmuş Eretna, Sivas ve Kayseri çevresinde kendi siyasi düzenini oluşturdu. Kadı Burhâneddin, Eretnalı yönetiminde kazandığı konumdan hareketle 1381'de bağımsız hâkimiyet kurdu. Osmanlı, Karaman, Akkoyunlu ve Erzincan güçleriyle rekabet bölgenin parçalı yapısını gösterir.\n\nKadı Burhâneddin'in 1398'de ölmesi üzerine Sivas ve Tokat Osmanlı hâkimiyetine girdi. Bu genişleme Bayezid'in doğudaki siyasi sınırlarını değiştirdi. Eretna ile Kadı Burhâneddin devletlerini doğrudan Timur'un kurduğu yönetimler sanmamak gerekir.",
+          "source": [
+            "TDV İslâm Ansiklopedisi · Kadı Burhâneddin",
+            "https://islamansiklopedisi.org.tr/kadi-burhaneddin#3-kadi-burhaneddin-devleti"
+          ]
+        },
+        {
+          "id": "timur",
+          "title": "Timur'un siyasi yükselişi ve hâkimiyet anlayışı",
+          "note": "Timur, 1370'te Mâverâünnehir'de iktidarını kurdu. Semerkant merkezli devletini İran, Orta Asya ve çevre bölgelerdeki mücadelelerle genişletti. Cengiz Han soyundan gelmediği için Çağatay hanedanı üzerinden meşruiyet kurarken fiilî iktidarı kendisi kullandı. Altın Orda hükümdarı Toktamış, İran'daki yerel hanedanlar ve Hindistan'daki güçlerle çatışmaları Anadolu meselesinden önce gelişmişti.\n\nAnadolu'da eski hâkimiyet mirasına dayanarak üstünlük talep etmesi, Osmanlı'nın bağımsız ve genişleyen siyasi yapısıyla çatıştı. Bu, XIII. yüzyıldaki Moğol seferlerinin basit bir devamı değildir; farklı bir hükümdarın, farklı bir siyasi sistemdeki genişleme ve bağlılık talepleridir.",
+          "source": [
+            "TDV İslâm Ansiklopedisi · Timur",
+            "https://islamansiklopedisi.org.tr/timur"
+          ]
+        },
+        {
+          "id": "timurlular",
+          "title": "Timurlu siyasi ve kültürel mirası",
+          "note": "Timur'un kurduğu hanedan, hükümdarın 1405'te ölümüyle bütünüyle yok olmadı. Şahruh döneminde Herat önemli bir siyasi ve kültürel merkez hâline geldi; Semerkant ise Uluğ Bey'in bilimsel çalışmalarıyla anılır. Mimari, hat ve minyatür gibi alanlardaki üretim Timurlu saray çevrelerinin kültürel etkisini gösterir.\n\nBâbür'ün kurduğu Hindistan merkezli devlet de Timur soyuyla ilişkiliydi. Bu nedenle Timurluları yalnız Ankara Savaşı'ndaki Osmanlı rakibi olarak tanımak, hanedanın uzun vadeli siyasi ve kültürel tarihini gözden kaçırır.",
+          "source": [
+            "TDV İslâm Ansiklopedisi · Timurlular",
+            "https://islamansiklopedisi.org.tr/timurlular"
+          ]
         }
       ]
     },
@@ -897,6 +951,87 @@ export const studyGroups = {
           "source": [
             "MEB · Tarih çalışma materyalleri",
             "https://ogmmateryal.eba.gov.tr/beceri-temelli-kitaplar/tarih"
+          ]
+        },
+        {
+          "id": "bayezid-merkez",
+          "title": "Yıldırım Bayezid ve Anadolu'da merkezîleşme",
+          "note": "I. Bayezid, 1389'dan itibaren Rumeli'deki genişlemeyi sürdürürken Batı Anadolu beyliklerinin büyük bölümünü Osmanlı idaresine aldı. 1398'de Sivas çevresinin katılması devletin doğu sınırını ileri taşıdı. Böylece Osmanlı idaresi farklı yerel hanedanların alanlarını kısa sürede tek merkez altında birleştirmeye çalıştı.\n\nHızlı genişleme, eski beylerin iktidar taleplerini tamamen ortadan kaldırmadı. Doğu Anadolu'daki nüfuz rekabeti ve Timur'a yönelen eski beyler, 1402 krizinin anlaşılması için önemlidir. Merkezîleşmenin askerî başarıyla sağlanması ile yerel siyasi bağlılığın kalıcılaşması farklı süreçlerdir.",
+          "source": [
+            "TDV İslâm Ansiklopedisi · Bayezid I",
+            "https://islamansiklopedisi.org.tr/bayezid-i"
+          ]
+        },
+        {
+          "id": "nigbolu",
+          "title": "Niğbolu Savaşı (1396) ve batı siyaseti",
+          "note": "1396'da Osmanlıların Tuna hattındaki genişlemesine karşı Macar Kralı Sigismund'un öncülük ettiği Haçlı kuvvetleriyle savaş yaşandı. Osmanlı zaferi, Balkanlar'daki nüfuzun korunmasına katkı sağladı. İstanbul üzerindeki Osmanlı baskısı da Bayezid'in batı siyaseti içinde önemliydi.\n\nNiğbolu ve Ankara aynı hükümdar döneminin iki farklı çatışmasıdır. Birincisi Tuna ve Balkanlar üzerindeki Avrupa ittifakıyla mücadeleyi, ikincisi Anadolu'da Timurlu-Osmanlı hâkimiyet rekabetini temsil eder. 1396'daki başarı, doğudaki siyasi ve askerî sorunların çözüldüğü anlamına gelmez.",
+          "source": [
+            "TDV İslâm Ansiklopedisi · Niğbolu Savaşı",
+            "https://islamansiklopedisi.org.tr/nigbolu-savasi"
+          ]
+        },
+        {
+          "id": "mutahharten",
+          "title": "Mutahharten ve Erzincan üzerindeki hâkimiyet rekabeti",
+          "note": "Erzincan Emîri Mutahharten, XIV. yüzyıl sonlarında Orta ve Doğu Anadolu'daki yerel siyasi rekabetin aktörlerinden biriydi. Kadı Burhâneddin, Karakoyunlular ve Timur'la kurduğu ilişkiler Erzincan'ın farklı güç merkezleri arasında bulunduğunu gösterir. Bayezid'in doğuya genişlemesiyle Erzincan-Kemah çevresi Osmanlı-Timurlu rekabetine konu oldu.\n\nMutahharten bir Osmanlı şehzadesi veya Timurlu hükümdarı değil, kendi bölgesel iktidarını sürdürmeye çalışan yerel emîrdi. Anadolu'daki çatışmanın yalnız iki büyük hükümdarın kişisel anlaşmazlığı olarak anlatılması bu aktörlerin siyasi etkisini görünmez kılar.",
+          "source": [
+            "TDV İslâm Ansiklopedisi · Kemah",
+            "https://islamansiklopedisi.org.tr/kemah"
+          ]
+        },
+        {
+          "id": "kara-yusuf",
+          "title": "Kara Yusuf ve Karakoyunlu siyaseti",
+          "note": "Karakoyunlu hükümdarı Kara Yusuf'un iktidar mücadelesi, Doğu Anadolu, Azerbaycan ve Irak sahalarındaki Türkmen ve yerel hanedan rekabetleri içinde gelişti. Timur'un genişlemesi Kara Yusuf ile Celâyirli Sultan Ahmed'in konumlarını tehdit etti; iki hükümdar Osmanlı'ya sığındı. Timur'un Kara Yusuf'un teslim edilmesini istemesi, Osmanlı-Timurlu ilişkilerinde bir uyuşmazlık oluşturdu.\n\nKara Yusuf'u yalnız sığınan bir kişi olarak değil, kendi siyasi hedefleri bulunan Karakoyunlu hükümdarı olarak tanımak gerekir. Timur'un ölümünden sonra Karakoyunlular yeniden güç kazandı; Celâyirlilerle ilişkileri de değişti.",
+          "source": [
+            "TDV İslâm Ansiklopedisi · Karakoyunlular",
+            "https://islamansiklopedisi.org.tr/karakoyunlular"
+          ]
+        },
+        {
+          "id": "ahmed-celayir",
+          "title": "Ahmed Celâyir ve Irak-İran siyasi rekabeti",
+          "note": "Celâyirli Sultan Ahmed, İlhanlı sonrası İran ve Irak'ta gelişen Celâyirli hanedanının hükümdarlarından biriydi. Timur'un batıya genişlemesi onun Bağdat merkezli siyasi konumunu sarstı. Kara Yusuf ile birlikte önce Memlük ülkesine yöneldi, ardından Bayezid'in himayesine girdi.\n\nBu sığınma ilişkisi Timur'un Anadolu üzerindeki talepleriyle birleşti. Ahmed Celâyir ile Kara Yusuf aynı hanedana mensup değildi; ortak tehdit karşısındaki işbirlikleri daha sonraki rekabeti ortadan kaldırmadı.",
+          "source": [
+            "TDV İslâm Ansiklopedisi · Ahmed Celâyir",
+            "https://islamansiklopedisi.org.tr/ahmed-celayir"
+          ]
+        },
+        {
+          "id": "ankara-diplomasi",
+          "title": "Ankara Savaşı öncesinde diplomatik uyuşmazlıklar",
+          "note": "1400'de Timur'un Sivas'ı ele geçirmesi, Anadolu'daki hâkimiyet mücadelesinin açık bir askerî çatışmaya dönüştüğünü gösterdi. Bayezid ve Timur arasındaki mektuplaşmalarda eski Anadolu beylerinin toprakları, Kara Yusuf'un teslimi ve Bayezid'in Timur'un üstünlüğünü kabul etmesi gibi talepler öne çıktı.\n\nSığınma meselesi tek başına savaşın bütün nedenini açıklamaz. Osmanlı'nın Anadolu'daki merkezîleşmesi, Timur'un siyasi üstünlük iddiası ve yerel hanedanların çıkarları aynı uyuşmazlığın farklı düzeyleridir. Mektupları yalnız kişisel hakaretler üzerinden değerlendirmek diplomatik bağlamı daraltır.",
+          "source": [
+            "TDV İslâm Ansiklopedisi · Timur",
+            "https://islamansiklopedisi.org.tr/timur"
+          ]
+        },
+        {
+          "id": "ankara-savasi",
+          "title": "Ankara Savaşı (1402)",
+          "note": "28 Temmuz 1402'de Ankara yakınlarında I. Bayezid ile Timur arasında gerçekleşen savaş Osmanlı yenilgisiyle sonuçlandı. Bayezid esir düştü. Bazı Anadolu beyliklerine bağlı askerlerin eski beylerine yönelmesi, askerî çatışmanın arkasındaki bağlılık ve merkezîleşme sorununu görünür kıldı.\n\nYenilgi, Anadolu'daki Osmanlı hâkimiyetinin parçalanmasına ve şehzadelerin saltanat mücadelesine zemin hazırladı. Bununla birlikte Osmanlı siyasi varlığı tamamen sona ermedi; Rumeli'deki kurum ve yerleşmeler devamlılık açısından önemliydi. İstanbul'un fethi de gerçekleşmediği bu yeni koşullarda ertelendi; fethin 1453'e kadar gerçekleşmemesi yalnız bu savaşa indirgenmemelidir.",
+          "source": [
+            "TDV İslâm Ansiklopedisi · Ankara Savaşı",
+            "https://islamansiklopedisi.org.tr/ankara-savasi"
+          ]
+        },
+        {
+          "id": "fetret",
+          "title": "Fetret Devri (1402–1413)",
+          "note": "Ankara yenilgisinin ardından Timur, bazı eski beyliklerin hâkimiyetini yeniden tesis etti ve Osmanlı şehzadeleri farklı bölgelerde iktidar iddiasında bulundu. Süleyman Çelebi Rumeli'de, İsa Çelebi Bursa çevresinde, Mehmed Çelebi Amasya merkezli sahada etkili oldu; Musa Çelebi daha sonra Rumeli'de iktidar mücadelesine katıldı. Bizans ve diğer bölgesel aktörlerle ilişkiler bu rekabetin parçasıydı.\n\nBu dönem yalnız dört kardeşin kişisel mücadelesi değildi; merkezî devlet yapısının hangi yerel ve askerî güçlerle yeniden kurulacağı sorunuydu. Mehmed Çelebi'nin 1413'te üstünlük sağlaması Fetret Devri'ni sona erdirdi. Ancak daha önceki bütün toprakların aynı anda geri alındığı anlamına gelmez.",
+          "source": [
+            "TDV İslâm Ansiklopedisi · Fetret Devri",
+            "https://islamansiklopedisi.org.tr/fetret-devri"
+          ]
+        },
+        {
+          "id": "mehmed-i",
+          "title": "Çelebi Mehmed ve Osmanlı devletinin yeniden toparlanması",
+          "note": "I. Mehmed, Amasya merkezli siyasi ve askerî dayanaklarını kullanarak Fetret Devri'ndeki rakiplerine üstün geldi. 1413'te Musa Çelebi karşısındaki zaferinin ardından Osmanlı ülkesindeki merkezî hükümdarlığı yeniden kurdu. Bundan sonraki dönemde Anadolu beylikleri ve Rumeli'deki güçlerle ilişkiler, yeni iç tehditler ve devlet düzeninin toparlanması önem taşıdı.\n\nKuruluş ve yeniden kuruluş ayrımı burada anlamlıdır: Osmanlı Beyliği'nin ilk siyasi teşekkülü Osman Bey dönemiyle, Ankara yenilgisi sonrası birliğin yeniden sağlanması I. Mehmed ile ilişkilidir. Yeniden merkezîleşme, devletin bütün sorunlarının tek seferde çözülmesi değildir.",
+          "source": [
+            "TDV İslâm Ansiklopedisi · Mehmed I",
+            "https://islamansiklopedisi.org.tr/mehmed-i"
           ]
         },
         {
