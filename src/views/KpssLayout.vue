@@ -20,7 +20,7 @@ const theme=ref('paper')
 const size=ref(17)
 try{const t=localStorage.getItem('kpss.reader.theme');if(['paper','pearl','midnight','moss'].includes(t))theme.value=t;const n=Number(localStorage.getItem('kpss.reader.size'));if(n>=15&&n<=21)size.value=n}catch{}
 watch([theme,size],([t,n])=>{try{localStorage.setItem('kpss.reader.theme',t);localStorage.setItem('kpss.reader.size',String(n))}catch{}})
-watch(query,()=>{cursor.value=-1;searchOpen.value=true})
+watch(query,value=>{cursor.value=-1;searchOpen.value=!!value.trim()})
 function closeSearch(){searchOpen.value=false;cursor.value=-1}
 function selectResult(r){if(!r)return;query.value='';closeSearch();searchInput.value?.blur();router.push({path:r.path,hash:r.hash})}
 function searchKeys(e){
@@ -50,7 +50,7 @@ onBeforeUnmount(()=>{resizeObserver?.disconnect();cancelAnimationFrame(frame);wi
    <button class="kp-mobile-toggle" type="button" :aria-expanded="mobileNav" aria-controls="kp-navigation" @click="mobileNav=!mobileNav">☰ <span>Dersler</span></button>
    <RouterLink to="/kpss" class="kp-brand"><b>KPSS</b><span>Çalışma kütüphanesi</span></RouterLink>
    <div ref="searchBox" class="kp-search" @keydown="searchKeys">
-    <label class="kp-sr" for="kp-search">Tüm derslerde ara</label><input id="kp-search" ref="searchInput" v-model="query" type="search" role="combobox" aria-autocomplete="list" :aria-expanded="showResults" aria-controls="kp-search-options" :aria-activedescendant="showResults&&cursor>=0?'kp-result-'+cursor:undefined" placeholder="Kavram, konu, şehir ara…" autocomplete="off" @focus="searchOpen=true"/><kbd class="kp-search-key">Ctrl K</kbd>
+    <label class="kp-sr" for="kp-search">Tüm derslerde ara</label><input id="kp-search" ref="searchInput" v-model="query" type="search" role="combobox" aria-autocomplete="list" :aria-expanded="showResults" :aria-controls="showResults?'kp-search-options':undefined" :aria-activedescendant="showResults&&cursor>=0?'kp-result-'+cursor:undefined" placeholder="Kavram, konu, şehir ara…" autocomplete="off" @focus="searchOpen=true" @blur="closeSearch"/><kbd class="kp-search-key">Ctrl K</kbd>
     <div v-if="showResults" class="kp-search-results">
      <p role="status">{{matches.length}} sonuç <span v-if="matches.length>30">· ilk 30 gösteriliyor</span></p>
      <div id="kp-search-options" role="listbox"><div v-for="(r,i) in visibleMatches" :id="'kp-result-'+i" :key="r.subject+r.id" role="option" :aria-selected="cursor===i" class="kp-result" :class="{'kp-highlight':cursor===i}" @pointerdown.prevent @click="selectResult(r)"><b>{{r.title}}</b><small>{{r.subjectTitle}} / {{r.chapter}}</small></div></div>
