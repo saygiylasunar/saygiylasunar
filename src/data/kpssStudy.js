@@ -1448,6 +1448,69 @@ export const studyGroups = {
             "Atatürk Ansiklopedisi · Mudanya Mütarekesi",
             "https://ataturkansiklopedisi.gov.tr/detay/373/Mudanya-M%C3%BCtarekesi"
           ]
+        },
+        {
+          "id": "musul-1926",
+          "title": "Musul meselesi ve 1926 Ankara Antlaşması",
+          "note": "Lozan görüşmelerinde Türkiye ile İngiltere arasında çözülemeyen Musul sınırı meselesi, sonraki ikili görüşmelere ve Milletler Cemiyeti sürecine taşındı. 1924'te Brüksel Hattı geçici sınır olarak belirlendi. 5 Haziran 1926'da Ankara'da Türkiye, İngiltere ve Irak arasında imzalanan antlaşma Musul'un Irak'ta kalmasını ve sınırın düzenlenmesini sağladı. Irak petrol gelirinden Türkiye'ye 25 yıl boyunca %10 pay öngörüldü; bunun sermaye karşılığına dönüştürülmesi için ayrıca hüküm vardı.\n\n1921 Ankara İtilafnamesi Fransa ile güney cephesini ilgilendirirken 1926 Ankara Antlaşması İngiltere ve Irak ile Musul sınırını ilgilendirir. Ad benzerliği taraf ve hüküm birliği değildir.",
+          "source": [
+            "Atatürk Ansiklopedisi · Ankara Antlaşması",
+            "https://ataturkansiklopedisi.gov.tr/detay/572/Ankara-Antla%C5%9Fmas%C4%B1"
+          ]
+        },
+        {
+          "id": "mubadele",
+          "title": "Türk–Yunan nüfus mübadelesi (1923)",
+          "note": "30 Ocak 1923'te Lozan'da Türkiye ile Yunanistan arasında nüfus mübadelesine ilişkin ayrı sözleşme ve protokol imzalandı. Din ve vatandaşlık ölçütlerine göre Türkiye'deki Rum Ortodokslar ile Yunanistan'daki Müslümanların zorunlu yer değiştirmesi öngörüldü. Belirli İstanbul Rumları ve Batı Trakya Müslümanları kapsam dışında bırakıldı. Yerleşiklik (etabli) koşullarının yorumlanması ve terk edilen mallar sonraki diplomatik uyuşmazlıkların önemli unsurlarıydı.\n\nMübadele sözleşmesi, 24 Temmuz 1923 Lozan Barış Antlaşması ile aynı konferans sürecinin parçası olsa da farklı tarihli ve farklı konulu bir hukukî belgedir.",
+          "source": [
+            "Atatürk Ansiklopedisi · Mübadele ve Mübadiller",
+            "https://ataturkansiklopedisi.gov.tr/detay/392/M%C3%BCbadele-ve-M%C3%BCbadiller"
+          ]
+        },
+        {
+          "id": "balkan-antanti",
+          "title": "Balkan Antantı (1934)",
+          "note": "9 Şubat 1934'te Atina'da Türkiye, Yunanistan, Romanya ve Yugoslavya arasında imzalandı. Balkan sınırlarının korunması ve bölgesel güvenlik için ortak tutum oluşturulması amaçlandı. Bulgaristan'ın mevcut sınırları değiştirme yönündeki talepleri dönemin önemli siyasi bağlamlarındandı. Bulgaristan ve Arnavutluk antantın tarafı olmadı.\n\nBalkan konferansları ile antantın imzalanması ayrı aşamalardır. Türkiye'nin Yunanistan ile ilişkilerini iyileştirmesi bölgesel işbirliğine zemin hazırlamıştır.",
+          "source": [
+            "Atatürk Ansiklopedisi · Balkan Antantı",
+            "https://ataturkansiklopedisi.gov.tr/detay/682/Balkan-Antant%C4%B1"
+          ]
+        },
+        {
+          "id": "montro",
+          "title": "Montrö Boğazlar Sözleşmesi (1936)",
+          "note": "20 Temmuz 1936'da İsviçre'nin Montrö kentinde imzalandı. Lozan'da belirlenen Boğazlar rejimi, silahsızlandırılmış bölgeler ve uluslararası komisyon düzeni içeriyordu. Avrupa güvenlik ortamındaki değişim üzerine Türkiye diplomatik yoldan yeni düzenleme istedi. Montrö ile Boğazların askerî güvenliğini sağlama ve geçişleri sözleşme hükümleri kapsamında denetleme yetkisi Türkiye'ye geçti.\n\nTicaret gemilerinin geçişi ile savaş gemilerine uygulanan bildirim, tonaj ve süre sınırlamaları farklı hukukî rejimlere tabidir. Karadeniz'e kıyıdaş devletlerle kıyıdaş olmayanlar arasında da farklar vardır. Montrö geçişlerin sınırsız biçimde kapatılması değil, egemenlik ve uluslararası geçiş yükümlülüklerinin bir arada düzenlenmesidir.",
+          "source": [
+            "Atatürk Ansiklopedisi · Montrö",
+            "https://ataturkansiklopedisi.gov.tr/detay/355/Montreux_%28Montr%C3%B6%29_Bo%C4%9Fazlar_S%C3%B6zle%C5%9Fmesi_%2822_Haziran-20_Temmuz_1936%29"
+          ]
+        },
+        {
+          "id": "sadabat",
+          "title": "Sadabat Paktı (1937)",
+          "note": "8 Temmuz 1937'de Tahran'daki Sadabat Sarayı'nda Türkiye, İran, Irak ve Afganistan arasında imzalandı. Bölgesel saldırmazlık, iç işlerine müdahale etmeme ve danışma esaslarına dayandı. İran ile Irak arasındaki sınır uyuşmazlığının çözülmesi paktın kurulmasını kolaylaştırdı.\n\nBalkan Antantı ile Sadabat Paktı aynı dönemde Türkiye'nin bölgesel güvenlik siyasetiyle ilişkilidir; fakat tarafları, coğrafyaları ve hukukî yükümlülükleri farklıdır. Sadabat'ı NATO tipi kolektif askerî savunma örgütü olarak adlandırmak doğru değildir.",
+          "source": [
+            "Atatürk Ansiklopedisi · Sadabat Paktı",
+            "https://ataturkansiklopedisi.gov.tr/detay/200"
+          ]
+        },
+        {
+          "id": "hatay",
+          "title": "Hatay meselesi ve Türkiye'ye katılma (1936–1939)",
+          "note": "1921 Ankara İtilafnamesi sonrasında İskenderun Sancağı Fransız mandası altındaki Suriye'de özel yönetim koşullarıyla kaldı. Fransa'nın Suriye'ye bağımsızlık vermeye yönelmesi üzerine sancak statüsü yeniden uluslararası gündeme taşındı. Milletler Cemiyeti sürecinde ayrı statü oluşturuldu. 2 Eylül 1938'de Hatay Devleti kuruldu; Tayfur Sökmen cumhurbaşkanı, Abdurrahman Melek başbakan oldu.\n\n23 Haziran 1939'da Türkiye ile Fransa arasında Hatay'ın Türkiye'ye bırakılmasına ilişkin anlaşma imzalandı ve Hatay Meclisi aynı gün katılma kararı aldı. 23 Temmuz'da devir töreni yapıldı. Hatay'ın bağımsız devlet oluşu, katılma kararı ve fiilî devir farklı tarihlerdir. Son aşamalar Atatürk'ün ölümünden sonra gerçekleşti.",
+          "source": [
+            "Atatürk Ansiklopedisi · Hatay meselesi",
+            "https://ataturkansiklopedisi.gov.tr/detay/551"
+          ]
+        },
+        {
+          "id": "milletler-cemiyeti",
+          "title": "Türkiye ve Milletler Cemiyeti",
+          "note": "Milletler Cemiyeti I. Dünya Savaşı sonrası uluslararası barışın korunması amacıyla kurulmuştu. Türkiye 1932'de davet üzerine üyeliğe kabul edildi. Musul meselesi üyelikten önce cemiyetin gündemine gelmişti; Hatay meselesi ise Türkiye'nin üye olduğu dönemde uluslararası diplomasiye taşındı. Üyelik, örgütün bütün kararlarının Türkiye lehine olduğu anlamına gelmez. 1945'te kurulan Birleşmiş Milletler ayrı bir uluslararası örgüttür.",
+          "source": [
+            "Atatürk Ansiklopedisi · Cemiyet-i Akvam",
+            "https://ataturkansiklopedisi.gov.tr/detay/589/Cemiyet-i-Akvam-%28Milletler-Cemiyeti-ve-T%C3%BCrkiye%29"
+          ]
         }
       ]
     },
