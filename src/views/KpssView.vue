@@ -2,12 +2,13 @@
 import { computed, ref, watch } from 'vue'
 import { atlasPalettes } from '../data/kpssAtlasPalettes.js'
 import { useRoute } from 'vue-router'
+import { byNote } from '../data/kpssLibrary.js'
 import { archive, guide, observed, subjects, mapPoints } from '../data/kpss.js'
 const route=useRoute()
 const current=computed(()=>route.name==='kpss-archive'?'archive':route.params.subject||'cografya')
 const geoMode=computed(()=>route.name==='kpss-atlas'?'map':'practice')
-const selected=ref(1)
 const layer=ref(typeof route.query.layer==='string'&&mapPoints.some(p=>p.topic===route.query.layer)?route.query.layer:'uc')
+const selected=ref(mapPoints.find(p=>p.topic===layer.value)?.id||1)
 let savedPalette='atlas'
 try { savedPalette=localStorage.getItem('kpss.atlas.palette')||'atlas' } catch {}
 const paletteId=ref(atlasPalettes.some(p=>p.id===savedPalette)?savedPalette:'atlas')
@@ -64,7 +65,7 @@ const coastal=[[26.8,38.7],[27.5,37.1],[29.7,36.5],[31,37.0],[33,36.6],[35.2,37.
    <h2>Resmî kaynak arşivi</h2><p>10 sınav yılı. Kaynak bulunması, bütün soruların incelendiği anlamına gelmez. 2021–2025 kitapçıklarından indekslenen konu referansları ayrı listelenmiştir. ÖSYM’nin kamuya açık kitapçıkları kısmi yayımlardır.</p>
    <p><a :href="guide" target="_blank" rel="noopener noreferrer">2026 ÖSYM başvuru kılavuzu ↗</a></p>
    <div class="kpss-archive"><article v-for="a in archive" :key="a.year" class="kpss-card"><h3>{{a.year}} <small>%{{a.percent}} yayın</small></h3><p>{{a.status}}<br>{{a.note}}</p><a :href="a.url" target="_blank" rel="noopener noreferrer">ÖSYM kaynağı ↗</a></article></div>
-   <h2>İncelenen soru referansları</h2><article v-for="o in observed" :key="o.year+o.test+o.number" class="kpss-card kpss-ref"><span>{{o.year}} · {{o.test}} {{o.number}} — {{o.topic}}</span><a :href="o.url" target="_blank" rel="noopener noreferrer">Kitapçığa git ↗</a></article>
+   <h2>İncelenen soru referansları</h2><article v-for="o in observed" :key="o.year+o.test+o.number" class="kpss-card kpss-ref"><div><span>{{o.year}} · {{o.test}} {{o.number}} — {{o.topic}}</span><div v-if="byNote(o.subject,o.studyId)" style="font-size:.85em"><RouterLink :to="{path:byNote(o.subject,o.studyId).path,hash:byNote(o.subject,o.studyId).hash}">İlgili ders notu →</RouterLink></div></div><a :href="o.url" target="_blank" rel="noopener noreferrer">Kitapçığa git ↗</a></article>
   </template>
   <p v-else>Bu ders mevcut değil. <RouterLink to="/kpss">Kütüphaneye dön.</RouterLink></p>
  </section>
