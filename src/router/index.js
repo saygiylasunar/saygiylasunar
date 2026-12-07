@@ -71,6 +71,7 @@ const router = createRouter({
         },
         { path: 'cikmis-sorular', name: 'kpss-archive', component: () => import('../views/KpssView.vue') },
         { path: 'cografya/atlas', name: 'kpss-atlas', component: () => import('../views/KpssView.vue') },
+        { path: 'matematik/geometri-laboratuvari', name: 'kpss-geometry-lab', component: () => import('../views/KpssGeometryLab.vue') },
         { path: ':subject/ornek-sorular', name: 'kpss-practice', component: () => import('../views/KpssView.vue') },
         { path: ':subject/:chapter?', name: 'kpss-reader', component: () => import('../views/KpssReaderView.vue') },
       ],
