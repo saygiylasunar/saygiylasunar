@@ -70,6 +70,28 @@ export const studyGroups = {
             "MEB · OGM Materyal ders anlatımları",
             "https://ogmmateryal.eba.gov.tr/ders-sunulari"
           ]
+        },
+        {
+          "id": "bosluk",
+          "title": "Boşluk doldurma ve bağlam",
+          "note": "Boşluğun hangi dil bilgisel görevi üstlendiğini ve önceki-sonraki sözcüklerle kurduğu anlam ilişkisini incele. İki boşluk varsa seçenekleri tek tek değil çift hâlinde dene.",
+          "examples": "'Uzun süren çalışmalar sonunda beklenen sonuç elde edildi.' Neden, süreç ve sonuç uyumu bir cümlede birlikte değerlendirilir.",
+          "distinction": "Sözlükte yakın anlamlı iki sözcük, her bağlamda birbirinin yerine kullanılamaz.",
+          "source": [
+            "MEB · OGM Materyal",
+            "https://ogmmateryal.eba.gov.tr/"
+          ]
+        },
+        {
+          "id": "baslik",
+          "title": "Paragraf başlığı ve paragrafın cevapladığı soru",
+          "note": "Başlık metnin tamamını kapsayan kısa bir ifadedir. Cevaplanan soruyu ararken paragrafın temel yargısını soru biçimine dönüştür ve kapsamı dar/geniş seçenekleri ele.",
+          "examples": "Bir metin düzenli uykunun dikkat üzerindeki etkisini açıklıyorsa 'Düzenli uyku dikkati nasıl etkiler?' uygun bir soru olabilir.",
+          "distinction": "Bir örnek veya tek ayrıntı metnin ana sorusu değildir.",
+          "source": [
+            "MEB · OGM Materyal",
+            "https://ogmmateryal.eba.gov.tr/"
+          ]
         }
       ]
     },
@@ -197,6 +219,83 @@ export const studyGroups = {
             "MEB · OGM Materyal ders anlatımları",
             "https://ogmmateryal.eba.gov.tr/ders-sunulari"
           ]
+        },
+        {
+          "id": "tamlama",
+          "title": "İsim ve sıfat tamlamaları",
+          "note": "İsim tamlaması iki isim veya isim görevli unsur arasında aitlik/ilişki kurar. Belirtili tamlamada tamlayan ilgi, tamlanan iyelik eki alır; belirtisizde tamlayan ilgi eki almaz. Sıfat tamlamasında niteleyen veya belirten sıfat, ismin önüne gelir.",
+          "examples": "Evin kapısı (belirtili); okul kapısı (belirtisiz); kırmızı kapı (sıfat); okulun bahçe kapısı (zincirleme).",
+          "distinction": "Tamlama cümlenin tek ögesi olabilir; sıfat-fiil grubu da bir ismi niteleyebilir.",
+          "source": [
+            "MEB · OGM Materyal",
+            "https://ogmmateryal.eba.gov.tr/"
+          ],
+          "table": [
+            [
+              "Tür",
+              "Örnek",
+              "Yapı"
+            ],
+            [
+              "Belirtili isim",
+              "Çocuğun kitabı",
+              "İsim + ilgi / isim + iyelik"
+            ],
+            [
+              "Belirtisiz isim",
+              "Çocuk kitabı",
+              "İsim / isim + iyelik"
+            ],
+            [
+              "Sıfat",
+              "Yeni kitap",
+              "Sıfat + isim"
+            ]
+          ]
+        },
+        {
+          "id": "ekfiil",
+          "title": "Ek fiil ve birleşik çekimler",
+          "note": "Ek fiil isim soylu sözcüklerin yüklem olmasını ve çekimli fiillerin birleşik zamanlı biçimlerini sağlar. Hikâye (-idi), rivayet (-imiş) ve şart (-ise) biçimleri bitişik veya ayrı kullanılabilir.",
+          "examples": "Öğrenciydi; çalışıyordu (çalış-ıyor-du); gelirmiş (gel-ir-miş); gelirse (gel-ir-se).",
+          "distinction": "Geçmiş zaman eki ile ek fiilin hikâye biçimini görev açısından ayır.",
+          "source": [
+            "MEB · OGM Materyal",
+            "https://ogmmateryal.eba.gov.tr/"
+          ]
+        },
+        {
+          "id": "zamir",
+          "title": "Zamir çeşitleri",
+          "note": "Kişi zamirleri kişiyi, işaret zamirleri işaret edilen varlığı, belgisiz zamirler belirsiz varlığı, soru zamirleri soru yoluyla ismi karşılar. Dönüşlülük zamiri kendidir.",
+          "examples": "Ben, sen, o; bunu; kimileri; hangisi; kendi. 'Bu kitap' işaret sıfatı, 'bu' tek başına işaret zamiri olabilir.",
+          "distinction": "İlgi zamiri -ki bir ismin yerini tutar: benimki.",
+          "source": [
+            "MEB · OGM Materyal",
+            "https://ogmmateryal.eba.gov.tr/"
+          ]
+        },
+        {
+          "id": "edat",
+          "title": "Edat ve bağlaç ayrımı",
+          "note": "Edat tek başına tam anlam taşımayan ve sözcükler arasında anlam ilişkisi kuran görevli sözcüktür. Bağlaç eş görevli unsurları veya cümleleri bağlar.",
+          "examples": "Senin için geldim (edat); Ece ve Ali geldi (bağlaç); kalem ile yazdım (edat); Ece ile Ali (bağlaç).",
+          "distinction": "İle, yalnız ve ancak bağlama göre farklı görevler üstlenebilir.",
+          "source": [
+            "MEB · OGM Materyal",
+            "https://ogmmateryal.eba.gov.tr/"
+          ]
+        },
+        {
+          "id": "yazim-2",
+          "title": "Birleşik sözcükler ve ayrı yazılan yapılar",
+          "note": "Birleşik sözcüklerde anlam değişmesi, ses olayları ve gelenekleşmiş yazım önemlidir. Yardımcı fiille kurulan yapılarda ses düşmesi veya türemesi varsa çoğu kez bitişik yazılır.",
+          "examples": "Hissetmek, affetmek, kaybolmak; fark etmek, arz etmek, terk etmek; her şey, hiçbir, bir şey.",
+          "distinction": "Yazım kılavuzundaki özel örnekleri kontrol et.",
+          "source": [
+            "TDK · Yazım kılavuzu",
+            "https://tdk.gov.tr/kategori/icerik/yazim-kurallari/"
+          ]
         }
       ]
     }
@@ -304,6 +403,50 @@ export const studyGroups = {
             "MEB · OGM Materyal ders kitapları",
             "https://ogmmateryal.eba.gov.tr/"
           ]
+        },
+        {
+          "id": "basit-esit",
+          "title": "Basit ve bileşik eşitsizlikler",
+          "note": "Bir eşitsizliğin iki yanına aynı sayı eklenebilir. Pozitif sayıyla çarpım yönü korur, negatif sayıyla çarpım yönü tersine çevirir. Bileşik eşitsizlikte işlem tüm taraflara uygulanır.",
+          "examples": "2<3x−1≤8 → 1<x≤3. |x|<a (a>0) → −a<x<a.",
+          "distinction": "Aralıkların birleşim ve kesişimini sayı doğrusunda kontrol et.",
+          "source": [
+            "MEB · OGM Materyal",
+            "https://ogmmateryal.eba.gov.tr/"
+          ]
+        },
+        {
+          "id": "mod",
+          "title": "Modüler aritmetik ve son basamak",
+          "note": "a ve b'nin m ile bölümünden kalan aynıysa a≡b (mod m). Toplama ve çarpmada kalanlar üzerinden işlem yapılabilir.",
+          "examples": "2'nin kuvvetlerinin birler basamakları 2,4,8,6 döngüsünü izler. 2¹¹'in birler basamağı 8'dir.",
+          "distinction": "Bölme işlemi modüler aritmetikte her zaman doğrudan uygulanamaz.",
+          "source": [
+            "MEB · OGM Materyal",
+            "https://ogmmateryal.eba.gov.tr/"
+          ]
+        },
+        {
+          "id": "dizi",
+          "title": "Aritmetik ve geometrik diziler",
+          "note": "Aritmetik dizide sabit fark d için aₙ=a₁+(n−1)d ve Sₙ=n(a₁+aₙ)/2. Geometrik dizide sabit çarpan r için aₙ=a₁rⁿ⁻¹; r≠1 ise Sₙ=a₁(rⁿ−1)/(r−1).",
+          "examples": "3,7,11,15 dizisinin farkı 4; 2,6,18,54 dizisinin oranı 3.",
+          "distinction": "Sabit fark ile sabit oran farklı örüntülerdir.",
+          "source": [
+            "MEB · OGM Materyal",
+            "https://ogmmateryal.eba.gov.tr/"
+          ]
+        },
+        {
+          "id": "sistem",
+          "title": "Birden çok bilinmeyenli denklem sistemleri",
+          "note": "Her bağımsız koşulu ayrı denklemle ifade et. Yerine koyma veya yok etme yoluyla bilinmeyenleri azalt. Birimler ve doğal sayı kısıtları çözümü sınırlar.",
+          "examples": "x+y=20 ve 2x+3y=54 → x=6, y=14.",
+          "distinction": "Denklemlerin sayısı tek başına tek çözüm garantisi değildir; bağımsızlık gerekir.",
+          "source": [
+            "MEB · OGM Materyal",
+            "https://ogmmateryal.eba.gov.tr/"
+          ]
         }
       ]
     },
@@ -398,6 +541,28 @@ export const studyGroups = {
             "MEB · OGM Materyal ders kitapları",
             "https://ogmmateryal.eba.gov.tr/"
           ]
+        },
+        {
+          "id": "havuz-ileri",
+          "title": "Parçalı iş ve havuz problemleri",
+          "note": "Bir süreçte hız veya çalışan sayısı değişirse her zaman aralığında üretilen iş ayrı hesaplanıp toplanır. Tamamlanan iş 1 olarak modellenebilir.",
+          "examples": "Bir musluk 4 saatte havuzu dolduruyorsa 1 saatte 1/4 doluluk sağlar. Kalan 3/4'ü iki eş musluk 1,5 saatte doldurur.",
+          "distinction": "Toplam süreyi değişen hızların ortalamasıyla bulmak yerine iş miktarlarını topla.",
+          "source": [
+            "MEB · OGM Materyal",
+            "https://ogmmateryal.eba.gov.tr/"
+          ]
+        },
+        {
+          "id": "grafik",
+          "title": "Tablo ve grafik okuma",
+          "note": "Sütun grafik kategorileri, çizgi grafik zaman içindeki değişimi, daire grafik toplamın paylarını gösterebilir. Eksen ölçeği ve birimler hesaplamayı belirler.",
+          "examples": "Daire grafikte 72° dilim toplamın 72/360=%20'sidir. 50'den 60'a artış %20'dir.",
+          "distinction": "Yüzde puan ile yüzde değişim farklıdır: %20'den %30'a artış 10 yüzde puanı ve %50 göreli artıştır.",
+          "source": [
+            "MEB · OGM Materyal",
+            "https://ogmmateryal.eba.gov.tr/"
+          ]
         }
       ]
     },
@@ -448,6 +613,28 @@ export const studyGroups = {
             "MEB · OGM Materyal ders kitapları",
             "https://ogmmateryal.eba.gov.tr/"
           ]
+        },
+        {
+          "id": "ucgen-alan",
+          "title": "Üçgende alan, benzerlik ve yükseklik",
+          "note": "Alan taban×yükseklik/2. Aynı yüksekliğe sahip üçgenlerde alan oranı taban oranıdır. Benzer üçgenlerde çevre oranı k, alan oranı k² olur.",
+          "examples": "Tabanı 10 ve yüksekliği 6 olan üçgenin alanı 30. Bir kenarın orta noktasına çizilen kenarortay alanı iki eş parçaya ayırır.",
+          "distinction": "Aynı alan eş şekil anlamına gelmez.",
+          "source": [
+            "MEB · OGM Materyal",
+            "https://ogmmateryal.eba.gov.tr/"
+          ]
+        },
+        {
+          "id": "ozel-ucgen",
+          "title": "Özel üçgenler ve açıortay",
+          "note": "30-60-90 üçgeninde kenarlar 1:√3:2; 45-45-90 üçgeninde 1:1:√2 oranındadır. İç açıortay karşı kenarı komşu iki kenarın oranında böler.",
+          "examples": "Hipotenüs 12 olan 30-60-90 üçgeninin kısa dik kenarı 6, uzun dik kenarı 6√3'tür.",
+          "distinction": "Açıortay, kenarortay ve yükseklik genel üçgende farklı doğrulardır.",
+          "source": [
+            "MEB · OGM Materyal",
+            "https://ogmmateryal.eba.gov.tr/"
+          ]
         }
       ]
     }
@@ -488,6 +675,39 @@ export const studyGroups = {
           "source": [
             "MEB · Tarih çalışma materyalleri",
             "https://ogmmateryal.eba.gov.tr/beceri-temelli-kitaplar/tarih"
+          ]
+        },
+        {
+          "id": "kultur-turk",
+          "title": "İlk Türk devletlerinde kültür ve yönetim",
+          "note": "Hükümdarlık kut anlayışıyla açıklanır, töre yazılı olmayan geleneksel hukuk düzenini temsil eder. Kurultay danışma ve yönetim işlevleri taşır. Bozkır ekonomisinde hayvancılık ve ticaret önemlidir.",
+          "examples": "Kağan, hatun, yabgu, tigin, toy, tamga; kurgan mezar, balbal mezar çevresindeki taş heykel geleneği.",
+          "distinction": "Terimleri modern anayasal kurumlarla bire bir eşleştirme.",
+          "source": [
+            "MEB · OGM Materyal",
+            "https://ogmmateryal.eba.gov.tr/"
+          ]
+        },
+        {
+          "id": "eserler",
+          "title": "Türk-İslam eserleri ve bilim insanları",
+          "note": "Karahanlı dönemi Türkçe eserleri dil, siyaset ve ahlak açısından önemli kaynaklardır. İslam dünyasında Türk ve diğer bilim insanları matematik, tıp, felsefe ve coğrafya alanlarında çalışmıştır.",
+          "examples": "Yusuf Has Hacib–Kutadgu Bilig; Kaşgarlı Mahmud–Divânu Lugâti’t-Türk; Edip Ahmet Yükneki–Atabetü’l-Hakayık; Ahmed Yesevi–Divan-ı Hikmet geleneği.",
+          "distinction": "Eser-yazar-dönem eşleştirmesini birlikte öğren.",
+          "source": [
+            "MEB · OGM Materyal",
+            "https://ogmmateryal.eba.gov.tr/"
+          ]
+        },
+        {
+          "id": "selcuklu-kurum",
+          "title": "Selçuklularda yönetim ve toplumsal kurumlar",
+          "note": "İkta vergi gelirlerinin hizmet karşılığında tahsisine dayanır. Atabegler şehzadelerin eğitim ve yönetiminde görev alır. Nizamiye medreseleri Büyük Selçuklu eğitim tarihinde önemlidir.",
+          "examples": "Nizamülmülk–Siyasetname; ikta; gulam; Anadolu kervansarayları; Ahilik ve esnaf teşkilatı.",
+          "distinction": "Selçuklu iktası ile Osmanlı tımarı benzer işlevler taşısa da aynı kurumsal sistem değildir.",
+          "source": [
+            "MEB · OGM Materyal",
+            "https://ogmmateryal.eba.gov.tr/"
           ]
         }
       ]
@@ -583,6 +803,65 @@ export const studyGroups = {
             "MEB · Tarih çalışma materyalleri",
             "https://ogmmateryal.eba.gov.tr/beceri-temelli-kitaplar/tarih"
           ]
+        },
+        {
+          "id": "antlasma",
+          "title": "Osmanlı antlaşmaları ve sonuçları",
+          "note": "Antlaşmaların taraf, tarih ve sonuçlarını birbirine bağlamak siyasi değişimleri anlamayı sağlar.",
+          "examples": "1533 İstanbul (Avusturya); 1606 Zitvatorok; 1699 Karlofça; 1718 Pasarofça; 1774 Küçük Kaynarca; 1792 Yaş; 1829 Edirne; 1856 Paris; 1878 Berlin.",
+          "distinction": "Ayastefanos hükümleri Berlin Antlaşması ile önemli ölçüde değiştirildi.",
+          "source": [
+            "MEB · OGM Materyal",
+            "https://ogmmateryal.eba.gov.tr/"
+          ],
+          "table": [
+            [
+              "Antlaşma",
+              "Ayırt edici sonuç"
+            ],
+            [
+              "Zitvatorok, 1606",
+              "Avusturya ile protokol ve siyasi denge değişimi"
+            ],
+            [
+              "Karlofça, 1699",
+              "Büyük toprak kayıpları"
+            ],
+            [
+              "Küçük Kaynarca, 1774",
+              "Kırım’ın bağımsızlığı; Rus nüfuzu"
+            ],
+            [
+              "Paris, 1856",
+              "Kırım Savaşı sonu"
+            ],
+            [
+              "Berlin, 1878",
+              "Balkan siyasi düzeninin yeniden şekillenmesi"
+            ]
+          ]
+        },
+        {
+          "id": "mesrutiyet",
+          "title": "Meşrutiyetler, siyasi hareketler ve Babıâli Baskını",
+          "note": "1876’da anayasal meşrutiyet başladı, 1878’de meclis tatil edildi. 1908’de meşrutiyet yeniden işlerlik kazandı. 1909’daki siyasi kriz ve 1913’te hükümet değişikliği farklı olaylardır.",
+          "examples": "1876 I. Meşrutiyet → 1908 II. Meşrutiyet → 1909 31 Mart Olayı ve II. Abdülhamid’in tahttan indirilmesi → 23 Ocak 1913 Babıâli Baskını.",
+          "distinction": "1913 Babıâli Baskını ile 1909 31 Mart Olayı birbirine karıştırılmamalıdır.",
+          "source": [
+            "MEB · OGM Materyal",
+            "https://ogmmateryal.eba.gov.tr/"
+          ]
+        },
+        {
+          "id": "fikirler",
+          "title": "Osmanlı son dönem fikir akımları",
+          "note": "Osmanlıcılık farklı toplulukları ortak vatandaşlıkta birleştirmeyi; İslamcılık İslam birliğini; Türkçülük Türk kimliğini; Batıcılık Batı'nın bilim ve kurumlarından yararlanmayı öne çıkaran farklı düşünce akımlarıdır.",
+          "examples": "Namık Kemal, Ziya Gökalp, Yusuf Akçura, Abdullah Cevdet gibi isimlerin düşünceleri kendi tarihî bağlamında incelenir.",
+          "distinction": "Fikir akımları tek bir kişi veya tek bir yönetim dönemine indirgenemez.",
+          "source": [
+            "MEB · OGM Materyal",
+            "https://ogmmateryal.eba.gov.tr/"
+          ]
         }
       ]
     },
@@ -666,6 +945,77 @@ export const studyGroups = {
             "MEB · Tarih çalışma materyalleri",
             "https://ogmmateryal.eba.gov.tr/beceri-temelli-kitaplar/tarih"
           ]
+        },
+        {
+          "id": "cemiyet",
+          "title": "Millî Mücadele cemiyetleri ve kongreler",
+          "note": "Yerel direniş örgütleri işgallere karşı faaliyet yürüttü; Sivas Kongresi’nde millî cemiyetler Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti çatısı altında birleştirildi.",
+          "examples": "Trakya-Paşaeli, İzmir Müdafaa-i Hukuk, Doğu Anadolu Müdafaa-i Hukuk; Sivas’ta birleşme.",
+          "distinction": "Kuvayımilliye yerel silahlı direniş güçlerini ifade eder; cemiyet adı değildir.",
+          "source": [
+            "Atatürk Araştırma Merkezi",
+            "https://atam.gov.tr/"
+          ]
+        },
+        {
+          "id": "ekonomi",
+          "title": "Cumhuriyetin ekonomi kurumları ve sanayileşme",
+          "note": "İzmir İktisat Kongresi ile ekonomik bağımsızlık hedefleri tartışıldı. Özel girişim ve kamu öncülüğünde sanayileşme farklı dönemlerde birlikte uygulandı.",
+          "examples": "1923 İzmir İktisat Kongresi; 1924 İş Bankası; 1925 aşarın kaldırılması; 1933 Sümerbank; 1935 Etibank ve MTA.",
+          "distinction": "Sümerbank sanayileşme ve tekstil; Etibank madencilik ve enerjiyle ilişkilidir.",
+          "source": [
+            "Atatürk Araştırma Merkezi",
+            "https://atam.gov.tr/"
+          ],
+          "table": [
+            [
+              "Kurum / düzenleme",
+              "Yıl",
+              "Odak"
+            ],
+            [
+              "İş Bankası",
+              "1924",
+              "Bankacılık"
+            ],
+            [
+              "Sümerbank",
+              "1933",
+              "Sanayi"
+            ],
+            [
+              "Etibank",
+              "1935",
+              "Maden ve enerji"
+            ],
+            [
+              "MTA",
+              "1935",
+              "Maden araştırmaları"
+            ]
+          ]
+        },
+        {
+          "id": "siyaset",
+          "title": "Cumhuriyetin ilk siyasi partileri ve olaylar",
+          "note": "Çok partili hayata geçiş denemeleri, siyasi ve toplumsal gelişmelerle birlikte değerlendirilir.",
+          "examples": "1923 Halk Fırkası; 1924 Terakkiperver Cumhuriyet Fırkası; 1925 Şeyh Said İsyanı; 1930 Serbest Cumhuriyet Fırkası; 1930 Menemen Olayı.",
+          "distinction": "Serbest Cumhuriyet Fırkası ile Terakkiperver Cumhuriyet Fırkası farklı girişimlerdir.",
+          "source": [
+            "Atatürk Araştırma Merkezi",
+            "https://atam.gov.tr/"
+          ]
+        },
+        {
+          "id": "kadin",
+          "title": "Kadınların siyasi hakları ve toplumsal reformlar",
+          "note": "Medeni hukukta ve siyasi katılımda farklı tarihlerde değişiklikler yapıldı. Kadınlara belediye seçimlerine katılım, köy yönetimi ve milletvekili seçme-seçilme hakkı aşamalı olarak tanındı.",
+          "examples": "1930 belediye seçimleri; 1933 köy muhtarlığı ve ihtiyar heyeti; 5 Aralık 1934 milletvekili seçme ve seçilme hakkı.",
+          "distinction": "1926 Medeni Kanun siyasi hakların tümünü tek seferde tanıyan düzenleme değildir.",
+          "source": [
+            "Atatürk Araştırma Merkezi",
+            "https://atam.gov.tr/"
+          ]
         }
       ]
     },
@@ -693,6 +1043,17 @@ export const studyGroups = {
           "source": [
             "MEB · Tarih çalışma materyalleri",
             "https://ogmmateryal.eba.gov.tr/beceri-temelli-kitaplar/tarih"
+          ]
+        },
+        {
+          "id": "turkiye-1945",
+          "title": "Türkiye’nin çok partili hayata geçişi",
+          "note": "II. Dünya Savaşı sonrasında iç ve dış koşullar çok partili siyasetin gelişmesini etkiledi. 1946’da çok partili genel seçim yapıldı; 1950’de iktidar seçim yoluyla el değiştirdi.",
+          "examples": "1945 Millî Kalkınma Partisi; 1946 Demokrat Parti; 1950 genel seçimi; 1960 askerî müdahalesi; 1961 Anayasası.",
+          "distinction": "1946 ile 1950 seçimlerini sonuç ve seçim koşulları bakımından ayır.",
+          "source": [
+            "MEB · OGM Materyal",
+            "https://ogmmateryal.eba.gov.tr/"
           ]
         }
       ]
@@ -734,6 +1095,28 @@ export const studyGroups = {
           "source": [
             "AYM · Anayasa metni",
             "https://www.anayasa.gov.tr/tr/mevzuat/anayasa"
+          ]
+        },
+        {
+          "id": "tuzel",
+          "title": "Tüzel kişiler, dernek ve vakıf",
+          "note": "Tüzel kişilik, belirli kişi veya mal topluluklarının hukuk düzenince ayrı hak ve borç sahibi kabul edilmesidir. Dernek kişi topluluğu, vakıf ise belirli amaç için tahsis edilmiş mal topluluğudur.",
+          "examples": "4721 sayılı TMK m.56: dernek; m.101: vakıf. Dernek için en az yedi kurucu gerekir.",
+          "distinction": "Dernek ile vakfın kuruluş yöntemi ve organları farklıdır.",
+          "source": [
+            "Mevzuat Bilgi Sistemi · 4721 sayılı Türk Medeni Kanunu",
+            "https://www.mevzuat.gov.tr/"
+          ]
+        },
+        {
+          "id": "kaynak",
+          "title": "Hukuk kaynakları ve norm ilişkisi",
+          "note": "Anayasa, kanunlar, usulüne göre yürürlüğe konulmuş milletlerarası antlaşmalar, Cumhurbaşkanlığı kararnameleri ve yönetmelikler farklı hukukî kaynaklardır. Anayasal yetki ve norm çatışması kuralları uygulanır.",
+          "examples": "Anayasa m.11, 90, 104 ve 124. Temel haklara ilişkin antlaşma ile kanun çatışmasında m.90 hükmü önemlidir.",
+          "distinction": "CBK kanunla çelişirse kanun uygulanır; yetki alanı ayrıca değerlendirilir.",
+          "source": [
+            "AYM · 2709 sayılı Anayasa",
+            "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
           ]
         }
       ]
@@ -807,6 +1190,50 @@ export const studyGroups = {
             "AYM · Anayasa metni",
             "https://www.anayasa.gov.tr/tr/mevzuat/anayasa"
           ]
+        },
+        {
+          "id": "hak-sinir",
+          "title": "Temel hakların sınırlanması ve durdurulması",
+          "note": "Olağan sınırlama Anayasa m.13 uyarınca kanunla ve ilgili anayasal sebeplerle yapılır; hakkın özü ve ölçülülük korunur. Savaş, seferberlik ve OHAL koşullarında m.15 özel rejimi düzenler.",
+          "examples": "Ölçülülüğün elverişlilik, gereklilik ve orantılılık boyutları vardır. m.15 bazı çekirdek güvenceleri korur.",
+          "distinction": "Olağan sınırlama ile olağanüstü dönemde kullanımın durdurulması aynı değildir.",
+          "source": [
+            "AYM · 2709 sayılı Anayasa",
+            "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+          ]
+        },
+        {
+          "id": "anayasa-tarih",
+          "title": "Türk anayasa tarihi",
+          "note": "1876 Kanun-ı Esasi Osmanlı anayasal düzeninin başlangıcıdır. 1921, 1924, 1961 ve 1982 anayasaları farklı siyasi ve kurumsal yapılara aittir.",
+          "examples": "1921: millî egemenlik ve meclis hükümeti; 1924: Cumhuriyet düzeni; 1961: AYM ve çift meclis; 1982: tek meclis ve sonraki değişiklikler.",
+          "distinction": "1982 Anayasası ile ilk kabul edildiği tarih ve güncel değiştirilmiş metin birbirinden ayrılmalıdır.",
+          "source": [
+            "AYM · 2709 sayılı Anayasa",
+            "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+          ]
+        },
+        {
+          "id": "parti",
+          "title": "Siyasi partiler ve üyelik koşulları",
+          "note": "Anayasa m.68 siyasi parti kurma, üye olma ve üyelikten ayrılma hakkını düzenler. Üyelik için 18 yaş şartı ve bazı görev/statülere ilişkin yasaklar vardır; Siyasi Partiler Kanunu ek koşullar içerir.",
+          "examples": "Hâkim ve savcılar, TSK mensupları ve işçi niteliği taşımayan belirli kamu görevlileri üye olamaz. Yükseköğretim elemanları ve öğrencileri için özel düzenlemeler bulunur.",
+          "distinction": "Kamu kurumunda işçi statüsü, memur statüsüyle aynı değildir; somut şartlar güncel mevzuattan kontrol edilmelidir.",
+          "source": [
+            "AYM · 2709 sayılı Anayasa",
+            "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+          ]
+        },
+        {
+          "id": "cbk",
+          "title": "Kanun, Cumhurbaşkanlığı kararnamesi ve yönetmelik",
+          "note": "Kanun yasama organı tarafından yapılır. CBK yürütme yetkisine ilişkin konularda ve anayasal sınırlar içinde çıkarılabilir. Yönetmelik üst normların uygulanmasını sağlamak amacıyla düzenlenir.",
+          "examples": "Anayasa m.104 ve 124; münhasıran kanunla düzenlenen konularda olağan dönem CBK çıkarılamaz.",
+          "distinction": "Olağan dönem ve OHAL Cumhurbaşkanlığı kararnameleri aynı kurallara tabi değildir.",
+          "source": [
+            "AYM · 2709 sayılı Anayasa",
+            "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+          ]
         }
       ]
     },
@@ -845,6 +1272,28 @@ export const studyGroups = {
           "source": [
             "AYM · Anayasa metni",
             "https://www.anayasa.gov.tr/tr/mevzuat/anayasa"
+          ]
+        },
+        {
+          "id": "mahalli",
+          "title": "Mahallî idareler ve organları",
+          "note": "Mahallî idareler il, belediye ve köy halkının ortak yerel ihtiyaçları için kurulan kamu tüzel kişileridir. Organları ilgili kuruluş kanunlarında düzenlenir.",
+          "examples": "Belediye: başkan, meclis, encümen. İl özel idaresi: vali, il genel meclisi, il encümeni. Köy: muhtar, ihtiyar meclisi, köy derneği.",
+          "distinction": "Vali il özel idaresinde organ olsa da seçimle göreve gelen belediye başkanıyla aynı statüde değildir; büyükşehirlerde il özel idareleri kaldırılmıştır.",
+          "source": [
+            "AYM · 2709 sayılı Anayasa",
+            "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
+          ]
+        },
+        {
+          "id": "kamu-hizmet",
+          "title": "Kamu hizmeti ve kolluk",
+          "note": "Kamu hizmeti ortak ihtiyaçların karşılanmasına, kolluk kamu düzeninin korunmasına yönelir. Kamu düzeni güvenlik, esenlik ve sağlık gibi unsurlar içerir.",
+          "examples": "Belediye su hizmeti kamu hizmeti; trafik düzeni ve genel güvenliğe ilişkin önleyici faaliyetler idari kolluk örnekleridir.",
+          "distinction": "İdari kolluk önleyici, adli kolluk suç soruşturmasıyla ilişkili görevler üstlenir.",
+          "source": [
+            "AYM · 2709 sayılı Anayasa",
+            "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
           ]
         }
       ]
@@ -897,6 +1346,39 @@ export const studyGroups = {
           "source": [
             "Birleşmiş Milletler · Resmî portal",
             "https://www.un.org/"
+          ]
+        },
+        {
+          "id": "edebiyat",
+          "title": "Dünya edebiyatında eser-yazar ilişkileri",
+          "note": "Eserleri yazarları ve edebî dönemleriyle birlikte çalışmak kültür sorularında yararlıdır.",
+          "examples": "Bram Stoker–Drakula; Mary Shelley–Frankenstein; Goethe–Faust; Dostoyevski–Suç ve Ceza; Cervantes–Don Kişot.",
+          "distinction": "Aynı tür veya benzer temalar, eserlerin aynı yazara ait olduğu anlamına gelmez.",
+          "source": [
+            "Kültür ve Turizm Bakanlığı · Kütüphaneler",
+            "https://kygm.ktb.gov.tr/"
+          ]
+        },
+        {
+          "id": "sahne",
+          "title": "Türk tiyatrosu ve sineması",
+          "note": "Sahne sanatlarında sanatçı, kurum, eser ve ödül bilgileri tarihleriyle çalışılmalıdır.",
+          "examples": "Muhsin Ertuğrul, Yıldız Kenter, Müşfik Kenter, Gülriz Sururi, Haldun Dormen; Devlet Tiyatroları ve İstanbul Şehir Tiyatroları.",
+          "distinction": "Sanatçı biyografileri ve festival ödülleri resmî veya kurumsal kaynaklardan doğrulanmalıdır.",
+          "source": [
+            "Devlet Tiyatroları",
+            "https://www.devtiyatro.gov.tr/"
+          ]
+        },
+        {
+          "id": "miras-2",
+          "title": "UNESCO miras türleri ve Türkiye örnekleri",
+          "note": "Dünya Mirası Sözleşmesi kültürel ve doğal alanları, somut olmayan miras sözleşmesi ise yaşayan kültürel uygulamaları ele alır.",
+          "examples": "Kapadokya ve Göreme; Divriği Ulu Camii ve Darüşşifası; Hattuşa; geleneksel Türk kahvesi kültürü ve geleneği.",
+          "distinction": "Bir unsurun somut olmayan miras listesinde yer alması fiziksel alanın Dünya Mirası Listesi'nde olduğu anlamına gelmez.",
+          "source": [
+            "UNESCO · Türkiye miras alanları",
+            "https://whc.unesco.org/en/statesparties/tr"
           ]
         }
       ]
