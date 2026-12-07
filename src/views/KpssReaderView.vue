@@ -1,7 +1,7 @@
 <script setup>
 import { computed,ref,watch } from 'vue'
 import { RouterLink,useRoute } from 'vue-router'
-import { library,index,bySubject,byChapter,byNote,subjectPath,chapterPath,noteHash,relatedNotes,patternsForTopic,referencesForTopic,sectionsForTopic,sourceById } from '../data/kpssLibrary.js'
+import { library,index,bySubject,byChapter,byNote,subjectPath,chapterPath,noteHash,relatedNotes,patternsForTopic,referencesForTopic,sectionsForTopic,sourceById,knowledgeForTopic } from '../data/kpssLibrary.js'
 import { observed } from '../data/kpss.js'
 import { learningVisuals } from '../data/kpssLearningVisuals.js'
 import KpssLearningVisual from '../components/KpssLearningVisual.vue'
@@ -51,7 +51,15 @@ const atlasTopics={konum:'uc',jeoloji:'dag',su:'su',iklim:'iklim',tarim:'tarim',
     <div v-if="subject.id==='matematik'&&geometryModels[e.id]" class="kp-inline-links"><RouterLink :to="{path:'/kpss/matematik/geometri-laboratuvari',query:{model:geometryModels[e.id]}}">Dinamik modelde incele →</RouterLink></div>
     <KpssLearningVisual v-for="(block,i) in learningVisuals[subject.id]?.[e.id] || []" :key="e.id+'-'+i" :block="block" />
     <div v-if="e.table?.length" class="kp-table-wrap" tabindex="0" role="region" :aria-label="e.title+' karşılaştırma tablosu'"><table class="kp-table"><thead><tr><th v-for="(h,i) in e.table[0]" :key="i" scope="col">{{h}}</th></tr></thead><tbody><tr v-for="(row,j) in e.table.slice(1)" :key="j"><td v-for="(cell,k) in row" :key="k">{{cell}}</td></tr></tbody></table></div>
+    <div v-if="knowledgeForTopic(subject.id,e.id).length" class="kp-knowledge">
+     <h3>Bilgi ağı</h3>
+     <div v-for="r in knowledgeForTopic(subject.id,e.id)" :key="r.from+'-'+r.to+'-'+r.type" class="kp-knowledge-edge">
+      <span class="kp-knowledge-kind">{{r.type}}</span>
+      <div><RouterLink :to="{path:r.topic.path,hash:r.topic.hash}">{{r.topic.title}} <span aria-hidden="true">↗</span></RouterLink><p>{{r.description}}</p></div>
+     </div>
+    </div>
     <div v-if="relatedNotes(subject.id,e.id).length" class="kp-note-links"><span>İlişkili konular</span> <RouterLink v-for="r in relatedNotes(subject.id,e.id)" :key="r.id" :to="{path:r.path,hash:r.hash}">{{r.title}}</RouterLink></div>
+    <div v-if="knowledgeForTopic(subject.id,e.id).length && e.source?.[1]" class="kp-note-links"><span>Başvuru kaynağı</span><a :href="e.source[1]" target="_blank" rel="noopener noreferrer">{{e.source[0]}} ↗</a></div>
     <details v-if="patternsForTopic(subject.id,e.id).length" class="kp-topic-evidence"><summary>Bilgi ilişkileri ve kaynak referansları</summary><div class="kp-pattern-tags"><span v-for="p in patternsForTopic(subject.id,e.id)" :key="p.id" :title="p.description">{{p.title}}</span></div><p v-if="referencesForTopic(subject.id,e.id).length" class="kp-note-links"><span>İncelenen örnekler</span><span v-for="r in referencesForTopic(subject.id,e.id)" :key="r.id" class="kp-source-locator">{{sourceById(r.source)?.title}} · s. {{r.page}}, soru {{r.number}}</span></p><p class="kp-note-links"><span>Kitap kapsamı</span><span v-for="r in sectionsForTopic(subject.id,e.id)" :key="r.source+r.start" class="kp-source-locator">{{r.title}} · s. {{r.start}}{{r.end?'–'+r.end:''}}</span></p><RouterLink to="/kpss/kaynak-indeksi">Kaynak indeksini aç →</RouterLink></details>
     <div v-if="questionRefs(e).length" class="kp-note-links"><span>ÖSYM referansları</span> <a v-for="q in questionRefs(e)" :key="q.year+q.test+q.number" :href="q.url" target="_blank" rel="noopener noreferrer">{{q.year}} {{q.test}} {{q.number}} ↗</a></div>
    </article>
@@ -65,4 +73,5 @@ const atlasTopics={konum:'uc',jeoloji:'dag',su:'su',iklim:'iklim',tarim:'tarim',
 @media(max-width:1150px){.kp-mobile-outline{display:block;border:1px solid var(--kp-rule);border-radius:6px;padding:10px 14px;margin:18px 0 28px;font-size:14px}.kp-mobile-outline summary{cursor:pointer;font-weight:650}.kp-mobile-outline a{display:block;padding:5px;color:var(--kp-accent)}}
 .kp-anchor-mark{font-size:.76em;margin-left:8px;font-weight:500;opacity:0;color:var(--kp-muted)}.kp-note h2 a:hover .kp-anchor-mark,.kp-note h2 a:focus-visible .kp-anchor-mark,.kp-note:target .kp-anchor-mark{opacity:1}.kp-note-links>span{font-weight:600;display:inline-block;margin-right:9px}.kp-table-wrap:focus-visible{outline:2px solid var(--kp-accent);outline-offset:3px}
 .kp-topic-evidence{margin:14px 0;color:var(--kp-muted);font-size:.82em}.kp-topic-evidence summary{cursor:pointer;color:var(--kp-accent)}.kp-topic-evidence[open]{padding:12px 14px;background:var(--kp-panel);border-radius:8px}.kp-pattern-tags{display:flex;gap:6px;flex-wrap:wrap;margin:9px 0}.kp-pattern-tags span{padding:3px 7px;border:1px solid var(--kp-rule);border-radius:5px}.kp-source-locator{display:block!important;font-weight:400!important}.kp-topic-evidence a{color:var(--kp-accent)!important;text-decoration:underline!important}
+.kp-knowledge{margin:22px 0;padding:16px 18px;border:1px solid var(--kp-rule);border-radius:10px;background:var(--kp-subtle)}.kp-knowledge h3{font-size:.95em!important;font-weight:700;margin:0 0 8px!important}.kp-knowledge-edge{display:grid;grid-template-columns:minmax(90px,125px) minmax(0,1fr);gap:12px;align-items:start;padding:11px 0;border-top:1px solid var(--kp-rule)}.kp-knowledge-kind{font-size:.72em;font-weight:650;color:var(--kp-muted);line-height:1.45;padding-top:3px}.kp-knowledge-edge a{font-size:.9em;font-weight:650;color:var(--kp-accent);text-decoration:underline;text-underline-offset:3px}.kp-reader .kp-knowledge-edge p{font-size:.84em;line-height:1.55!important;margin:4px 0 0!important;color:var(--kp-muted)!important}@media(max-width:600px){.kp-knowledge{padding:12px}.kp-knowledge-edge{grid-template-columns:1fr;gap:4px}}
 </style>
