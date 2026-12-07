@@ -1,15 +1,13 @@
 <script setup>
 import { computed, ref, watch } from 'vue'
 import { atlasPalettes } from '../data/kpssAtlasPalettes.js'
-import { studyGroups } from '../data/kpssStudy.js'
 import { useRoute } from 'vue-router'
-import KpssGeographyIndex from '../components/KpssGeographyIndex.vue'
 import { archive, guide, observed, subjects, mapPoints } from '../data/kpss.js'
 const route=useRoute()
-const current=ref(subjects.some(s=>s.id===route.query.subject)?route.query.subject:'turkce')
-const geoMode=ref(current.value==='cografya' && route.query.mode==='map'?'map':'index')
+const current=computed(()=>route.name==='kpss-archive'?'archive':route.params.subject||'cografya')
+const geoMode=computed(()=>route.name==='kpss-atlas'?'map':'practice')
 const selected=ref(1)
-const layer=ref('uc')
+const layer=ref(typeof route.query.layer==='string'&&mapPoints.some(p=>p.topic===route.query.layer)?route.query.layer:'uc')
 let savedPalette='atlas'
 try { savedPalette=localStorage.getItem('kpss.atlas.palette')||'atlas' } catch {}
 const paletteId=ref(atlasPalettes.some(p=>p.id===savedPalette)?savedPalette:'atlas')
@@ -22,6 +20,7 @@ const topics=computed(()=>subject.value?.topics.filter(t=>t.question)||[])
 const points=computed(()=>mapPoints.filter(p=>p.topic===layer.value))
 const point=computed(()=>points.value.find(p=>p.id===selected.value)||points.value[0])
 function changeLayer(value){layer.value=value;selected.value=mapPoints.find(p=>p.topic===value).id}
+watch(()=>route.fullPath,()=>{answers.value={};if(route.name==='kpss-atlas'&&typeof route.query.layer==='string'&&mapPoints.some(p=>p.topic===route.query.layer))changeLayer(route.query.layer)})
 function choose(t,i){answers.value={...answers.value,[t.id]:i}}
 function sources(t){return observed.filter(o=>o.year===2024&&o.subject===current.value&&t.evidence?.includes(o.number))}
 const x=lon=>35+(lon-25.5)*32
@@ -32,17 +31,10 @@ const coastal=[[26.8,38.7],[27.5,37.1],[29.7,36.5],[31,37.0],[33,36.6],[35.2,37.
 </script>
 <template>
  <section class="kpss-study">
-  <header class="kpss-heading"><span class="eyebrow">SAYGIYLA SUNAR / ÇALIŞMA ALANI</span><h1>KPSS Lisans</h1><p>60 Genel Yetenek + 60 Genel Kültür • 2017–2026 kaynak arşivi</p></header>
-  <nav class="kpss-tabs" aria-label="Dersler">
-   <button v-for="s in subjects" :key="s.id" type="button" :class="{active:current===s.id}" :aria-pressed="current===s.id" @click="current=s.id;geoMode='index'">{{s.title}} <small>{{s.target}}</small></button>
-   <button type="button" :class="{active:current==='archive'}" :aria-pressed="current==='archive'" @click="current='archive'">Çıkmış sorular</button>
-  </nav>
-  <p v-if="geoMode==='practice' || !subject" class="kpss-caption">ÖSYM soruları kaynak bağlantılarında; alıştırmalar özgündür.</p>
+  <nav class="kp-breadcrumb" aria-label="Konum"><RouterLink to="/kpss">Kütüphane</RouterLink><span>/</span><RouterLink v-if="subject" :to="'/kpss/'+subject.id">{{subject.title}}</RouterLink><span v-if="subject">/</span><span>{{route.name==='kpss-atlas'?'Atlas':route.name==='kpss-archive'?'Çıkmış sorular':'Örnek sorular'}}</span></nav>
+  <h1 class="kp-page-title">{{route.name==='kpss-atlas'?'Türkiye atlası':route.name==='kpss-archive'?'Çıkmış soru arşivi':subject?subject.title+' · Örnek sorular':'Ders bulunamadı'}}</h1>
+  <p v-if="route.name==='kpss-practice'&&subject" class="kp-lead">Özgün alıştırmalar; ÖSYM soruları ayrı kaynak bağlantılarında yer alır.</p>
   <template v-if="subject">
-   <nav class="kpss-tabs" aria-label="Çalışma biçimi">
-    <button v-for="m in (current==='cografya' ? [['index','Ders notları'],['map','Harita'],['practice','Örnek sorular']] : [['index','Ders notları'],['practice','Örnek sorular']])" :key="m[0]" type="button" :aria-pressed="geoMode===m[0]" :class="{active:geoMode===m[0]}" @click="geoMode=m[0]">{{m[1]}}</button>
-   </nav>
-   <KpssGeographyIndex v-if="geoMode==='index'" :key="current" :groups="studyGroups[current]" :title="current==='cografya'?'Türkiye Coğrafyası':subject.title" :subject="current" />
    <article v-if="current==='cografya' && geoMode==='map'" class="kpss-card">
     <div class="atlas-heading"><h3>Türkiye • temsili harita</h3><label class="atlas-palette">Harita paleti <select v-model="paletteId" aria-label="Harita renk paleti"><option v-for="p in atlasPalettes" :key="p.id" :value="p.id">{{p.label}}</option></select></label></div><div class="kpss-tabs">
      <button v-for="[id,label] in mapLayers" :key="id" type="button" :aria-pressed="layer===id" :class="{active:layer===id}" @click="changeLayer(id)">{{label}}</button>
@@ -68,16 +60,17 @@ const coastal=[[26.8,38.7],[27.5,37.1],[29.7,36.5],[31,37.0],[33,36.6],[35.2,37.
    </article>
    </template>
   </template>
-  <template v-else>
+  <template v-else-if="route.name==='kpss-archive'">
    <h2>Resmî kaynak arşivi</h2><p>10 sınav yılı. Kaynak bulunması, bütün soruların incelendiği anlamına gelmez. 2021–2025 kitapçıklarından indekslenen konu referansları ayrı listelenmiştir. ÖSYM’nin kamuya açık kitapçıkları kısmi yayımlardır.</p>
    <p><a :href="guide" target="_blank" rel="noopener noreferrer">2026 ÖSYM başvuru kılavuzu ↗</a></p>
    <div class="kpss-archive"><article v-for="a in archive" :key="a.year" class="kpss-card"><h3>{{a.year}} <small>%{{a.percent}} yayın</small></h3><p>{{a.status}}<br>{{a.note}}</p><a :href="a.url" target="_blank" rel="noopener noreferrer">ÖSYM kaynağı ↗</a></article></div>
    <h2>İncelenen soru referansları</h2><article v-for="o in observed" :key="o.year+o.test+o.number" class="kpss-card kpss-ref"><span>{{o.year}} · {{o.test}} {{o.number}} — {{o.topic}}</span><a :href="o.url" target="_blank" rel="noopener noreferrer">Kitapçığa git ↗</a></article>
   </template>
+  <p v-else>Bu ders mevcut değil. <RouterLink to="/kpss">Kütüphaneye dön.</RouterLink></p>
  </section>
 </template>
 <style scoped>
-.kpss-study{max-width:1080px;margin:auto;padding:clamp(16px,4vw,48px);color:#eaf3f3;background:#10272e;border-radius:12px;font:400 1rem/1.65 system-ui,'Segoe UI',sans-serif}
-.kpss-study h1,.kpss-study h2,.kpss-study h3,.kpss-study p{color:inherit;margin:0 0 12px}.kpss-study h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.1}.kpss-study h2{font-size:1.6rem}.kpss-study h3{font-size:1.15rem}.eyebrow,.kpss-study small,.kpss-caption{color:#b3cfce;font-size:.85rem}.kpss-study a{color:#a6ebd6;text-decoration:underline}.kpss-progress,.kpss-subhead,.kpss-ref{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}.kpss-progress progress{flex:1;min-width:100px;accent-color:#8bd6c4}.kpss-tabs{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}.kpss-tabs button{font-weight:550;border-color:transparent;background:transparent;border-radius:5px}.kpss-heading h1{font-weight:750;letter-spacing:-.035em}.kpss-caption{font-size:.82rem}.kpss-study button,.kpss-study input{font:inherit;padding:8px 12px;border:1px solid #638480;background:#1d3b43;color:#f0f7f6;border-radius:8px;max-width:100%}.kpss-study button{cursor:pointer}.kpss-study button.active,.kpss-study button[aria-pressed=true]{border-color:#f9cc70;background:#3e504d}.kpss-study button:focus-visible,.kpss-study a:focus-visible,.kpss-study input:focus-visible,.kpss-map g:focus-visible{outline:3px solid #f9cc70;outline-offset:3px}.kpss-card{border:1px solid #44656a;background:#17343c;border-radius:12px;padding:16px;margin:12px 0}.kpss-quiz{border-top:1px solid #44656a;padding-top:12px}.kpss-options{display:grid;gap:7px;margin-bottom:10px}.kpss-options button{text-align:left}.kpss-options button.correct{border-color:#72dfab;background:#225c46}.kpss-options button.wrong{border-color:#ff9f99;background:#603d40}.kpss-archive{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}.kpss-archive .kpss-card{margin:0}.kpss-map{width:100%;display:block;background:#122b34;border-radius:10px}.kpss-map g{cursor:pointer}.kpss-evidence{font-size:.9rem}.kpss-subhead label{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
-.atlas-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.atlas-heading h3{margin:0}.atlas-palette{display:flex;align-items:center;gap:8px;color:#c5dbd8;font-size:.84rem}.atlas-palette select{font:inherit;color:#f0f7f6;background:#1d3b43;border:1px solid #638480;border-radius:5px;padding:6px 9px}.atlas-palette select:focus-visible{outline:2px solid #f9cc70;outline-offset:3px}
+.kpss-study{max-width:100%;margin:auto;color:var(--kp-text);font:400 var(--kp-reading-size)/1.65 system-ui,'Segoe UI',sans-serif}
+.kpss-study h1,.kpss-study h2,.kpss-study h3,.kpss-study p{color:inherit;margin:0 0 12px}.kpss-study h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.1}.kpss-study h2{font-size:1.6rem}.kpss-study h3{font-size:1.15rem}.eyebrow,.kpss-study small,.kpss-caption{color:var(--kp-muted);font-size:.85rem}.kpss-study a{color:var(--kp-accent);text-decoration:underline}.kpss-progress,.kpss-subhead,.kpss-ref{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}.kpss-progress progress{flex:1;min-width:100px;accent-color:#8bd6c4}.kpss-tabs{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}.kpss-tabs button{font-weight:550;border-color:transparent;background:transparent;border-radius:5px}.kpss-heading h1{font-weight:750;letter-spacing:-.035em}.kpss-caption{font-size:.82rem}.kpss-study button,.kpss-study input{font:inherit;padding:8px 12px;border:1px solid var(--kp-rule);background:var(--kp-panel);color:var(--kp-text);border-radius:8px;max-width:100%}.kpss-study button{cursor:pointer}.kpss-study button.active,.kpss-study button[aria-pressed=true]{border-color:var(--kp-accent);background:var(--kp-accent-bg)}.kpss-study button:focus-visible,.kpss-study a:focus-visible,.kpss-study input:focus-visible,.kpss-map g:focus-visible{outline:3px solid #f9cc70;outline-offset:3px}.kpss-card{border:1px solid var(--kp-rule);background:var(--kp-bg);border-radius:12px;padding:16px;margin:12px 0}.kpss-quiz{border-top:1px solid var(--kp-rule);padding-top:12px}.kpss-options{display:grid;gap:7px;margin-bottom:10px}.kpss-options button{text-align:left}.kpss-options button.correct{border-color:#72dfab;background:#225c46;color:#fff}.kpss-options button.wrong{border-color:#ff9f99;background:#603d40;color:#fff}.kpss-archive{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}.kpss-archive .kpss-card{margin:0}.kpss-map{width:100%;display:block;background:#122b34;border-radius:10px}.kpss-map g{cursor:pointer}.kpss-evidence{font-size:.9rem}.kpss-subhead label{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.atlas-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.atlas-heading h3{margin:0}.atlas-palette{display:flex;align-items:center;gap:8px;color:var(--kp-muted);font-size:.84rem}.atlas-palette select{font:inherit;color:var(--kp-text);background:var(--kp-panel);border:1px solid var(--kp-rule);border-radius:5px;padding:6px 9px}.atlas-palette select:focus-visible{outline:2px solid #f9cc70;outline-offset:3px}
 </style>
