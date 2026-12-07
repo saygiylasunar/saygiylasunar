@@ -454,6 +454,86 @@ export const studyGroups = {
             "MEB · OGM Materyal",
             "https://ogmmateryal.eba.gov.tr/"
           ]
+        },
+        {
+          "id": "deger-optimizasyonu",
+          "title": "Tam sayı koşulları ve en büyük/en küçük değer",
+          "note": "Değişkenlerin alabileceği değer kümesini önce belirlemek gerekir: rakamlar 0–9, pozitif tam sayılar 1 ve üzeridir; farklılık koşulu eşit değerleri dışlar. Bir toplam sabitken bir değişkeni büyütmek diğerini küçültür. Doğrusal ifadede katsayıların işaretleri ve büyüklükleri hangi değişkene büyük değer verilmesinin avantajlı olduğunu belirler. Çarpım sabit ve pozitif tam sayılarda ise olası bölen çiftleri incelenir. Kesin en büyük veya en küçük değeri kanıtlamak için hem sınırı hem o sınırı sağlayan geçerli değerleri göstermek gerekir.",
+          "examples": "Bir toplamı sabit olan iki pozitif tam sayının çarpımı, sayılar birbirine yakınlaştığında büyür. Farklılık veya basamak şartları adayları değiştirebilir.",
+          "source": [
+            "MEB · OGM Materyal ders kitapları",
+            "https://ogmmateryal.eba.gov.tr/"
+          ]
+        },
+        {
+          "id": "tek-cift",
+          "title": "Teklik, çiftlik ve işaret",
+          "note": "Tek ve çift tam sayılar sırasıyla 2k+1 ve 2k biçiminde yazılır. Toplamın tek olması terimlerden tek olanların sayısının tek olmasına; çarpımın tek olması bütün çarpanların tek olmasına bağlıdır. Bir ifadenin her zaman tek ya da çift olduğuna karar verirken izin verilen bütün kalıntı sınıfları denenebilir. İşaret incelemesi ayrı bir özelliktir: negatif çarpanların sayısı tekse çarpım negatiftir, sıfır çarpanı varsa çarpım sıfırdır. Bölmede tek-çift çıkarımı ancak bölümün tam sayı olduğu bilindiğinde yapılmalıdır.",
+          "examples": "n(n+1) daima çifttir; ardışık iki tam sayıdan biri çifttir.",
+          "source": [
+            "MEB · OGM Materyal ders kitapları",
+            "https://ogmmateryal.eba.gov.tr/"
+          ]
+        },
+        {
+          "id": "faktoriyel",
+          "title": "Faktöriyel, asal üsler ve sondaki sıfırlar",
+          "note": "n! = n·(n−1)···1 ve 0!=1. Faktöriyel oranlarında ortak çarpanlar sadeleştirilir. n! içindeki bir asal p'nin üssü ⌊n/p⌋+⌊n/p²⌋+… toplamıdır; p'nin katları bir, p²'nin katları ek bir çarpan sağlar. Sondaki sıfır sayısı 10=2·5 çarpan çiftlerinin sayısıdır. Faktöriyelde 2 daha bol olduğundan 5'in üssü belirleyicidir. Bir toplamda ortak faktöriyeli dışarı almak kalan çarpanın ilave asal üslerini kontrol etmeyi sağlar.",
+          "examples": "20! sonunda ⌊20/5⌋=4 sıfır vardır; 25! için 5+1=6 sıfır bulunur.",
+          "source": [
+            "MEB · Sıralama ve seçme",
+            "https://ogmmateryal.eba.gov.tr/panel/upload/files/he5fuhxkq3b.pdf"
+          ]
+        },
+        {
+          "id": "ardisik",
+          "title": "Ardışık sayılar ve sonlu toplamlar",
+          "note": "Sabit adımlı sayı dizisi a, a+d, …, a+(n−1)d biçiminde yazılır. Terim sayısı (son−ilk)/d+1; toplam n(ilk+son)/2'dir. Ardışık tek veya çift tam sayılarda adım 2 olur. İşaretleri dönüşümlü bir toplamda komşu terimleri gruplamak düzenli farkı görünür kılar. En küçük/en büyük değer ve sayı adedi isteklerinde önce aralığın uçlarının dahil olup olmadığı belirlenir.",
+          "examples": "4, 7, 10, 13 dizisinde dört terim vardır; toplam 34'tür.",
+          "source": [
+            "MEB · OGM Materyal ders kitapları",
+            "https://ogmmateryal.eba.gov.tr/"
+          ]
+        },
+        {
+          "id": "asal-bolen",
+          "title": "Asal sayılar ve bölen yapısı",
+          "note": "Asal sayı 1'den büyük olup sadece 1 ve kendisine pozitif tam bölünür. Aralarında asal iki sayı ayrı ayrı asal olmak zorunda değildir; ortak pozitif bölenleri yalnızca 1'dir. n=p₁^a·p₂^b… biçimindeyse pozitif bölen sayısı (a+1)(b+1)… olur. Tek bölenler için 2'nin üssü sıfır seçilir; çift bölenler kalanlardır. Asal üslerin paritesi tam kare olma koşulunu belirler.",
+          "examples": "72=2³·3² olduğundan 12 pozitif böleni vardır; 3'ü tektir.",
+          "source": [
+            "MEB · OGM Materyal ders kitapları",
+            "https://ogmmateryal.eba.gov.tr/"
+          ]
+        },
+        {
+          "id": "mutlak-deger",
+          "title": "Mutlak değer ve sayı doğrusu",
+          "note": "|x−a|, x ile a arasındaki uzaklıktır. |x−a|<r (r>0) aralık içini, |x−a|>r aralığın dışını ifade eder. Birden çok mutlak değer içeren ifadede işaret değiştiren noktalar sayı doğrusunu bölgelere ayırır; her bölgede ifade farklı bir doğrusal biçim alır. Elde edilen çözümün ilgili bölgeye uyup uymadığı kontrol edilir.",
+          "examples": "|x−4|≤2 eşitsizliği 2≤x≤6 aralığını verir.",
+          "source": [
+            "MEB · OGM Materyal ders kitapları",
+            "https://ogmmateryal.eba.gov.tr/"
+          ]
+        },
+        {
+          "id": "kumeler",
+          "title": "Kümeler, kapsama ve ortak elemanlar",
+          "note": "Kümelerde eleman olmak ile alt küme olmak farklı ilişkilerdir. Birleşim en az bir kümede, kesişim her iki kümede bulunan elemanları kapsar. Sonlu iki kümede s(A∪B)=s(A)+s(B)−s(A∩B). Tümleyen belirlenen evrensel kümeye göredir. n elemanlı kümenin 2ⁿ alt kümesi vardır çünkü her eleman için dahil etme veya etmeme kararı alınır.",
+          "examples": "En az bir etkinliğe katılanları sayarken iki etkinliğe birden katılanlar iki kez sayılmamalıdır.",
+          "source": [
+            "MEB · Sıralama ve seçme",
+            "https://ogmmateryal.eba.gov.tr/panel/upload/files/he5fuhxkq3b.pdf"
+          ]
+        },
+        {
+          "id": "tanimli-islem",
+          "title": "Tanımlı işlemler ve işlem özellikleri",
+          "note": "Yeni bir işlem simgesi verildiğinde alışılmış toplama veya çarpma özellikleri otomatik olarak geçerli değildir. Önce tanımda yer alan girdiler doğru konumlarına yerleştirilir. Değişme, birleşme, birim ve ters eleman özellikleri verilen kurala göre ayrı ayrı araştırılır. İç içe ifadelerde en içteki işlem önce yapılır.",
+          "examples": "a★b=2a+b tanımında 1★3=5, 3★1=7; işlem değişmeli değildir.",
+          "source": [
+            "MEB · OGM Materyal ders kitapları",
+            "https://ogmmateryal.eba.gov.tr/"
+          ]
         }
       ]
     },
@@ -618,6 +698,26 @@ export const studyGroups = {
             "MEB · OGM Materyal",
             "https://ogmmateryal.eba.gov.tr/"
           ]
+        },
+        {
+          "id": "sayma-yontemleri",
+          "title": "Permütasyon, kombinasyon ve sayma",
+          "note": "Bir işlem birbirini dışlayan alternatiflerle gerçekleşiyorsa sayılar toplanır; ardışık seçimlerde seçenek sayıları çarpılır. Sıra sonucu değiştiriyorsa P(n,r)=n!/(n−r)!; sıra önem taşımıyorsa C(n,r)=n!/[r!(n−r)!] kullanılır. Tekrara izin verilip verilmemesi modelin bir parçasıdır. Özdeş nesnelerin dizilişlerinde aynı sonucu oluşturan yer değiştirmeler bölünür.",
+          "examples": "Altı kişiden başkan ve yardımcı seçmek 6·5; iki kişilik eş görevli ekip seçmek 6·5/2 farklı sonuç verir.",
+          "source": [
+            "MEB · Sıralama ve seçme",
+            "https://ogmmateryal.eba.gov.tr/panel/upload/files/he5fuhxkq3b.pdf"
+          ]
+        },
+        {
+          "id": "faiz",
+          "title": "Basit ve bileşik faiz",
+          "note": "Basit faiz başlangıç anaparası üzerinden her dönem aynı tutarda hesaplanır: A=P(1+rt). Bileşik faiz her dönemin sonunda oluşan toplamı yeni anapara kabul eder: A=P(1+r)^t. Oran ve süre aynı dönem birimine çevrilmelidir. Yüzde değişimi ile parasal değişim ayrı niceliklerdir.",
+          "examples": "1000 TL, yıllık %10 ve iki dönem için basit modelde 1200; bileşik modelde 1210 TL olur. Vergi ve masraf yok varsayılmıştır.",
+          "source": [
+            "MEB · OGM Materyal ders kitapları",
+            "https://ogmmateryal.eba.gov.tr/"
+          ]
         }
       ]
     },
@@ -682,6 +782,36 @@ export const studyGroups = {
           "examples": "Hipotenüs 12 olan 30-60-90 üçgeninin kısa dik kenarı 6, uzun dik kenarı 6√3'tür.",
           "source": [
             "MEB · OGM Materyal",
+            "https://ogmmateryal.eba.gov.tr/"
+          ]
+        },
+        {
+          "id": "ucgen-kenar",
+          "title": "Üçgende açı-kenar ilişkileri",
+          "note": "Üçgenin büyük açısının karşısında büyük kenar bulunur. Pozitif üç uzunluğun üçgen oluşturması için her kenar diğer ikisinin farkından büyük, toplamından küçük olmalıdır. Eşitlik durumunda üçgen çöker. Dik üçgende dik kenarların kareleri toplamı hipotenüsün karesidir; bu bağıntının tersi de diklik göstergesidir.",
+          "examples": "Kenarları 4 ve 7 olan bir üçgenin üçüncü kenarı 3 ile 11 arasında olmalı, uçlara eşit olmamalıdır.",
+          "source": [
+            "MEB · Üçgende yardımcı elemanlar",
+            "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/9/mat/files/basic-html/page44.html"
+          ]
+        },
+        {
+          "id": "ucgen-merkez",
+          "title": "Açıortay, kenarortay, yükseklik ve merkezler",
+          "note": "Kenarortay karşı kenarı iki eş uzunluğa ayırır; ağırlık merkezi kenarortayı köşeden itibaren 2:1 oranında böler. Açıortay açıyı iki eş açıya ayırır ve karşı kenarı komşu kenarların oranında böler. Yükseklik karşı kenarın doğrultusuna diktir; geniş açılı üçgende uzantıya inebilir. İç açıortaylar içteğet merkezinde, orta dikmeler çevrel çember merkezinde kesişir. Bu doğrular genel bir üçgende aynı doğru değildir.",
+          "examples": "İkizkenar üçgende tepe noktasından tabana inen açıortay, kenarortay ve yükseklik çakışır.",
+          "source": [
+            "MEB · Üçgende yardımcı elemanlar",
+            "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/kazanim_kavrama/9/mat/files/basic-html/page44.html"
+          ]
+        },
+        {
+          "id": "kati-cisim",
+          "title": "Katı cisimler: alan, hacim ve köşegen",
+          "note": "Prizma ve silindirde hacim taban alanı × yükseklik; piramit ve konide aynı taban ve yükseklikteki hacim bunun üçte biridir. Küre hacmi 4πr³/3, yüzey alanı 4πr²'dir. Dikdörtgen prizmanın cisim köşegeni √(a²+b²+c²) ile hesaplanır. Benzer katılarda uzunluk k, yüzey alanı k², hacim k³ oranında değişir. Açınım alan hesabına, kesit ise iç geometrinin anlaşılmasına yardım eder.",
+          "examples": "Bir küpün ayrıtı iki katına çıkarsa yüzey alanı dört, hacmi sekiz katına çıkar.",
+          "source": [
+            "MEB · OGM Materyal ders kitapları",
             "https://ogmmateryal.eba.gov.tr/"
           ]
         }
@@ -920,6 +1050,56 @@ export const studyGroups = {
             "MEB · OGM Materyal",
             "https://ogmmateryal.eba.gov.tr/"
           ]
+        },
+        {
+          "id": "zitvatorok",
+          "title": "Zitvatorok Antlaşması (1606)",
+          "note": "1593–1606 Osmanlı-Habsburg savaşını bitiren antlaşma diplomatik statü ilişkisinde değişimi ifade eder. Osmanlı tarafının Avusturya hükümdarına yönelik önceki üstünlük protokolü yerini daha eşit bir diplomatik hitaba bırakmıştır. Metinlerin farklı sürümleri ve ödeme hükümleri tarih yazımında önem taşır. Bu değişim, Karlofça'daki kapsamlı toprak kayıplarıyla aynı şey değildir: Zitvatorok'ta öncelikle savaşın bitişi ve hükümdarlık protokolü öne çıkar.",
+          "examples": "İstanbul Antlaşması (1533) → Zitvatorok (1606) → Karlofça (1699): diplomatik statü ve toprak hükümleri ayrı eksenlerde izlenir.",
+          "source": [
+            "TDV · Zitvatorok Antlaşması",
+            "https://islamansiklopedisi.org.tr/zitvatorok-antlasmasi"
+          ]
+        },
+        {
+          "id": "karlofca",
+          "title": "Karlofça Antlaşması (1699)",
+          "note": "1683 sonrası Osmanlı Devleti ile Kutsal İttifak arasındaki savaşların sonucunda imzalandı. Avusturya, Lehistan ve Venedik ile barış düzenlendi; Rusya ile 1700 İstanbul Antlaşması ayrı yapıldı. Osmanlı önemli ölçüde toprak kaybetti. Macaristan'ın büyük bölümü Avusturya'ya, Podolya Lehistan'a, Mora Venedik'e bırakıldı. Antlaşma, savaşla ele geçirilen bölgelerin diplomasi masasında paylaşılması ve güç dengesinin değişmesi üzerinden anlaşılmalıdır.",
+          "examples": "Mora–Venedik, Podolya–Lehistan ve Macaristan–Avusturya ilişkisi; Rusya–Azak için 1700 İstanbul Antlaşması.",
+          "source": [
+            "TDV · Karlofça",
+            "https://islamansiklopedisi.org.tr/karlofca"
+          ]
+        },
+        {
+          "id": "prut",
+          "title": "Prut Antlaşması (1711)",
+          "note": "Osmanlı-Rus ilişkilerinde 1700 İstanbul Antlaşması ile Rusya'nın elde ettiği Azak ve Karadeniz'e ulaşma imkânını geriletme hedefi öne çıktı. Prut seferinden sonra yapılan antlaşma Azak'ın Osmanlı'ya geri verilmesini öngördü. Bu, Karlofça sonrasında kaybedilen yerleri geri alma siyasetinin bir örneğidir; Karadeniz'in Rus ticaretine açılmasını sağlayan Küçük Kaynarca ile ters yönde bir değişimdir.",
+          "examples": "1700 İstanbul → 1711 Prut → 1774 Küçük Kaynarca: Azak ve Karadeniz statüsü.",
+          "source": [
+            "TDV · Prut Antlaşması",
+            "https://islamansiklopedisi.org.tr/prut-antlasmasi"
+          ]
+        },
+        {
+          "id": "pasarofca",
+          "title": "Pasarofça Antlaşması (1718)",
+          "note": "Osmanlı Devleti ile Avusturya ve Venedik arasındaki savaşların sonunda yapıldı. Belgrad ve Banat Avusturya'ya bırakılırken Mora'nın Osmanlı'da kalması kabul edildi. Antlaşma sonrasında başlayan Lale Devri, savaş sonrası diplomasi ve kültürel temasların arttığı bir dönemdir. Askerî toprak kaybı ile reform ve kültür hareketlerini aynı olay değil, birbirini izleyen süreçler olarak değerlendirmek gerekir.",
+          "examples": "Karlofça'da Mora Venedik'e bırakılmış, Pasarofça'da Osmanlı'da kalmıştır; Belgrad'ın statüsü ise 1739'da yeniden değişmiştir.",
+          "source": [
+            "TDV · Pasarofça Antlaşması",
+            "https://islamansiklopedisi.org.tr/pasarofca-antlasmasi"
+          ]
+        },
+        {
+          "id": "kucuk-kaynarca",
+          "title": "Küçük Kaynarca Antlaşması (1774)",
+          "note": "1768–1774 Osmanlı-Rus savaşının ardından Kırım Osmanlı siyasi egemenliğinden ayrılarak bağımsız kabul edildi; 1783'te Rusya tarafından ilhak edildi. Rusya'ya bazı kaleler ve deniz ticareti imkânları tanındı; Osmanlı savaş tazminatı üstlendi. Kırım'ın bağımsızlaştırılması ile doğrudan Rusya'ya katılması aynı tarih değildir. Karadeniz'in kapalı deniz statüsündeki dönüşüm de antlaşmanın uzun vadeli önemini açıklar.",
+          "examples": "Kırım'ın statüsü: Osmanlı'ya bağlı hanlık → 1774 bağımsızlık → 1783 Rus ilhakı.",
+          "source": [
+            "TDV · Küçük Kaynarca",
+            "https://islamansiklopedisi.org.tr/kucuk-kaynarca-antlasmasi"
+          ]
         }
       ]
     },
@@ -1092,6 +1272,36 @@ export const studyGroups = {
           "source": [
             "Atatürk Araştırma Merkezi",
             "https://atam.gov.tr/"
+          ]
+        },
+        {
+          "id": "gumru",
+          "title": "Gümrü Antlaşması (1920)",
+          "note": "Doğu Cephesi'ndeki askerî başarıların ardından TBMM Hükümeti ile Ermenistan arasında 2–3 Aralık 1920 gecesi imzalandı. TBMM Hükümeti'nin ilk uluslararası antlaşması olması siyasi temsil açısından önemlidir. Ancak Ermenistan'daki yönetim değişikliği nedeniyle onaylanıp yürürlüğe girmedi. Doğu sınırının sonraki düzeni Moskova ve Kars antlaşmalarıyla kuruldu. İmzalanma ile yürürlüğe girme ayrı hukukî aşamalardır.",
+          "examples": "Gümrü: ilk imza ve doğu cephesi; Moskova: Sovyet Rusya; Kars: Güney Kafkas cumhuriyetleri.",
+          "source": [
+            "Atatürk Ansiklopedisi · Doğu Cephesi",
+            "https://ataturkansiklopedisi.gov.tr/detay/334/Mill%C3%AE-M%C3%BCcadele%E2%80%99de-Do%C4%9Fu-Cephesi"
+          ]
+        },
+        {
+          "id": "moskova",
+          "title": "Moskova Antlaşması (1921)",
+          "note": "16 Mart 1921'de TBMM Hükümeti ve Sovyet Rusya arasında imzalandı. Kars ve Ardahan'ın Türkiye'de kalması, Batum'un Gürcistan'a bırakılması ve Türkiye'nin limandan belirli koşullarla yararlanması düzenlendi. Tarafların birbirlerine zorla kabul ettirilen antlaşmaları tanımaması egemenlik yaklaşımıyla ilişkilidir. Bu düzenleme Kars Antlaşması'nın temelini oluşturur; Batum Misakımillî hedefleriyle ilgili önemli bir sınır uzlaşmasıdır.",
+          "examples": "Moskova'da muhatap Sovyet Rusya, Kars'ta Ermenistan, Azerbaycan ve Gürcistan Sovyet cumhuriyetleridir.",
+          "source": [
+            "Atatürk Ansiklopedisi · Moskova Antlaşması",
+            "https://ataturkansiklopedisi.gov.tr/detay/360/moskova-antlasmasi"
+          ]
+        },
+        {
+          "id": "kars",
+          "title": "Kars Antlaşması (1921)",
+          "note": "13 Ekim 1921'de TBMM Hükümeti ile Ermenistan, Azerbaycan ve Gürcistan Sovyet cumhuriyetleri arasında Sovyet Rusya'nın katılımıyla imzalandı. Moskova'da belirlenen sınır ve statü hükümlerini ilgili Kafkas cumhuriyetleri açısından pekiştirdi. Nahçıvan'ın Azerbaycan himayesinde özerk bölge statüsü ve Batum'un Gürcistan'a bırakılması bölgesel düzenin parçalarıdır. Doğu sınırının oluşumu tek bir antlaşma adıyla değil Gümrü–Moskova–Kars zinciriyle açıklanır.",
+          "examples": "Gümrü yürürlüğe girmedi; Moskova ile Kars arasındaki devamlılık taraflar ve sınır hükümleri üzerinden kurulur.",
+          "source": [
+            "Atatürk Ansiklopedisi · Kars Antlaşması",
+            "https://ataturkansiklopedisi.gov.tr/detay/528/Kars-Antla%C5%9Fmas%C4%B1"
           ]
         }
       ]
