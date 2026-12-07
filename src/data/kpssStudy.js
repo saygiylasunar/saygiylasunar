@@ -23,6 +23,28 @@ export const studyGroups = {
           "source": [
             "MEB · OGM Materyal ders anlatımları",
             "https://ogmmateryal.eba.gov.tr/ders-sunulari"
+          ],
+          "table": [
+            [
+              "İlişki",
+              "Ölçüt",
+              "Örnek"
+            ],
+            [
+              "Neden",
+              "Gerekçe gerçekleşmiş",
+              "Yağdığı için dönmüş."
+            ],
+            [
+              "Amaç",
+              "Hedefin gerçekleşmesi şart değil",
+              "Görmek için geldi."
+            ],
+            [
+              "Koşul",
+              "Yargı başka duruma bağlı",
+              "Gelirsen konuşuruz."
+            ]
           ]
         },
         {
@@ -139,6 +161,28 @@ export const studyGroups = {
           "source": [
             "MEB · OGM Materyal ders anlatımları",
             "https://ogmmateryal.eba.gov.tr/ders-sunulari"
+          ],
+          "table": [
+            [
+              "Biçim",
+              "Cümledeki işlev",
+              "Örnek"
+            ],
+            [
+              "İsim-fiil",
+              "Eylemi isimleştirir",
+              "Yüzmek sağlıklıdır."
+            ],
+            [
+              "Sıfat-fiil",
+              "İsmi eylemle niteler",
+              "Yüzen çocuk güldü."
+            ],
+            [
+              "Zarf-fiil",
+              "Başka eylemi niteler",
+              "Yüzerek karşıya geçti."
+            ]
           ]
         },
         {
@@ -425,6 +469,28 @@ export const studyGroups = {
           "source": [
             "MEB · OGM Materyal ders kitapları",
             "https://ogmmateryal.eba.gov.tr/"
+          ],
+          "table": [
+            [
+              "Model",
+              "Sabit tutulan nicelik",
+              "Bağıntı"
+            ],
+            [
+              "Doğru orantı",
+              "Birim başına oran",
+              "y/x=k"
+            ],
+            [
+              "Ters orantı",
+              "İki değişkenin çarpımı",
+              "xy=k"
+            ],
+            [
+              "Sabit fark",
+              "İki değişkenin farkı",
+              "y−x=k"
+            ]
           ]
         },
         {
@@ -485,6 +551,24 @@ export const studyGroups = {
           "source": [
             "MEB · OGM Materyal ders kitapları",
             "https://ogmmateryal.eba.gov.tr/"
+          ],
+          "table": [
+            [
+              "İstenen sonuç",
+              "Gerekli ölçüt"
+            ],
+            [
+              "Kesin",
+              "Tüm mümkün düzenlerde doğru"
+            ],
+            [
+              "Mümkün",
+              "En az bir tutarlı düzen"
+            ],
+            [
+              "İmkânsız",
+              "Hiçbir tutarlı düzen yok"
+            ]
           ]
         },
         {
@@ -695,6 +779,32 @@ export const studyGroups = {
           "source": [
             "MEB · Tarih çalışma materyalleri",
             "https://ogmmateryal.eba.gov.tr/beceri-temelli-kitaplar/tarih"
+          ],
+          "table": [
+            [
+              "Hak veya yükümlülük",
+              "Kime / neye ilişkin"
+            ],
+            [
+              "Mîrî mülkiyet",
+              "Devlet"
+            ],
+            [
+              "Tasarruf hakkı",
+              "Üretici"
+            ],
+            [
+              "Tımar geliri",
+              "Hizmet karşılığı gelir tahsisi"
+            ],
+            [
+              "Cizye",
+              "Belirli kişilerden alınan şahıs vergisi"
+            ],
+            [
+              "Öşür",
+              "Tarımsal ürün"
+            ]
           ]
         },
         {
@@ -857,6 +967,36 @@ export const studyGroups = {
           "source": [
             "MEB · Tarih çalışma materyalleri",
             "https://ogmmateryal.eba.gov.tr/beceri-temelli-kitaplar/tarih"
+          ],
+          "table": [
+            [
+              "İlke",
+              "Belirleyici işlev"
+            ],
+            [
+              "Cumhuriyetçilik",
+              "Egemenliğin ve siyasi temsilin kaynağı"
+            ],
+            [
+              "Milliyetçilik",
+              "Ulusal birlik ve bağımsızlık"
+            ],
+            [
+              "Halkçılık",
+              "Ayrıcalıksız yurttaşlık"
+            ],
+            [
+              "Devletçilik",
+              "Ekonomik kalkınmada devletin rolü"
+            ],
+            [
+              "Laiklik",
+              "Dinî otorite ile devlet ve hukuk düzeninin ayrılması"
+            ],
+            [
+              "İnkılapçılık",
+              "Dönüşümün sürdürülmesi"
+            ]
           ]
         },
         {
@@ -1018,6 +1158,28 @@ export const studyGroups = {
           "source": [
             "Mevzuat Bilgi Sistemi · 4721 sayılı Türk Medeni Kanunu",
             "https://www.mevzuat.gov.tr/"
+          ],
+          "table": [
+            [
+              "Ölçüt",
+              "Dernek",
+              "Vakıf"
+            ],
+            [
+              "Kurucu unsur",
+              "Kişi topluluğu",
+              "Tahsis edilen mal ve haklar"
+            ],
+            [
+              "Süreklilik",
+              "Üyelik ve organların iradesi",
+              "Belirli ve sürekli amaç"
+            ],
+            [
+              "Ortak özellik",
+              "Ayrı tüzel kişilik",
+              "Ayrı tüzel kişilik"
+            ]
           ]
         },
         {
@@ -1094,6 +1256,28 @@ export const studyGroups = {
           "source": [
             "AYM · Anayasa metni",
             "https://www.anayasa.gov.tr/tr/mevzuat/anayasa"
+          ],
+          "table": [
+            [
+              "İnceleme",
+              "Norm denetimi",
+              "Bireysel başvuru"
+            ],
+            [
+              "Konu",
+              "Normun Anayasa'ya uygunluğu",
+              "Kamu gücü nedeniyle hak ihlali"
+            ],
+            [
+              "Amaç",
+              "Anayasal norm düzenini koruma",
+              "İhlalin tespiti ve giderilmesi"
+            ],
+            [
+              "Başvuru",
+              "Anayasa ve kanundaki yetkili başvuru usulleri",
+              "Kabul edilebilirlik şartlarına tabi bireyler"
+            ]
           ]
         },
         {
@@ -1160,6 +1344,28 @@ export const studyGroups = {
           "source": [
             "AYM · Anayasa metni",
             "https://www.anayasa.gov.tr/tr/mevzuat/anayasa"
+          ],
+          "table": [
+            [
+              "Ölçüt",
+              "Hiyerarşi",
+              "İdari vesayet"
+            ],
+            [
+              "Tüzel kişilik",
+              "Aynı",
+              "Ayrı"
+            ],
+            [
+              "Yetkinin dayanağı",
+              "Örgüt içi ast-üst ilişkisi",
+              "Kanunla belirlenen özel yetki"
+            ],
+            [
+              "Denetim kapsamı",
+              "Yetki sınırları içinde genel iç denetim",
+              "Kanunun öngördüğü sınır ve konu"
+            ]
           ]
         },
         {
@@ -1218,6 +1424,24 @@ export const studyGroups = {
           "source": [
             "Birleşmiş Milletler · Resmî portal",
             "https://www.un.org/"
+          ],
+          "table": [
+            [
+              "Örgüt",
+              "Temel işlev"
+            ],
+            [
+              "NATO",
+              "Kolektif savunma"
+            ],
+            [
+              "Avrupa Konseyi",
+              "İnsan hakları, demokrasi ve hukuk devleti"
+            ],
+            [
+              "Avrupa Birliği",
+              "Ekonomik ve siyasi bütünleşme"
+            ]
           ]
         },
         {
