@@ -1,5 +1,6 @@
 <template>
-  <div class="site-shell">
+  <RouterView v-if="route.meta.kpssLayout" />
+  <div v-else class="site-shell">
     <SiteHeader />
     <main id="main-content">
       <RouterView v-slot="{ Component }">
