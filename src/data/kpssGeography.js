@@ -356,6 +356,95 @@ export const geographyGroups = [
             "Buzul dönemleri, güncel alüvyal ve kıyı şekilleri"
           ]
         ]
+      },
+      {
+        "id": "volkan-katalog",
+        "title": "Türkiye'nin volkanik dağları ve sahaları",
+        "note": "Türkiye'de volkanik relief dört belirgin coğrafi küme üzerinden incelenebilir. Doğu Anadolu'da Ağrı, Tendürek, Süphan ve Nemrut; İç Anadolu'da Erciyes, Melendiz, Hasan, Karadağ ve Karacadağ; Güneydoğu'da Karacadağ; Batı Anadolu'da Kula volkanik sahası başlıca örneklerdir. Kula bir tek büyük dağ değil, çok sayıda küçük volkan konisi ve lav alanının bulunduğu sahadır.\n\nAynı ad farklı coğrafi nesneler için kullanılabilir: İç Anadolu Karacadağ'ı ile Güneydoğu Karacadağ'ı ayrı yerlerdir. Bitlis Nemrut volkanı ile Adıyaman Nemrut Dağı da birbirinden ayrılmalıdır. Liste KPSS için çekirdek katalogdur; Türkiye'nin bütün jeolojik volkan merkezlerinin bilimsel envanteri değildir.",
+        "source": [
+          "MEB OGM · Coğrafya 10, volkanizma",
+          "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite1/files/basic-html/page30.html"
+        ],
+        "table": [
+          [
+            "Bölge",
+            "Başlıca örnekler"
+          ],
+          [
+            "Doğu Anadolu",
+            "Büyük ve Küçük Ağrı, Tendürek, Süphan, Nemrut (Bitlis)"
+          ],
+          [
+            "İç Anadolu",
+            "Erciyes, Hasan, Melendiz, Karadağ, Karacadağ"
+          ],
+          [
+            "Güneydoğu Anadolu",
+            "Karacadağ"
+          ],
+          [
+            "Ege",
+            "Kula (Manisa) volkanik sahası"
+          ]
+        ]
+      },
+      {
+        "id": "volkan-dogu",
+        "title": "Doğu Anadolu volkanik dağları",
+        "note": "Ağrı volkanik kütlesi Türkiye'nin doğu ucuna yakınken Süphan ve Nemrut Van Gölü havzasıyla ilişkilidir. Tendürek ise Ağrı ile Van illeri arasındaki volkanik kuşağın örneğidir. Van Gölü'nün batısındaki Bitlis Nemrut kalderası, volkanik çöküntü ve göl ilişkisini gözlemlemek için önemlidir. Bu dağlar aynı bölgesel volkanizma kuşağı içinde bulunsa da her biri farklı oluşum geçmişine ve yüzey biçimine sahiptir.\n\nYüksek zirvelerde buzullaşmanın izleri de bulunabilir; volkanik köken ile daha sonra gelişen buzul aşındırması birbirini dışlamaz.",
+        "source": [
+          "MEB OGM · Coğrafya 10, volkanizma",
+          "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite1/files/basic-html/page30.html"
+        ],
+        "table": [
+          [
+            "Dağ",
+            "Konumsal ilişki"
+          ],
+          [
+            "Ağrı",
+            "Türkiye'nin doğusu, Iğdır–Ağrı çevresi"
+          ],
+          [
+            "Tendürek",
+            "Ağrı–Van çevresi"
+          ],
+          [
+            "Süphan",
+            "Van Gölü'nün kuzeyi"
+          ],
+          [
+            "Nemrut",
+            "Van Gölü'nün batısı, Bitlis"
+          ]
+        ]
+      },
+      {
+        "id": "volkan-ic",
+        "title": "İç Anadolu volkanik dağları",
+        "note": "Erciyes Kayseri'nin güneyinde, Hasan Dağı Aksaray–Niğde çevresinde, Melendiz Niğde ve Aksaray çevresinde yer alır. Karadağ (Karaman) ve İç Anadolu Karacadağ'ı da bölgenin volkanik yükseltilerindendir. Volkanizmanın oluşturduğu tüf ve ignimbirit örtüleri, Kapadokya'daki farklı dirençli kayaçların aşınmasıyla gelişen şekillerin jeolojik zeminini sağlar. Peribacaları doğrudan volkan konisi değil, volkanik malzemenin sonradan aşınmasıyla gelişen şekillerdir.",
+        "source": [
+          "MEB OGM · Coğrafya 10, volkanizma",
+          "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite1/files/basic-html/page30.html"
+        ]
+      },
+      {
+        "id": "volkan-karacadag",
+        "title": "Güneydoğu Karacadağ ve bazalt örtüleri",
+        "note": "Diyarbakır–Şanlıurfa çevresindeki Karacadağ volkanizması geniş bazaltik lav ve piroklastik kayaç sahaları meydana getirmiştir. Lavların yayılması geniş yüzey örtüleri oluşturabilir; bu durum yüksek ve dar bir volkan konisiyle aynı relief biçimi değildir. Siverek'teki sütun bazaltları, lavın soğuma ve büzülmesiyle gelişen çatlak sistemlerinin örneğidir. Karacadağ adı İç Anadolu'daki aynı adlı yükseltiyle karıştırılmamalıdır.",
+        "source": [
+          "MTA · Siverek sütun bazaltları ve jeolojik miras",
+          "https://bulten.mta.gov.tr/makale/detay/670"
+        ]
+      },
+      {
+        "id": "volkan-kula",
+        "title": "Kula volkanik sahası",
+        "note": "Manisa'nın Kula çevresinde volkanizma küçük koniler ve lav örtüleriyle temsil edilir. Tek bir zirveye odaklanan dağ listesinden farklı olarak bir volkanik saha, çeşitli püskürme merkezleri ve ürünlerinin oluşturduğu daha geniş coğrafi alanı ifade eder. Bu nedenle Kula'nın yer şekillerini Erciyes gibi tek bir büyük koninin geometrisiyle açıklamak doğru olmaz.",
+        "source": [
+          "MEB OGM · Coğrafya 10, volkanizma",
+          "https://ogmmateryal.eba.gov.tr/panel/upload/etkilesimli/kitap/cografya/10/unite1/files/basic-html/page30.html"
+        ]
       }
     ]
   },
@@ -1066,6 +1155,93 @@ export const geographyGroups = [
         "source": [
           "ETKB · Elektrik enerjisi",
           "https://enerji.gov.tr/bilgi-merkezi-enerji-elektrik"
+        ]
+      },
+      {
+        "id": "mermer",
+        "title": "Mermer ve doğal taş: jeolojik ve ticari sınıflandırma",
+        "note": "Jeolojik anlamda mermer, kalker veya dolomit gibi karbonatlı kayaçların başkalaşıma uğramasıyla gelişir. Ticarette mermer adı daha geniş bir doğal taş grubunu kapsayabilir: traverten, kalker, granit ve diyabaz gibi farklı kökenli taşlar da kesilip parlatılabildikleri için bu sektörde birlikte değerlendirilir.\n\nTraverten çözünmüş karbonatın çökelmesiyle, granit ise magmanın derinde kristalleşmesiyle oluşur. Bunların mermer ticareti kapsamında satılması aynı jeolojik kökeni taşıdıkları anlamına gelmez. Ocak, işleme tesisi ve ticari ürün adı da ayrı bilgi türleridir.",
+        "source": [
+          "MTA · Mermer",
+          "https://www.mta.gov.tr/bilgi-merkezi/maden-hammadde-kiymetli-tas/endustriyel-hammaddeler/mermer"
+        ],
+        "table": [
+          [
+            "Taş",
+            "Jeolojik süreç"
+          ],
+          [
+            "Mermer",
+            "Karbonatlı kayaçların başkalaşımı"
+          ],
+          [
+            "Traverten",
+            "Karbonat çökelmesi"
+          ],
+          [
+            "Granit",
+            "Magmanın derinde soğuması"
+          ],
+          [
+            "Bazalt",
+            "Lavın yüzeyde katılaşması"
+          ]
+        ]
+      },
+      {
+        "id": "dogaltas-katalog",
+        "title": "Türkiye'nin doğal taş üretim bölgeleri ve ürünleri",
+        "note": "Enerji ve Tabii Kaynaklar Bakanlığı'nın tanınmış ticari taş çeşitleri listesi, doğal taşların yörelerle ilişkilendirilmesi için kullanışlı bir başlangıçtır. Afyon Şeker, Bilecik Bej, Manyas Beyaz, Milas Leylak, Akşehir Siyah, Elazığ Vişne, Denizli Traverten ve Gemlik Diyabaz örnekleri, hem bölgesel uzmanlaşmayı hem de ticari adların farklı jeolojik taşları kapsadığını gösterir.\n\nBu katalog ticari çeşit adlarını gösterir; güncel ruhsatlı ocak sayısı, rezerv sıralaması veya tüm yatakların koordinat listesi değildir. Üretim ve rezerv verileri ayrı tarihli kaynaklarla ele alınmalıdır.",
+        "source": [
+          "ETKB · Doğal taşlar",
+          "https://www.enerji.gov.tr/bilgimerkezi-tabikaynaklar-dogaltaslar"
+        ],
+        "table": [
+          [
+            "Yöreyle ilişkili ticari ad",
+            "İl/çevre"
+          ],
+          [
+            "Afyon Şeker",
+            "Afyonkarahisar"
+          ],
+          [
+            "Bilecik Bej",
+            "Bilecik"
+          ],
+          [
+            "Manyas Beyaz",
+            "Balıkesir"
+          ],
+          [
+            "Milas Leylak",
+            "Muğla"
+          ],
+          [
+            "Akşehir Siyah",
+            "Konya/Akşehir"
+          ],
+          [
+            "Elazığ Vişne",
+            "Elazığ"
+          ],
+          [
+            "Denizli Traverten",
+            "Denizli"
+          ],
+          [
+            "Gemlik Diyabaz",
+            "Bursa/Gemlik"
+          ]
+        ]
+      },
+      {
+        "id": "traverten-kaynak",
+        "title": "Traverten ve oniks doğal taşları",
+        "note": "Karbonatça zengin suların taşıdığı çözünmüş maddeler, yüzeye ulaştıklarında koşulların değişmesiyle çökelebilir. Pamukkale doğal traverten oluşumunun tanınmış örneğidir. Denizli'de traverten ve mermer potansiyel alanları MTA tarafından da araştırılmıştır. Oniks mermeri olarak pazarlanan bazı taşlar, bantlı karbonat çökeltileridir; mineralojik oniks ile ticari oniks mermeri kavramları aynı değildir. Turistik doğal oluşum ile ocakta çıkarılan doğal taşın kullanım ve koruma statüsü birbirinden ayrılır.",
+        "source": [
+          "MTA · Denizli doğal taş potansiyel etüt raporu",
+          "https://eticaret.mta.gov.tr/index.php?product_id=12009&route=product%2Fproduct"
         ]
       }
     ]
