@@ -14,6 +14,10 @@ const previous=computed(()=>siblings.value[position.value-1])
 const next=computed(()=>siblings.value[position.value+1])
 const sources=computed(()=>[...new Map((chapter.value?.entries||[]).filter(e=>e.source?.[1]).map(e=>[e.source[1],e.source])).values()])
 function questionRefs(e){return observed.filter(o=>o.subject===subject.value?.id&&o.studyId===e.id)}
+function paragraphs(note){
+ // Do not split abbreviations or decimal expressions heuristically; authored blank lines are the only paragraph boundary.
+ return note.split(/\n\s*\n/).filter(Boolean)
+}
 const atlasTopics={konum:'uc',jeoloji:'dag',su:'su',iklim:'iklim',tarim:'tarim',maden:'maden',ekonomi:'sanayi'}
 </script>
 <template>
@@ -37,10 +41,9 @@ const atlasTopics={konum:'uc',jeoloji:'dag',su:'su',iklim:'iklim',tarim:'tarim',
   <details class="kp-mobile-outline"><summary>Bu bölümde</summary><RouterLink v-for="e in chapter.entries" :key="e.id" :to="{path:chapterPath(subject,chapter),hash:noteHash(subject,e)}">{{e.title}}</RouterLink></details>
   <div class="kp-reader">
    <article v-for="e in chapter.entries" :key="e.id" :id="noteHash(subject,e).slice(1)" class="kp-note">
-    <h2><RouterLink :to="{path:chapterPath(subject,chapter),hash:noteHash(subject,e)}">{{e.title}}</RouterLink></h2><p>{{e.note}}</p>
-    <p v-if="e.examples" class="kp-example"><strong>{{subject.id==='cografya'?'ÖRNEKLER VE YÖRELER':'ÖRNEK / UYGULAMA'}}</strong>{{e.examples}}</p>
+    <h2><RouterLink :to="{path:chapterPath(subject,chapter),hash:noteHash(subject,e)}">{{e.title}}</RouterLink></h2><p v-for="(paragraph,i) in paragraphs(e.note)" :key="i">{{paragraph}}</p>
+    <p v-if="e.examples && !e.table?.length" class="kp-example">{{e.examples}}</p>
     <div v-if="e.table?.length" class="kp-table-wrap"><table class="kp-table"><thead><tr><th v-for="(h,i) in e.table[0]" :key="i" scope="col">{{h}}</th></tr></thead><tbody><tr v-for="(row,j) in e.table.slice(1)" :key="j"><td v-for="(cell,k) in row" :key="k">{{cell}}</td></tr></tbody></table></div>
-    <p v-if="e.distinction" class="kp-distinction"><strong>Ayırt edici bilgi</strong>{{e.distinction}}</p>
     <div v-if="relatedNotes(subject.id,e.id).length" class="kp-note-links">İlişkili konular: <RouterLink v-for="r in relatedNotes(subject.id,e.id)" :key="r.id" :to="{path:r.path,hash:r.hash}">{{r.title}}</RouterLink></div>
     <div v-if="questionRefs(e).length" class="kp-note-links">Çıkmış soru referansı: <a v-for="q in questionRefs(e)" :key="q.year+q.test+q.number" :href="q.url" target="_blank" rel="noopener noreferrer">{{q.year}} {{q.test}} {{q.number}} ↗</a></div>
    </article>
