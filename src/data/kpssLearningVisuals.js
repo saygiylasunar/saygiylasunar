@@ -98,7 +98,7 @@ export const learningVisuals = {
     ],
     "ovalar": [
       {
-        "type": "flow",
+        "type": "compare",
         "title": "Ova oluşumunun farklı yolları",
         "items": [
           [
@@ -340,7 +340,7 @@ export const learningVisuals = {
         "type": "model",
         "title": "Aynı nüfustan üç yoğunluk",
         "kind": "density",
-        "caption": "Pay ve payda değiştikçe ölçülen olgu değişir; nüfus ve tarım alanı sabit tutulmuştur."
+        "caption": "Nüfus 100.000, tarımsal nüfus 20.000 ve toplam yüzölçümü 1.000 km² olarak sabit tutulur; yalnız tarım alanı değişir."
       }
     ],
     "nufus-piramidi": [
@@ -374,7 +374,7 @@ export const learningVisuals = {
     ],
     "afet": [
       {
-        "type": "flow",
+        "type": "compare",
         "title": "Tehlikeden afet riskine",
         "items": [
           [
@@ -391,6 +391,62 @@ export const learningVisuals = {
           ]
         ],
         "caption": "Tehlike aynı kalsa bile maruziyet ve kırılganlık azaltıldığında risk değişir."
+      }
+    ],
+    "morfoloji": [
+      {
+        "type": "callout",
+        "title": "Yüksek bir yüzey mutlaka dik değildir",
+        "text": "Erzurum–Kars Platosu'nun yüksekliği kış koşullarını etkiler. Buna karşılık mekanizasyonu belirleyen doğrudan değişken tarlanın eğimidir. Yükselti ve eğimi aynı harita değişkeni olarak ele almak yanlış sonuç üretir.",
+        "tone": "insight"
+      }
+    ],
+    "kiyi": [
+      {
+        "type": "callout",
+        "title": "Kıyıdan içeriye uzanan koridor",
+        "text": "Ege'nin doğu-batı doğrultulu vadileri denizel havanın ve ulaşım hatlarının içeriye erişmesine yardımcı olur. Aynı enlemde ve denizden eşit uzaklıktaki iki yerde dağların uzanışı farklıysa denizellik de farklı olabilir.",
+        "tone": "insight"
+      }
+    ],
+    "rejim": [
+      {
+        "type": "callout",
+        "title": "Akımın gecikmesi",
+        "text": "Kar yağışı suyu havzada geçici olarak depolar. Hava ısındığında erime başlar; akımın zirvesi yağışın gerçekleştiği aydan sonraya kayabilir. Bu yüzden yağış ve debi grafikleri aynı şeyi ölçmez.",
+        "tone": "context"
+      }
+    ],
+    "vejetasyon": [
+      {
+        "type": "callout",
+        "title": "Sıcaklık yeterli, su yetersiz olabilir",
+        "text": "Akdeniz kıyılarında sıcaklık uzun bir büyüme dönemine izin verse de yazın su açığı bitki gelişimini sınırlandırabilir. Sulama, sıcaklığın değil su dengesinin getirdiği sınırı değiştirir.",
+        "tone": "insight"
+      }
+    ],
+    "nadas": [
+      {
+        "type": "callout",
+        "title": "Toprak yönetiminde iki hedef",
+        "text": "Nadas su biriktirmeye, baklagilli münavebe ise azot döngüsü ve hastalık baskısının yönetilmesine katkı sağlayabilir. Arazinin çıplak bırakılması su ve rüzgâr erozyonuna karşı korumayı azaltabilir.",
+        "tone": "context"
+      }
+    ],
+    "tekstil": [
+      {
+        "type": "callout",
+        "title": "Hammadde taşınabilir, yetiştirme koşulu taşınamaz",
+        "text": "Pamuk tarımı iklim ve suya bağlıdır. Pamuklu dokuma ise satın alınan lifle çalışabilir. Kayseri'deki tekstil ile Çukurova'daki pamuk tarımı üretim zincirinin farklı aşamalarını gösterir.",
+        "tone": "insight"
+      }
+    ],
+    "goc": [
+      {
+        "type": "callout",
+        "title": "Net göç hareketliliğin tamamını göstermez",
+        "text": "Bir kent aynı yıl 20.000 kişi alıp 20.000 kişi verebilir. Net göç sıfırdır; buna rağmen 40.000 kişilik giriş-çıkış hareketi vardır. Yaş ve meslek bileşimi de değişebilir.",
+        "tone": "insight"
       }
     ]
   },
@@ -554,6 +610,22 @@ export const learningVisuals = {
         ],
         "caption": "Yazım farkı, dil bilgisel görevin yazıda gösterilmesidir."
       }
+    ],
+    "kok": [
+      {
+        "type": "callout",
+        "title": "Biçim benzerliği kök birliği değildir",
+        "text": "Yüzmek ve yüz (surat) sözcüklerinde ortak ses dizisi bulunur ancak anlam ilişkileri farklıdır. Kök çözümlemesi, biçim ortaklığının yanında anlam bağını da gerektirir.",
+        "tone": "insight"
+      }
+    ],
+    "ses": [
+      {
+        "type": "callout",
+        "title": "Değişim hangi tarafta gerçekleşti?",
+        "text": "Kitap → kitabı örneğinde kökün son ünsüzü yumuşar. Kitap + da → kitapta örneğinde ekin ünsüzü sertleşir. Sonuçta iki farklı ses değişimini belirleyen, değişen sesin kökte mi ekte mi olduğudur.",
+        "tone": "insight"
+      }
     ]
   },
   "matematik": {
@@ -664,6 +736,38 @@ export const learningVisuals = {
         "title": "Özel dik üçgenlerin geometrisi",
         "kind": "triangle",
         "caption": "30–60–90 oranı 1:√3:2, 45–45–90 oranı 1:1:√2'dir."
+      }
+    ],
+    "ebob": [
+      {
+        "type": "callout",
+        "title": "Aynı sayılar, farklı problem yapısı",
+        "text": "12 ve 18 birimlik malzemeyi eşit ve en büyük parçalara ayırmak EBOB=6 gerektirir. 12 ve 18 birimde bir tekrar eden iki olayın ilk pozitif ortak tekrarı EKOK=36'dır. Ölçüt, bölmek mi eşzamanlı tekrar bulmak mı istediğindir.",
+        "tone": "insight"
+      }
+    ],
+    "us": [
+      {
+        "type": "callout",
+        "title": "Karekökün işareti",
+        "text": "√(x²) her gerçek x için |x| değeridir. Örneğin x=−3 ise √9=3. Kare almak işaret bilgisini kaybettirdiğinden karekök işlemi her zaman başlangıçtaki işareti geri getirmez.",
+        "tone": "context"
+      }
+    ],
+    "denklem": [
+      {
+        "type": "callout",
+        "title": "Çözümü koruyan dönüşüm",
+        "text": "x=−2 denkleminde iki tarafın karesini almak x²=4 verir. Yeni denklem x=2'yi de kabul eder. Bu yüzden kare alma sonrasında aday çözümler ilk denklemde kontrol edilir.",
+        "tone": "insight"
+      }
+    ],
+    "grafik": [
+      {
+        "type": "callout",
+        "title": "Yüzde ile yüzde puanı",
+        "text": "%20'den %30'a yükselmek 10 yüzde puanıdır. Başlangıç değerine göre artış (30−20)/20=%50 olur. Aynı değişim farklı referans birimleriyle ifade edilmektedir.",
+        "tone": "insight"
       }
     ]
   },
@@ -941,6 +1045,22 @@ export const learningVisuals = {
         ],
         "caption": "Dönemin gelişmeleri çözülen uyuşmazlık ve kurulan ilişki üzerinden okunur."
       }
+    ],
+    "toprak": [
+      {
+        "type": "callout",
+        "title": "Mülkiyet, tasarruf ve gelir aynı hak değildir",
+        "text": "Mîrî arazinin mülkiyeti devlete aitken üretici araziyi kullanabilir, sipahi ise hizmet karşılığında vergi gelirinden yararlanabilir. Aynı arazi üzerinde farklı hukukî ve ekonomik ilişkiler kurulmuştur.",
+        "tone": "insight"
+      }
+    ],
+    "ilkeler": [
+      {
+        "type": "callout",
+        "title": "Reformlar birden fazla ilkeyle ilişkilendirilebilir",
+        "text": "Tevhid-i Tedrisat eğitim kurumlarını birleştirir; millî birlik ve laik eğitim düzeni açısından farklı işlevleri vardır. İlke ilişkisini kurarken reformun hangi sonucunun vurgulandığı önemlidir.",
+        "tone": "context"
+      }
     ]
   },
   "vatandaslik": {
@@ -1097,6 +1217,22 @@ export const learningVisuals = {
           ]
         ],
         "caption": "Hukuka uygunluk, işlemdeki bu unsurlar üzerinden değerlendirilir."
+      }
+    ],
+    "dallar": [
+      {
+        "type": "callout",
+        "title": "Kamu kurumu her işleminde kamu gücü kullanmaz",
+        "text": "Bir belediyenin özel hukuk hükümlerine tabi sözleşmesi ile idari yaptırım kararı farklı hukukî ilişkiler doğurabilir. Tarafın adı değil, yetkinin niteliği ve ilişkinin hukukî rejimi belirleyicidir.",
+        "tone": "insight"
+      }
+    ],
+    "aym": [
+      {
+        "type": "callout",
+        "title": "İki başvuru, iki farklı inceleme nesnesi",
+        "text": "Norm denetiminde hukuk kuralının Anayasa'ya uygunluğu incelenir. Bireysel başvuruda ise kamu gücünün bir temel hakkı ihlal edip etmediği değerlendirilir. Bireysel başvuru genel bir temyiz yolu değildir.",
+        "tone": "context"
       }
     ]
   },
