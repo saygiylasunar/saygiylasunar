@@ -1,9 +1,11 @@
 <script setup>
-import { computed } from 'vue'
+import { computed,ref,watch } from 'vue'
 import { RouterLink,useRoute } from 'vue-router'
 import { library,index,bySubject,byChapter,byNote,subjectPath,chapterPath,noteHash,relatedNotes } from '../data/kpssLibrary.js'
 import { observed } from '../data/kpss.js'
 const route=useRoute()
+const mobileOutline=ref(null)
+watch(()=>route.fullPath,()=>{if(mobileOutline.value)mobileOutline.value.open=false})
 const subject=computed(()=>bySubject(route.params.subject))
 const chapter=computed(()=>byChapter(subject.value,route.params.chapter))
 const missing=computed(()=>!!route.params.subject&&(!subject.value||(!!route.params.chapter&&!chapter.value)))
@@ -38,14 +40,14 @@ const atlasTopics={konum:'uc',jeoloji:'dag',su:'su',iklim:'iklim',tarim:'tarim',
   <nav class="kp-breadcrumb" aria-label="Konum"><RouterLink to="/kpss">Kütüphane</RouterLink><span>/</span><RouterLink :to="subjectPath(subject)">{{subject.title}}</RouterLink><span>/</span><span>{{chapter.title}}</span></nav>
   <p class="kp-kicker">BÖLÜM {{String(position+1).padStart(2,'0')}} · {{chapter.entries.length}} KONU</p><h1 class="kp-page-title">{{chapter.title}}</h1>
   <div v-if="subject.id==='cografya'&&atlasTopics[chapter.id]" class="kp-inline-links"><RouterLink :to="{path:'/kpss/cografya/atlas',query:{layer:atlasTopics[chapter.id]}}">Haritada incele →</RouterLink></div>
-  <details class="kp-mobile-outline"><summary>Bu bölümde</summary><RouterLink v-for="e in chapter.entries" :key="e.id" :to="{path:chapterPath(subject,chapter),hash:noteHash(subject,e)}">{{e.title}}</RouterLink></details>
+  <details ref="mobileOutline" class="kp-mobile-outline"><summary>Bu bölümde</summary><RouterLink v-for="e in chapter.entries" :key="e.id" :to="{path:chapterPath(subject,chapter),hash:noteHash(subject,e)}">{{e.title}}</RouterLink></details>
   <div class="kp-reader">
    <article v-for="e in chapter.entries" :key="e.id" :id="noteHash(subject,e).slice(1)" class="kp-note">
-    <h2><RouterLink :to="{path:chapterPath(subject,chapter),hash:noteHash(subject,e)}">{{e.title}}</RouterLink></h2><p v-for="(paragraph,i) in paragraphs(e.note)" :key="i">{{paragraph}}</p>
+    <h2><RouterLink :to="{path:chapterPath(subject,chapter),hash:noteHash(subject,e)}">{{e.title}}<span class="kp-anchor-mark" aria-hidden="true">#</span></RouterLink></h2><p v-for="(paragraph,i) in paragraphs(e.note)" :key="i">{{paragraph}}</p>
     <p v-if="e.examples" class="kp-example">{{e.examples}}</p>
-    <div v-if="e.table?.length" class="kp-table-wrap"><table class="kp-table"><thead><tr><th v-for="(h,i) in e.table[0]" :key="i" scope="col">{{h}}</th></tr></thead><tbody><tr v-for="(row,j) in e.table.slice(1)" :key="j"><td v-for="(cell,k) in row" :key="k">{{cell}}</td></tr></tbody></table></div>
-    <div v-if="relatedNotes(subject.id,e.id).length" class="kp-note-links">İlişkili konular: <RouterLink v-for="r in relatedNotes(subject.id,e.id)" :key="r.id" :to="{path:r.path,hash:r.hash}">{{r.title}}</RouterLink></div>
-    <div v-if="questionRefs(e).length" class="kp-note-links">Çıkmış soru referansı: <a v-for="q in questionRefs(e)" :key="q.year+q.test+q.number" :href="q.url" target="_blank" rel="noopener noreferrer">{{q.year}} {{q.test}} {{q.number}} ↗</a></div>
+    <div v-if="e.table?.length" class="kp-table-wrap" tabindex="0" role="region" :aria-label="e.title+' karşılaştırma tablosu'"><table class="kp-table"><thead><tr><th v-for="(h,i) in e.table[0]" :key="i" scope="col">{{h}}</th></tr></thead><tbody><tr v-for="(row,j) in e.table.slice(1)" :key="j"><td v-for="(cell,k) in row" :key="k">{{cell}}</td></tr></tbody></table></div>
+    <div v-if="relatedNotes(subject.id,e.id).length" class="kp-note-links"><span>İlişkili konular</span> <RouterLink v-for="r in relatedNotes(subject.id,e.id)" :key="r.id" :to="{path:r.path,hash:r.hash}">{{r.title}}</RouterLink></div>
+    <div v-if="questionRefs(e).length" class="kp-note-links"><span>ÖSYM referansları</span> <a v-for="q in questionRefs(e)" :key="q.year+q.test+q.number" :href="q.url" target="_blank" rel="noopener noreferrer">{{q.year}} {{q.test}} {{q.number}} ↗</a></div>
    </article>
   </div>
   <details class="kp-sources"><summary>Başvuru kaynakları ({{sources.length}})</summary><p>Özgün çalışma notlarıdır. Kaynaklar başvuru niteliğindedir; soru sıklığı iddiası taşımaz.</p><ul><li v-for="s in sources" :key="s[1]"><a :href="s[1]" target="_blank" rel="noopener noreferrer">{{s[0]}} ↗</a></li></ul></details>
@@ -55,4 +57,5 @@ const atlasTopics={konum:'uc',jeoloji:'dag',su:'su',iklim:'iklim',tarim:'tarim',
 <style scoped>
 .kp-mobile-outline{display:none}
 @media(max-width:1150px){.kp-mobile-outline{display:block;border:1px solid var(--kp-rule);border-radius:6px;padding:10px 14px;margin:18px 0 28px;font-size:14px}.kp-mobile-outline summary{cursor:pointer;font-weight:650}.kp-mobile-outline a{display:block;padding:5px;color:var(--kp-accent)}}
+.kp-anchor-mark{font-size:.76em;margin-left:8px;font-weight:500;opacity:0;color:var(--kp-muted)}.kp-note h2 a:hover .kp-anchor-mark,.kp-note h2 a:focus-visible .kp-anchor-mark,.kp-note:target .kp-anchor-mark{opacity:1}.kp-note-links>span{font-weight:600;display:inline-block;margin-right:9px}.kp-table-wrap:focus-visible{outline:2px solid var(--kp-accent);outline-offset:3px}
 </style>
