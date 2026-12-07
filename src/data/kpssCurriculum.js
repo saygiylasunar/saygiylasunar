@@ -970,7 +970,14 @@ export const curriculum = [
     "subject": "tarih",
     "title": "Atatürk dönemi dış politika",
     "notes": [
-      "tarih/dis"
+      "tarih/dis",
+      "tarih/musul-1926",
+      "tarih/mubadele",
+      "tarih/balkan-antanti",
+      "tarih/montro",
+      "tarih/sadabat",
+      "tarih/hatay",
+      "tarih/milletler-cemiyeti"
     ],
     "researchTargets": [
       "Musul",
@@ -984,7 +991,65 @@ export const curriculum = [
       "Sadabat",
       "Hatay"
     ],
-    "status": "inventory"
+    "status": "inventory",
+    "researchEvidence": [
+      {
+        "target": "Musul",
+        "notes": [
+          "tarih/musul-1926"
+        ],
+        "scope": "Antlaşma tarihi, tarafları, yer, sınır ve petrol gelir hükmü.",
+        "status": "first-pass"
+      },
+      {
+        "target": "Nüfus mübadelesi",
+        "notes": [
+          "tarih/mubadele"
+        ],
+        "scope": "Sözleşme, kapsam, istisnalar.",
+        "status": "first-pass"
+      },
+      {
+        "target": "Balkan Antantı",
+        "notes": [
+          "tarih/balkan-antanti"
+        ],
+        "scope": "Tarih, yer, taraflar ve amaç.",
+        "status": "first-pass"
+      },
+      {
+        "target": "Montrö",
+        "notes": [
+          "tarih/montro"
+        ],
+        "scope": "Tarih, yer ve rejim değişimi; taraf listesi ayrıntılandırılacak.",
+        "status": "first-pass"
+      },
+      {
+        "target": "Sadabat",
+        "notes": [
+          "tarih/sadabat"
+        ],
+        "scope": "Tarih, yer, taraflar ve yükümlülük.",
+        "status": "first-pass"
+      },
+      {
+        "target": "Hatay",
+        "notes": [
+          "tarih/hatay"
+        ],
+        "scope": "Statü, devlet, katılma kararı ve devir.",
+        "status": "first-pass"
+      },
+      {
+        "target": "Milletler Cemiyeti",
+        "notes": [
+          "tarih/milletler-cemiyeti"
+        ],
+        "scope": "Türkiye üyeliği ve ilgili uyuşmazlıklar.",
+        "status": "first-pass"
+      }
+    ]
   },
   {
     "id": "tarih/sahsiyet",
@@ -1080,7 +1145,12 @@ export const curriculum = [
       "cografya/delta",
       "cografya/karst-ayrinti",
       "cografya/volkan-tipleri",
-      "cografya/dag-zirve"
+      "cografya/dag-zirve",
+      "cografya/volkan-katalog",
+      "cografya/volkan-dogu",
+      "cografya/volkan-ic",
+      "cografya/volkan-karacadag",
+      "cografya/volkan-kula"
     ],
     "researchTargets": [
       "Volkanik dağlar bölgesel katalog",
@@ -1090,7 +1160,21 @@ export const curriculum = [
       "Ovalar katalog",
       "Kıyı tipleri ve örnekleri"
     ],
-    "status": "inventory"
+    "status": "inventory",
+    "researchEvidence": [
+      {
+        "target": "Volkanik dağlar bölgesel katalog",
+        "notes": [
+          "cografya/volkan-katalog",
+          "cografya/volkan-dogu",
+          "cografya/volkan-ic",
+          "cografya/volkan-karacadag",
+          "cografya/volkan-kula"
+        ],
+        "scope": "MEB çekirdek bölgesel dağılış; bilimsel tüm merkezler envanteri değil.",
+        "status": "first-pass"
+      }
+    ]
   },
   {
     "id": "cografya/iklim",
@@ -1290,7 +1374,10 @@ export const curriculum = [
       "cografya/maden-2",
       "cografya/dekoratif",
       "cografya/tuz",
-      "cografya/komur"
+      "cografya/komur",
+      "cografya/mermer",
+      "cografya/dogaltas-katalog",
+      "cografya/traverten-kaynak"
     ],
     "researchTargets": [
       "Demir",
@@ -1311,7 +1398,19 @@ export const curriculum = [
       "Petrol",
       "Doğal gaz"
     ],
-    "status": "inventory"
+    "status": "inventory",
+    "researchEvidence": [
+      {
+        "target": "Mermer ve doğal taş",
+        "notes": [
+          "cografya/mermer",
+          "cografya/dogaltas-katalog",
+          "cografya/traverten-kaynak"
+        ],
+        "scope": "Jeolojik sınıflandırma ve seçili ticari ürünler; tüm yataklar veya güncel rezervler değil.",
+        "status": "first-pass"
+      }
+    ]
   },
   {
     "id": "cografya/enerji",
