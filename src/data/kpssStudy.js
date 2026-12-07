@@ -554,6 +554,34 @@ export const studyGroups = {
           ],
           "table": [
             [
+              "Olay ilişkisi",
+              "Matematiksel ölçüt"
+            ],
+            [
+              "Bağımsız",
+              "P(A∩B)=P(A)·P(B)"
+            ],
+            [
+              "Ayrık",
+              "P(A∩B)=0"
+            ],
+            [
+              "Birleşim",
+              "P(A∪B)=P(A)+P(B)−P(A∩B)"
+            ]
+          ]
+        },
+        {
+          "id": "mantik",
+          "title": "Tablo, grafik ve sayısal mantık",
+          "note": "Sayısal mantık sorularında amaç verileri uygun bir temsil sistemine dönüştürmektir. Satırlar kişiler, sütunlar zaman veya görevler olabilir. Önce kesin koşulları yerleştir, çelişkili hücreleri ele, kalan olasılıkları diğer koşullarla birleştir. Bir seçenek yalnız bazı mümkün düzenlerde doğruysa 'kesinlikle' sorusunu cevaplamaz; tüm mümkün düzenlerde doğrulanmalıdır. 'Olabilir' için en az bir tutarlı örnek yeterlidir.",
+          "examples": "3 kişi × 3 gün yerleşiminde önce kesin eşleşmeleri yaz, çakışan hücreleri ele.",
+          "source": [
+            "MEB · OGM Materyal ders kitapları",
+            "https://ogmmateryal.eba.gov.tr/"
+          ],
+          "table": [
+            [
               "İstenen sonuç",
               "Gerekli ölçüt"
             ],
@@ -569,16 +597,6 @@ export const studyGroups = {
               "İmkânsız",
               "Hiçbir tutarlı düzen yok"
             ]
-          ]
-        },
-        {
-          "id": "mantik",
-          "title": "Tablo, grafik ve sayısal mantık",
-          "note": "Sayısal mantık sorularında amaç verileri uygun bir temsil sistemine dönüştürmektir. Satırlar kişiler, sütunlar zaman veya görevler olabilir. Önce kesin koşulları yerleştir, çelişkili hücreleri ele, kalan olasılıkları diğer koşullarla birleştir. Bir seçenek yalnız bazı mümkün düzenlerde doğruysa 'kesinlikle' sorusunu cevaplamaz; tüm mümkün düzenlerde doğrulanmalıdır. 'Olabilir' için en az bir tutarlı örnek yeterlidir.",
-          "examples": "3 kişi × 3 gün yerleşiminde önce kesin eşleşmeleri yaz, çakışan hücreleri ele.",
-          "source": [
-            "MEB · OGM Materyal ders kitapları",
-            "https://ogmmateryal.eba.gov.tr/"
           ]
         },
         {
