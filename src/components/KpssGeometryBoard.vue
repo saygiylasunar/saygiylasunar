@@ -1,14 +1,13 @@
 <script setup>
 import { ref, computed, onMounted, onBeforeUnmount, watch, nextTick } from 'vue'
 import JXG from 'jsxgraph'
-import 'jsxgraph/distrib/jsxgraph.css'
 import katex from 'katex'
 import 'katex/dist/katex.min.css'
 
 const props=defineProps({mode:{type:String,default:'triangle'}})
 const host=ref(null),error=ref(''),values=ref([]),medians=ref(true),altitudes=ref(false),bisectors=ref(false)
 const a=ref(1),b=ref(0),c=ref(-2)
-let board, observer, themeObserver, helperGroups={}, updateMeasurements=()=>{}
+let board, observer, themeObserver, helperGroups={}, updateMeasurements=()=>{}, lastWidth=0,lastHeight=0
 const fmt=n=>Number.isFinite(n)?new Intl.NumberFormat('tr-TR',{maximumFractionDigits:2}).format(n):'—'
 const formula=computed(()=>({
  triangle:String.raw`A=\frac{bh}{2},\quad \alpha+\beta+\gamma=180^\circ`,
@@ -23,7 +22,7 @@ function colors(){
 }
 function destroy(){observer?.disconnect();observer=null;if(board){JXG.JSXGraph.freeBoard(board);board=null}helperGroups={}}
 function init(){
- destroy();error.value='';values.value=[];if(!host.value)return
+ destroy();error.value='';values.value=[];lastWidth=0;lastHeight=0;if(!host.value)return
  try{
   const p=colors()
   board=JXG.JSXGraph.initBoard(host.value.id,{boundingbox:[-6,4,6,-4],keepaspectratio:true,axis:false,showNavigation:false,showCopyright:false,pan:{enabled:false},zoom:{enabled:false},keyboard:{enabled:true}})
@@ -68,7 +67,7 @@ function init(){
    updateMeasurements=()=>{const d=b.value*b.value-4*a.value*c.value;values.value=[['a',fmt(a.value)],['b',fmt(b.value)],['c',fmt(c.value)],['Diskriminant',a.value===0?'—':fmt(d)],['Tepe noktası',a.value===0?'—':'('+fmt(-b.value/(2*a.value))+'; '+fmt(c.value-b.value*b.value/(4*a.value))+')'],['Grafik türü',a.value===0?'Doğrusal / sabit':a.value>0?'Yukarı açılan':'Aşağı açılan']]}
   }
   board.on('update',updateMeasurements);board.update();updateMeasurements()
-  if(typeof ResizeObserver!=='undefined'){observer=new ResizeObserver(()=>{if(board&&host.value?.clientWidth&&host.value?.clientHeight){board.resizeContainer(host.value.clientWidth,host.value.clientHeight);board.update()}});observer.observe(host.value)}
+  if(typeof ResizeObserver!=='undefined'){observer=new ResizeObserver(()=>{const w=host.value?.clientWidth,h=host.value?.clientHeight;if(board&&w&&h&&(w!==lastWidth||h!==lastHeight)){lastWidth=w;lastHeight=h;board.resizeContainer(w,h,true);board.update()}});observer.observe(host.value)}
  }catch(e){destroy();error.value='Geometri motoru başlatılamadı.';console.error(e)}
 }
 watch([medians,altitudes,bisectors],()=>{for(const [key,enabled] of Object.entries({medians:medians.value,altitudes:altitudes.value,bisectors:bisectors.value}))for(const el of helperGroups[key]||[])el.setAttribute({visible:enabled});board?.update()})
@@ -92,3 +91,7 @@ onBeforeUnmount(()=>{themeObserver?.disconnect();destroy()})
   <button type="button" class="kg-reset" @click="reset">Başlangıç görünümü</button>
  </div>
 </template>
+
+<style scoped>
+.kg-board :deep(svg text){user-select:none;cursor:default}.kg-board :deep(.JXGtext){font-family:system-ui,sans-serif;margin:0;padding:0;background:transparent}.kg-board :deep(.JXGinfobox){border:0}.kg-board :deep(:focus-visible){outline:2px dotted var(--kp-accent)}
+</style>
