@@ -594,9 +594,8 @@ export const studyGroups = {
         {
           "id": "asya",
           "title": "Asya Hun, Göktürk ve Uygur",
-          "note": "Asya Hunları Mete döneminde güçlendi. Göktürkler Türk adını devlet adı olarak kullandı; Orhun yazıtları II. Göktürk dönemindendir. Uygurlar yerleşik kültür ve yazılı eserleriyle öne çıkar.",
+          "note": "İlk Türk devletlerini yalnız hükümdar sıralamasıyla değil, siyasi örgütlenme ve toplumsal dönüşümle karşılaştırmak gerekir. Asya Hunlarında Mete döneminde bozkır siyasi birliği ve askerî örgütlenme belirginleşti. Göktürkler Türk adını devlet adı olarak kullandı; II. Göktürk döneminin Orhun Yazıtları iktidar, halk ve siyasi tecrübe ilişkisini yansıtır. Uygurlarda yerleşik şehir hayatı, ticaret, farklı dinî gelenekler ve yazılı kültür gelişti. Göçebe ve yerleşik hayat arasında mutlak bir kopuş değil, ekonomik ve kültürel ağırlık değişimi söz konusudur.",
           "examples": "Kut, kurultay, töre, ikili teşkilat; Bilge Kağan, Kül Tigin, Tonyukuk.",
-          "distinction": "Kut anlayışı hükümdarlık yetkisinin ilahi kökenini ifade eder; modern halk egemenliği değildir.",
           "source": [
             "MEB · Tarih çalışma materyalleri",
             "https://ogmmateryal.eba.gov.tr/beceri-temelli-kitaplar/tarih"
@@ -605,9 +604,8 @@ export const studyGroups = {
         {
           "id": "islam",
           "title": "Türklerin İslamiyet’i kabulü",
-          "note": "Talas Savaşı (751) Abbasiler ve Tang arasında gerçekleşti; Türklerin İslamlaşması uzun bir süreçtir. Karahanlılar, Gazneliler ve Büyük Selçuklular farklı siyasi yapılardır.",
+          "note": "Türk topluluklarının İslamlaşması askerî karşılaşmaların yanı sıra ticaret, şehirleşme, dinî ilişkiler ve siyasi oluşumlarla ilerleyen uzun bir süreçtir. 751 Talas Savaşı Abbasiler ile Tang Çin'i arasındaki mücadelede bir dönüm noktasıdır, fakat bütün Türklerin aynı tarihte Müslüman olduğunu göstermez. Karahanlılar Türkçe İslami edebiyat ve devlet geleneğiyle, Gazneliler özellikle Horasan-Hindistan siyasetiyle, Büyük Selçuklular ise İran merkezli geniş siyasi düzenle ilişkilidir. 1040 Dandanakan Selçuklu siyasi üstünlüğünün, 1071 Malazgirt Anadolu'daki Türk siyasi varlığının genişlemesinin önemli aşamasıdır.",
           "examples": "Karahanlılar: Satuk Buğra Han, Kutadgu Bilig. Gazneliler: Mahmud. Selçuklular: Dandanakan (1040), Malazgirt (1071).",
-          "distinction": "Talas, bütün Türklerin bir anda İslamiyet’i kabul ettiği tarih değildir.",
           "source": [
             "MEB · Tarih çalışma materyalleri",
             "https://ogmmateryal.eba.gov.tr/beceri-temelli-kitaplar/tarih"
@@ -616,9 +614,8 @@ export const studyGroups = {
         {
           "id": "anadolu",
           "title": "Anadolu Selçukluları ve beylikler",
-          "note": "Malazgirt sonrası Anadolu’da Türk siyasi varlığı genişledi. Türkiye Selçukluları ticaret ve kervansaraylar, limanlar ve şehirlerle öne çıktı. Kösedağ (1243) Moğol baskısını artırdı.",
+          "note": "Malazgirt sonrasında Anadolu'da farklı Türk siyasi merkezleri oluştu. Türkiye Selçuklularının merkezîleşmesi, limanlar ve kervansaraylar aracılığıyla ticaret ağlarını geliştirmesi, Anadolu'nun siyasi ve ekonomik bütünleşmesine katkı sağladı. 1176 Miryokefalon Bizans'ın Anadolu'daki üstünlüğü yeniden kurma çabalarını sınırladı; 1243 Kösedağ Moğol baskısı ve Selçuklu otoritesinin zayıflamasıyla ilişkilidir. İlk beylikler fetih sonrası bölgesel siyasi oluşumları, ikinci beylikler merkezî otoritenin parçalanmasıyla güçlenen yapıları ifade eder.",
           "examples": "Miryokefalon 1176; Saltuklu, Danişmentli, Mengücekli, Artuklu beylikleri; ikinci beylikler dönemi.",
-          "distinction": "Anadolu Selçuklu ile Büyük Selçuklu aynı devlet teşkilatı değildir.",
           "source": [
             "MEB · Tarih çalışma materyalleri",
             "https://ogmmateryal.eba.gov.tr/beceri-temelli-kitaplar/tarih"
@@ -627,9 +624,8 @@ export const studyGroups = {
         {
           "id": "kultur-turk",
           "title": "İlk Türk devletlerinde kültür ve yönetim",
-          "note": "Hükümdarlık kut anlayışıyla açıklanır, töre yazılı olmayan geleneksel hukuk düzenini temsil eder. Kurultay danışma ve yönetim işlevleri taşır. Bozkır ekonomisinde hayvancılık ve ticaret önemlidir.",
+          "note": "Bozkır devletlerinde siyasi otorite, hanedan meşruiyeti ve hareketli ekonomik düzen birbirine bağlıdır. Kut, hükümdarın yönetme yetkisinin ilahî meşruiyetine; töre toplumsal ve siyasi davranışı düzenleyen geleneksel kurallara; kurultay danışma ve ortak karar süreçlerine işaret eder. Kağan, yabgu ve tigin farklı hanedan ve yönetim rolleridir. Kurgan mezar yapısı, balbal ise mezar veya anıt çevresindeki taş geleneğiyle ilgilidir. Bu kavramları çağdaş anayasal kurumlarla özdeşleştirmek yerine dönemin meşruiyet ve iktidar düzeni içinde yorumlamak gerekir.",
           "examples": "Kağan, hatun, yabgu, tigin, toy, tamga; kurgan mezar, balbal mezar çevresindeki taş heykel geleneği.",
-          "distinction": "Terimleri modern anayasal kurumlarla bire bir eşleştirme.",
           "source": [
             "MEB · OGM Materyal",
             "https://ogmmateryal.eba.gov.tr/"
@@ -638,9 +634,8 @@ export const studyGroups = {
         {
           "id": "eserler",
           "title": "Türk-İslam eserleri ve bilim insanları",
-          "note": "Karahanlı dönemi Türkçe eserleri dil, siyaset ve ahlak açısından önemli kaynaklardır. İslam dünyasında Türk ve diğer bilim insanları matematik, tıp, felsefe ve coğrafya alanlarında çalışmıştır.",
+          "note": "Türk-İslam eserleri yalnız yazar adlarıyla değil, çözmeye çalıştıkları bilgi veya toplumsal ihtiyaçla tanınır. Kutadgu Bilig Yusuf Has Hacib'in ideal yönetim ve ahlak üzerine eseridir; Divânu Lugâti't-Türk Kaşgarlı Mahmud'un Türk dilleri ve kültürüne ilişkin sözlüğüdür. Atabetü'l-Hakayık Edip Ahmet Yükneki'nin ahlaki öğretisini, Divan-ı Hikmet geleneği Ahmed Yesevi ile ilişkilendirilen tasavvufi şiiri temsil eder. Böylece bir eserin içeriği verildiğinde yazarı ve dönemiyle ilişki kurulabilir; yalnız başlık benzerliğiyle eşleştirme yapılmaz.",
           "examples": "Yusuf Has Hacib–Kutadgu Bilig; Kaşgarlı Mahmud–Divânu Lugâti’t-Türk; Edip Ahmet Yükneki–Atabetü’l-Hakayık; Ahmed Yesevi–Divan-ı Hikmet geleneği.",
-          "distinction": "Eser-yazar-dönem eşleştirmesini birlikte öğren.",
           "source": [
             "MEB · OGM Materyal",
             "https://ogmmateryal.eba.gov.tr/"
@@ -649,9 +644,8 @@ export const studyGroups = {
         {
           "id": "selcuklu-kurum",
           "title": "Selçuklularda yönetim ve toplumsal kurumlar",
-          "note": "İkta vergi gelirlerinin hizmet karşılığında tahsisine dayanır. Atabegler şehzadelerin eğitim ve yönetiminde görev alır. Nizamiye medreseleri Büyük Selçuklu eğitim tarihinde önemlidir.",
+          "note": "Selçuklu devlet düzeninde ikta, belirli gelirlerin askerî ve idari hizmet karşılığında tahsisini sağlayarak merkezî hazinenin nakit yükünü azaltabilir ve taşra düzenini destekleyebilir. Atabeg şehzade eğitimi ve yönetimiyle, gulam sistemi saray ve askerî hizmetle, Nizamiye medreseleri eğitim ve ilmî kadro yetiştirmeyle ilişkilidir. Anadolu kervansarayları ticaret güvenliğini ve ulaşımı, Ahilik esnaf ilişkileri ve meslek ahlakını destekledi. İkta ile Osmanlı tımarının ortak yönü gelir-hizmet bağıdır; farklı siyasi ve hukuki bağlamlarda gelişmiş kurumlardır.",
           "examples": "Nizamülmülk–Siyasetname; ikta; gulam; Anadolu kervansarayları; Ahilik ve esnaf teşkilatı.",
-          "distinction": "Selçuklu iktası ile Osmanlı tımarı benzer işlevler taşısa da aynı kurumsal sistem değildir.",
           "source": [
             "MEB · OGM Materyal",
             "https://ogmmateryal.eba.gov.tr/"
@@ -666,9 +660,8 @@ export const studyGroups = {
         {
           "id": "kurulus",
           "title": "Kuruluş ve genişleme",
-          "note": "Osmanlı Beyliği Bizans sınırında gelişti. Bursa, Edirne ve İstanbul fetihleri farklı dönemlere aittir. Balkanlarda kalıcı yerleşme ve yönetim politikaları genişlemeyi destekledi.",
+          "note": "Osmanlı Beyliği'nin büyümesi Bizans sınırındaki askerî ve siyasi fırsatlar, ittifaklar, yerleşme ve yönetim kapasitesinin birlikte gelişmesiyle açıklanır. Bursa'nın 1326'da alınması yerleşik merkezî yapı açısından, Edirne'nin alınması Balkanlara genişleme açısından önemlidir. İskân siyaseti fethedilen bölgelerde kalıcı nüfus ve düzen oluşturmayı destekledi. 1402 Ankara Savaşı hanedan rekabeti ve Fetret Devri'ni doğurdu; 1453 İstanbul'un fethi başkent ve stratejik geçişlerin denetimini değiştirdi. Olayları yalnız ardışık tarihler olarak değil, devlet kapasitesinin hangi unsurunu değiştirdikleriyle öğrenmek gerekir.",
           "examples": "Osman Bey; Orhan Bey ve Bursa 1326; I. Murad ve Balkanlar; Ankara Savaşı 1402; Fetret Devri; İstanbul 1453.",
-          "distinction": "Fetret Devri Yıldırım Bayezid sonrası şehzadeler arası mücadeledir.",
           "source": [
             "MEB · Tarih çalışma materyalleri",
             "https://ogmmateryal.eba.gov.tr/beceri-temelli-kitaplar/tarih"
@@ -677,9 +670,8 @@ export const studyGroups = {
         {
           "id": "klasik",
           "title": "Klasik çağ ve büyük seferler",
-          "note": "Fatih, Yavuz ve Kanuni dönemleri merkezi yönetim ve genişleme bakımından önemli dönemeçlerdir.",
+          "note": "Klasik dönemde seferler farklı stratejik amaçlara hizmet etti. Fatih'in 1473 Otlukbeli zaferi doğudaki Akkoyunlu rekabetiyle, Yavuz'un 1514 Çaldıran seferi Safevi rekabetiyle, 1516 Mercidabık ve 1517 Ridaniye Memlük yönetiminin sona ermesi ve Suriye-Mısır'ın Osmanlı hâkimiyetine girmesiyle ilişkilidir. Kanuni'nin 1526 Mohaç zaferi Orta Avrupa siyasetini, 1538 Preveze deniz zaferi Akdeniz güç dengesini etkiledi. Savaşın yerini, karşı tarafını ve değiştirdiği siyasi dengeyi birlikte bilmek olayları birbirinden ayırır.",
           "examples": "1473 Otlukbeli; 1514 Çaldıran; 1516 Mercidabık; 1517 Ridaniye; 1526 Mohaç; 1538 Preveze.",
-          "distinction": "Savaşları padişah, rakip ve sonuçla birlikte öğren.",
           "source": [
             "MEB · Tarih çalışma materyalleri",
             "https://ogmmateryal.eba.gov.tr/beceri-temelli-kitaplar/tarih"
@@ -688,9 +680,8 @@ export const studyGroups = {
         {
           "id": "yonetim",
           "title": "Merkez ve taşra yönetimi",
-          "note": "Divan-ı Hümayun merkezi karar organıydı; sadrazam, kazasker, defterdar ve nişancı farklı görevler üstlenirdi. Eyalet-sancak-kaza düzeninde yönetim ve yargı işlevleri ayrışırdı.",
+          "note": "Osmanlı yönetiminde merkezî karar alma, maliye, yargı ve taşra yönetimi farklı uzmanlıklarla yürütüldü. Divan-ı Hümayun'da sadrazam yönetim, defterdar mali işler, kazasker ilmiye ve yargı, nişancı tuğra ve arazi kayıtlarıyla ilişkilidir. Taşrada beylerbeyi ve sancakbeyi idari-askerî yönetimde, kadı ise yargı ve çeşitli yerel görevlerde rol alırdı. İlmiye mensubunun askerî sınıfa dahil sayılması onun askerlik mesleği yaptığı anlamına gelmez; askerî sınıf tarihsel olarak yönetici ve vergi statüsüne ilişkin bir kategoridir.",
           "examples": "Kazasker: ilmiye ve yargı; defterdar: maliye; nişancı: tuğra ve arazi kayıtları; kadı: yargı ve yerel görevler.",
-          "distinction": "Kadılık askerî sınıf içinde ilmiye mesleğidir; askeri komutanlık değildir.",
           "source": [
             "MEB · Tarih çalışma materyalleri",
             "https://ogmmateryal.eba.gov.tr/beceri-temelli-kitaplar/tarih"
@@ -699,9 +690,8 @@ export const studyGroups = {
         {
           "id": "toprak",
           "title": "Toprak düzeni ve vergiler",
-          "note": "Mîrî arazinin mülkiyeti devlete, kullanım ve gelir hakları belirli koşullarla kişilere veya görevlilere ait olabilir. Tımar gelir tahsisi ve askerî hizmet ilişkisi kurar.",
+          "note": "Osmanlı toprak düzeni mülkiyet, kullanım ve vergi gelirinin tahsisini birbirinden ayırır. Mîrî arazide mülkiyet devlete aitken köylü üretim ve tasarruf hakkına sahip olabilir; tımarlı sipahi belirli gelirleri hizmet yükümlülüğü karşılığında alır. Tımar, zeamet ve has gelir düzeyleriyle ilişkilidir. Öşür tarımsal üründen, çift resmi belirli tarımsal işletim düzeninden, cizye belirli gayrimüslim erkeklerden alınan şahıs vergisi olarak farklı yükümlülük temellerine dayanır. Vergiyi kimin ödediği, neyin üzerinden alındığı ve gelirin kime tahsis edildiği farklı sorulardır.",
           "examples": "Has, zeamet, tımar; öşür, çift resmi, cizye; vakıf ve mülk arazi.",
-          "distinction": "Cizye şahıs vergisidir, toprak vergisi değildir.",
           "source": [
             "MEB · Tarih çalışma materyalleri",
             "https://ogmmateryal.eba.gov.tr/beceri-temelli-kitaplar/tarih"
@@ -710,9 +700,8 @@ export const studyGroups = {
         {
           "id": "ordu",
           "title": "Askerî teşkilat",
-          "note": "Kapıkulu kuvvetleri merkezî ordunun maaşlı unsurları, tımarlı sipahiler taşradaki hizmet karşılığı gelir tahsisli süvari unsurlarıdır.",
+          "note": "Osmanlı askerî teşkilatında merkezî ve taşra kuvvetlerinin finansman ve bağlılık biçimleri farklıydı. Kapıkulu askerleri merkezî otoriteye bağlı maaşlı birliklerdi; Yeniçeri, Cebeci ve Topçu ocakları farklı görevleri yerine getirirdi. Tımarlı sipahiler taşrada tahsis edilen gelir karşılığında askerî hizmet sağlardı. Devşirme, belirli insan kaynağı temin ve yetiştirme uygulamasıdır; doğrudan bir ocak adı değildir. Ordunun yapısını anlamak için asker türünü, gelir kaynağını, bağlı olduğu otoriteyi ve görevini birlikte değerlendirmek gerekir.",
           "examples": "Yeniçeri, cebeci, topçu; tımarlı sipahi, akıncı; donanma.",
-          "distinction": "Devşirme bir insan kaynağı sistemi; yeniçeri bir askerî ocaktır.",
           "source": [
             "MEB · Tarih çalışma materyalleri",
             "https://ogmmateryal.eba.gov.tr/beceri-temelli-kitaplar/tarih"
@@ -721,9 +710,8 @@ export const studyGroups = {
         {
           "id": "yenilik",
           "title": "XVII–XVIII. yüzyıl değişimleri",
-          "note": "Askerî ve mali zorluklar karşısında reformlar gelişti. Karlofça (1699) büyük toprak kayıplarını simgeler. Lale Devri kültürel ve diplomatik yeniliklerle anılır.",
+          "note": "XVII. ve XVIII. yüzyıl Osmanlı reformlarını tetikleyen sorunlar askerî rekabet, mali baskı ve merkez-taşra dengesindeki değişimlerdir. 1699 Karlofça toprak kayıpları ve diplomatik denge açısından, 1718 Pasarofça Lale Devri'nin başlangıç bağlamı açısından, 1774 Küçük Kaynarca Rusya ile değişen güç dengesi açısından önemlidir. Matbaa ve diplomatik temaslar bilgi ve kültür alanındaki yenilikleri, III. Selim'in Nizam-ı Cedid girişimi askerî ve mali düzenlemeleri temsil eder. Reformların başarı veya sınırları yalnız yenilik adından değil, hangi sorunu çözmek üzere kurulduğundan anlaşılır.",
           "examples": "Pasarofça 1718; İbrahim Müteferrika ve matbaa 1727; Küçük Kaynarca 1774; III. Selim ve Nizam-ı Cedid.",
-          "distinction": "Küçük Kaynarca Kırım’ın bağımsızlığıyla ilişkilidir; Rus ilhakı daha sonra gerçekleşti.",
           "source": [
             "MEB · Tarih çalışma materyalleri",
             "https://ogmmateryal.eba.gov.tr/beceri-temelli-kitaplar/tarih"
@@ -732,9 +720,8 @@ export const studyGroups = {
         {
           "id": "tanzimat",
           "title": "XIX. yüzyıl reform ve anayasal gelişmeler",
-          "note": "II. Mahmud döneminde merkezîleşme ve Yeniçeri Ocağı’nın kaldırılması; Tanzimat ile hak ve yönetim reformları; meşrutiyet ile anayasal-parlamenter düzen deneyimi.",
+          "note": "XIX. yüzyıl reformları merkezî devlet kapasitesini güçlendirme, hukukî düzeni değiştirme ve uluslararası baskılara cevap verme amaçlarıyla gelişti. 1808 Sened-i İttifak merkez-ayan ilişkisine, 1826 Yeniçeri Ocağı'nın kaldırılması askerî yeniden yapılanmaya, 1839 Tanzimat ve 1856 Islahat fermanları hukuk ve statü reformlarına ilişkindir. 1876 Kanun-ı Esasi anayasal yönetim çerçevesi kurdu; 1908 meşrutiyetin yeniden işlerlik kazanmasını sağladı. Ferman, siyasi mutabakat ve anayasa farklı hukukî biçimlerdir; reformları bu farkla sınıflandırmak tarihleri anlamlı hâle getirir.",
           "examples": "1808 Sened-i İttifak; 1826 Vak'a-i Hayriye; 1839 Tanzimat; 1856 Islahat; 1876 Kanun-ı Esasi; 1908 II. Meşrutiyet.",
-          "distinction": "Tanzimat Fermanı anayasa değildir; Kanun-ı Esasi ilk Osmanlı anayasasıdır.",
           "source": [
             "MEB · Tarih çalışma materyalleri",
             "https://ogmmateryal.eba.gov.tr/beceri-temelli-kitaplar/tarih"
@@ -743,9 +730,8 @@ export const studyGroups = {
         {
           "id": "son",
           "title": "XX. yüzyıl başı ve savaşlar",
-          "note": "Trablusgarp ve Balkan savaşları Osmanlı’nın toprak kayıplarını artırdı. I. Dünya Savaşı’nda farklı cephelerde savaşıldı; Mondros ile ateşkes yapıldı.",
+          "note": "XX. yüzyıl başında Osmanlı'nın askerî mücadeleleri farklı coğrafi ve siyasi sorunlardan doğdu. Trablusgarp Savaşı İtalya'nın Kuzey Afrika yayılmacılığıyla, Balkan savaşları Balkan devletlerinin toprak ve egemenlik mücadeleleriyle bağlantılıdır. I. Dünya Savaşı'nda Çanakkale, Kafkasya, Irak ve Suriye-Filistin cepheleri farklı stratejik hedeflere sahipti. 30 Ekim 1918 Mondros bir ateşkes düzenidir; 1920 Sevr savaş sonrası barış düzeni kurmayı amaçladı fakat yürürlüğe girmedi. Ateşkes silahlı çatışmanın durmasını, barış antlaşması siyasi ve hukukî sonuçların düzenlenmesini hedefler.",
           "examples": "1911 Trablusgarp; 1912–13 Balkan savaşları; Çanakkale, Kafkasya, Irak, Suriye-Filistin; 30 Ekim 1918 Mondros.",
-          "distinction": "Mondros ateşkes, Sevr barış antlaşmasıdır; Sevr yürürlüğe girmedi.",
           "source": [
             "MEB · Tarih çalışma materyalleri",
             "https://ogmmateryal.eba.gov.tr/beceri-temelli-kitaplar/tarih"
@@ -754,9 +740,8 @@ export const studyGroups = {
         {
           "id": "antlasma",
           "title": "Osmanlı antlaşmaları ve sonuçları",
-          "note": "Antlaşmaların taraf, tarih ve sonuçlarını birbirine bağlamak siyasi değişimleri anlamayı sağlar.",
+          "note": "Antlaşmalar güç ilişkilerindeki değişimi hukukî hükümlere dönüştürür. 1533 İstanbul ve 1606 Zitvatorok Osmanlı-Avusturya ilişkilerindeki protokol ve siyasi denge değişimini; 1699 Karlofça önemli toprak kayıplarını; 1774 Küçük Kaynarca Kırım'ın bağımsızlığı ve Rus nüfuzunu; 1856 Paris Kırım Savaşı sonrası düzeni; 1878 Berlin Balkan siyasi yapısının yeniden düzenlenmesini yansıtır. Ayastefanos'un hükümleri Berlin'de değiştirildi. Bir antlaşmanın belirleyici niteliği tarafı, savaş bağlamı, toprak veya statü hükmü ve ardından doğan siyasi sonuçtur.",
           "examples": "1533 İstanbul (Avusturya); 1606 Zitvatorok; 1699 Karlofça; 1718 Pasarofça; 1774 Küçük Kaynarca; 1792 Yaş; 1829 Edirne; 1856 Paris; 1878 Berlin.",
-          "distinction": "Ayastefanos hükümleri Berlin Antlaşması ile önemli ölçüde değiştirildi.",
           "source": [
             "MEB · OGM Materyal",
             "https://ogmmateryal.eba.gov.tr/"
@@ -791,9 +776,8 @@ export const studyGroups = {
         {
           "id": "mesrutiyet",
           "title": "Meşrutiyetler, siyasi hareketler ve Babıâli Baskını",
-          "note": "1876’da anayasal meşrutiyet başladı, 1878’de meclis tatil edildi. 1908’de meşrutiyet yeniden işlerlik kazandı. 1909’daki siyasi kriz ve 1913’te hükümet değişikliği farklı olaylardır.",
+          "note": "Meşrutiyet, hükümdarlık yetkisinin anayasal ve temsilî kurumlarla sınırlandırıldığı yönetim düzenidir. 1876 Kanun-ı Esasi ve meclisin açılması ilk dönemi, 1878 meclisin tatili kesintiyi, 1908 yeniden açılması ikinci dönemi oluşturur. 1909 31 Mart Olayı anayasal düzen çevresindeki siyasi krizle ve II. Abdülhamid'in tahttan indirilmesiyle; 1913 Babıâli Baskını ise hükümetin zorla değiştirilmesi ve İttihat ve Terakki'nin iktidarını güçlendirmesiyle ilişkilidir. Olayların ortak dönemi onları aynı siyasi süreç yapmaz; hedeflenen kurum ve sonuç belirleyicidir.",
           "examples": "1876 I. Meşrutiyet → 1908 II. Meşrutiyet → 1909 31 Mart Olayı ve II. Abdülhamid’in tahttan indirilmesi → 23 Ocak 1913 Babıâli Baskını.",
-          "distinction": "1913 Babıâli Baskını ile 1909 31 Mart Olayı birbirine karıştırılmamalıdır.",
           "source": [
             "MEB · OGM Materyal",
             "https://ogmmateryal.eba.gov.tr/"
@@ -802,9 +786,8 @@ export const studyGroups = {
         {
           "id": "fikirler",
           "title": "Osmanlı son dönem fikir akımları",
-          "note": "Osmanlıcılık farklı toplulukları ortak vatandaşlıkta birleştirmeyi; İslamcılık İslam birliğini; Türkçülük Türk kimliğini; Batıcılık Batı'nın bilim ve kurumlarından yararlanmayı öne çıkaran farklı düşünce akımlarıdır.",
+          "note": "Osmanlı son dönem fikir akımları dağılma ve modernleşme sorunlarına farklı cevaplar önerdi. Osmanlıcılık ortak siyasi aidiyet, İslamcılık dinî birlik, Türkçülük Türk kimliği ve millî kültür, Batıcılık Batı'nın bilimsel ve kurumsal birikiminden yararlanma eksenlerini öne çıkarır. Bu akımların temsilcileri zaman içinde birbirinden etkilenebilir ve farklı görüşler geliştirebilir. Bir metindeki öneriyi sınıflandırırken kurtuluşun hangi birliğe, kimliğe veya kurumsal dönüşüme bağlandığı incelenir.",
           "examples": "Namık Kemal, Ziya Gökalp, Yusuf Akçura, Abdullah Cevdet gibi isimlerin düşünceleri kendi tarihî bağlamında incelenir.",
-          "distinction": "Fikir akımları tek bir kişi veya tek bir yönetim dönemine indirgenemez.",
           "source": [
             "MEB · OGM Materyal",
             "https://ogmmateryal.eba.gov.tr/"
@@ -819,9 +802,8 @@ export const studyGroups = {
         {
           "id": "hazirlik",
           "title": "Millî Mücadele hazırlık dönemi",
-          "note": "İşgaller karşısında yerel direnişler ve kongreler örgütlendi; ulusal egemenlik ve bağımsızlık hedefleri belirginleşti.",
+          "note": "Millî Mücadele'nin hazırlık sürecinde yerel direnişler ulusal bir siyasi örgütlenmeye dönüştü. 19 Mayıs 1919 Samsun'a çıkış örgütlenme sürecinin önemli aşamasıdır; Amasya Genelgesi bağımsızlık ve millet iradesi çerçevesini ortaya koydu. Erzurum Kongresi bölgesel katılımla toplanmasına rağmen ulusal nitelikte kararlar aldı. Sivas Kongresi örgütlenmeyi birleştirdi; 23 Nisan 1920 TBMM yeni karar merkezini oluşturdu. Kongrelerin önemi yalnız tarih sırası değil, temsil, karar ve örgütlenme ölçeğinin değişmesidir.",
           "examples": "19 Mayıs 1919 Samsun; 22 Haziran Amasya Genelgesi; 23 Temmuz Erzurum; 4 Eylül Sivas; 23 Nisan 1920 TBMM.",
-          "distinction": "Erzurum toplanış bakımından bölgesel, kararları bakımından ulusal nitelikler taşır.",
           "source": [
             "MEB · Tarih çalışma materyalleri",
             "https://ogmmateryal.eba.gov.tr/beceri-temelli-kitaplar/tarih"
@@ -830,9 +812,8 @@ export const studyGroups = {
         {
           "id": "misak",
           "title": "Misakımillî, TBMM ve iç ayaklanmalar",
-          "note": "Son Osmanlı Mebusan Meclisi Misakımillî kararlarını kabul etti. İstanbul’un resmen işgali ardından Ankara’da TBMM açıldı. Birinci Meclis olağanüstü savaş koşullarında çalıştı.",
+          "note": "Misakımillî son Osmanlı Mebusan Meclisi'nin kabul ettiği millî sınırlar ve bağımsızlık esaslarıyla ilişkilidir. İstanbul'un resmen işgali, temsil ve karar alma merkezinin Ankara'ya taşınmasını hızlandırdı. TBMM savaş koşullarında yasama ve yürütme işlevlerini güçlü biçimde birleştirdi; iç ayaklanmalara karşı hukukî ve askerî araçlar kullandı. 1921 Teşkilat-ı Esasiye Kanunu millî egemenlik esasını kurumsallaştırdı. Millî hedeflerin ilanı, temsil organının kurulması ve bu organın yetkilerinin düzenlenmesi farklı aşamalardır.",
           "examples": "28 Ocak 1920 Misakımillî kabulü; 16 Mart İstanbul’un işgali; 23 Nisan TBMM; Hıyanet-i Vataniye Kanunu.",
-          "distinction": "1921 Teşkilat-ı Esasiye millî egemenliği temel alır.",
           "source": [
             "MEB · Tarih çalışma materyalleri",
             "https://ogmmateryal.eba.gov.tr/beceri-temelli-kitaplar/tarih"
@@ -841,9 +822,8 @@ export const studyGroups = {
         {
           "id": "cephe",
           "title": "Kurtuluş Savaşı cepheleri",
-          "note": "Doğu cephesinde düzenli ordu, güneyde yerel direnişler, batıda Kuvayımilliye ve ardından düzenli ordu farklı rol oynadı.",
+          "note": "Kurtuluş Savaşı cepheleri karşı taraf, örgütlenme biçimi ve siyasi sonuçlarıyla ayrılır. Doğuda düzenli ordu ve Ermenistan'la 1920 Gümrü Antlaşması, güneyde yerel direniş ve Fransa'yla 1921 Ankara Antlaşması, batıda Yunan ordusuna karşı düzenli ordu mücadelesi belirgindir. İnönü muharebeleri düzenli ordunun güçlenmesi, Sakarya savunma aşamasının dönüşümü, Büyük Taarruz kesin askerî sonuçla ilişkilidir. 1922 Mudanya ateşkes, 1923 Lozan barış düzenidir. Askerî başarının diplomatik sonuca nasıl dönüştüğü bu olayları birbirine bağlar.",
           "examples": "1920 Gümrü; 1921 I. ve II. İnönü, Sakarya, Ankara Antlaşması; 1922 Büyük Taarruz, Mudanya.",
-          "distinction": "Mudanya ateşkes; Lozan barış antlaşmasıdır.",
           "source": [
             "MEB · Tarih çalışma materyalleri",
             "https://ogmmateryal.eba.gov.tr/beceri-temelli-kitaplar/tarih"
@@ -852,9 +832,8 @@ export const studyGroups = {
         {
           "id": "lozan",
           "title": "Lozan ve cumhuriyetin kuruluşu",
-          "note": "Lozan antlaşması yeni devletin uluslararası statüsünü güçlendirdi; kapitülasyonlar kaldırıldı. Saltanat ve halifelik ayrı tarihlerde kaldırıldı.",
+          "note": "Lozan, askerî mücadelenin ardından egemenlik ve uluslararası statünün barış antlaşmasıyla düzenlenmesidir. 1 Kasım 1922 saltanatın kaldırılması hanedan yönetimini sona erdirdi; 24 Temmuz 1923 Lozan kapitülasyonların kaldırılması ve yeni devletin uluslararası konumuyla ilişkilidir. 29 Ekim 1923 Cumhuriyet devlet biçimini, 3 Mart 1924 halifeliğin kaldırılması dinî-siyasi kurum düzenini değiştirdi. Musul sorunu Lozan'da kesin çözüme ulaşmadı. Barış antlaşması, rejim değişikliği ve kurum kaldırma farklı siyasi-hukukî işlemlerdir.",
           "examples": "1 Kasım 1922 saltanatın kaldırılması; 24 Temmuz 1923 Lozan; 29 Ekim 1923 Cumhuriyet; 3 Mart 1924 halifeliğin kaldırılması.",
-          "distinction": "Musul meselesi Lozan’da kesin çözüme bağlanmadı.",
           "source": [
             "MEB · Tarih çalışma materyalleri",
             "https://ogmmateryal.eba.gov.tr/beceri-temelli-kitaplar/tarih"
@@ -863,9 +842,8 @@ export const studyGroups = {
         {
           "id": "inkilap",
           "title": "Hukuk, eğitim ve toplum alanında inkılaplar",
-          "note": "Eğitim birliği, hukuk birliği, laikleşme ve modern toplumsal düzen kurma hedefleriyle reformlar gerçekleştirildi.",
+          "note": "Cumhuriyet inkılapları farklı kurumların ortak vatandaşlık ve egemenlik düzeni içinde yeniden yapılandırılmasıdır. Tevhid-i Tedrisat (1924) eğitim kurumlarını birleştirme; Medeni Kanun (1926) kişi, aile ve miras ilişkilerini düzenleme; harf inkılabı (1928) yazı sistemini değiştirme; Soyadı Kanunu (1934) resmî kimlik düzenini standartlaştırma işlevi taşır. Bir reformun hangi alana ait olduğu değiştirdiği kuruma ve hukukî ilişkiye göre belirlenir. Hukuk alanındaki eşitlik düzenlemeleriyle siyasi hakların aşamalı tanınması farklı süreçlerdir.",
           "examples": "1924 Tevhid-i Tedrisat; 1926 Medeni Kanun; 1928 yeni Türk harfleri; 1934 Soyadı Kanunu.",
-          "distinction": "Medeni Kanun ile siyasi hakların tanınması farklı reformlardır.",
           "source": [
             "MEB · Tarih çalışma materyalleri",
             "https://ogmmateryal.eba.gov.tr/beceri-temelli-kitaplar/tarih"
@@ -874,9 +852,8 @@ export const studyGroups = {
         {
           "id": "ilkeler",
           "title": "Atatürk ilkeleri",
-          "note": "Cumhuriyetçilik halk egemenliğini; milliyetçilik ulusal birlik ve bağımsızlığı; halkçılık eşit yurttaşlığı; devletçilik ekonomik rolü; laiklik din-devlet işlerinin ayrılmasını; inkılapçılık dönüşümün sürdürülmesini vurgular.",
+          "note": "Atatürk ilkeleri reformların hangi siyasi veya toplumsal amaca hizmet ettiğini anlamaya yarar. Cumhuriyetçilik egemenliğin millet iradesine dayanması, milliyetçilik ulusal birlik ve bağımsızlık, halkçılık ayrıcalıksız yurttaşlık, devletçilik ekonomik kalkınmada devletin düzenleyici ve yatırımcı rolü, laiklik dinî otorite ile devlet-hukuk düzeninin ayrılması, inkılapçılık dönüşümün sürdürülmesidir. Eğitim birliği laiklik ve millî birlik; sanayi yatırımları devletçilik ve ekonomik bağımsızlıkla ilişkili olabilir. Bir reformun birden fazla ilkeyle bağı olması mümkündür; sorunun vurguladığı işlev belirleyicidir.",
           "examples": "Tevhid-i Tedrisat laiklik ve eğitim birliğiyle; devlet öncülüğündeki sanayi yatırımları devletçilikle ilişkilidir.",
-          "distinction": "Bir reform birden fazla ilkeyle bağlantılı olabilir.",
           "source": [
             "MEB · Tarih çalışma materyalleri",
             "https://ogmmateryal.eba.gov.tr/beceri-temelli-kitaplar/tarih"
@@ -885,9 +862,8 @@ export const studyGroups = {
         {
           "id": "dis",
           "title": "Atatürk dönemi dış politika",
-          "note": "Bağımsızlık, barış ve uluslararası ilişkilerde denge ilkeleri çerçevesinde diplomatik sorunlar ele alındı.",
+          "note": "Atatürk dönemi dış politikası bağımsız egemenliğin güvenceye alınması, bölgesel işbirliği ve değişen uluslararası koşullara uyum üzerinden okunabilir. 1926 Ankara Antlaşması Musul uyuşmazlığı, 1932 Milletler Cemiyeti üyeliği uluslararası katılım, 1934 Balkan Antantı ve 1937 Sadabat Paktı bölgesel işbirliği, 1936 Montrö Boğazlar Sözleşmesi Boğazların statüsü ve Türkiye'nin yetkileriyle ilişkilidir. Hatay Devleti 1938'de kuruldu, Türkiye'ye katılma 1939'da gerçekleşti. Diplomatik gelişmeleri çözdükleri sorun ve hukukî sonuçla ilişkilendirmek tarih sıralamasını anlamlandırır.",
           "examples": "1926 Ankara Antlaşması (Musul); 1932 Milletler Cemiyeti; 1934 Balkan Antantı; 1936 Montrö; 1937 Sadabat Paktı; 1939 Hatay’ın katılması (Atatürk sonrası).",
-          "distinction": "Hatay’ın Türkiye’ye katılması 1939, bağımsız Hatay Devleti 1938.",
           "source": [
             "MEB · Tarih çalışma materyalleri",
             "https://ogmmateryal.eba.gov.tr/beceri-temelli-kitaplar/tarih"
@@ -896,9 +872,8 @@ export const studyGroups = {
         {
           "id": "cemiyet",
           "title": "Millî Mücadele cemiyetleri ve kongreler",
-          "note": "Yerel direniş örgütleri işgallere karşı faaliyet yürüttü; Sivas Kongresi’nde millî cemiyetler Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti çatısı altında birleştirildi.",
+          "note": "Cemiyetler yerel direniş, siyasi temsil, propaganda ve örgütlenme ihtiyaçlarıyla ortaya çıktı. Trakya-Paşaeli, İzmir ve Doğu Anadolu Müdafaa-i Hukuk cemiyetleri farklı bölgesel tehditlere karşı örgütlendi. Sivas Kongresi'nde bu örgütlenmeler Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti çatısı altında birleşti. Kuvayımilliye ise yerel silahlı direniş kuvvetlerini ifade eder; siyasi cemiyet ile silahlı kuvvet aynı işlevi üstlenmez. Yerel savunmadan ulusal temsil ve düzenli askerî yapıya geçiş süreci, bu kavramları birbirine bağlar.",
           "examples": "Trakya-Paşaeli, İzmir Müdafaa-i Hukuk, Doğu Anadolu Müdafaa-i Hukuk; Sivas’ta birleşme.",
-          "distinction": "Kuvayımilliye yerel silahlı direniş güçlerini ifade eder; cemiyet adı değildir.",
           "source": [
             "Atatürk Araştırma Merkezi",
             "https://atam.gov.tr/"
@@ -907,9 +882,8 @@ export const studyGroups = {
         {
           "id": "ekonomi",
           "title": "Cumhuriyetin ekonomi kurumları ve sanayileşme",
-          "note": "İzmir İktisat Kongresi ile ekonomik bağımsızlık hedefleri tartışıldı. Özel girişim ve kamu öncülüğünde sanayileşme farklı dönemlerde birlikte uygulandı.",
+          "note": "Cumhuriyetin ekonomik kurumları sermaye, sanayi ve yer altı kaynakları gibi farklı kalkınma sorunlarına cevap verdi. 1923 İzmir İktisat Kongresi ekonomik hedefleri tartıştı; 1924 İş Bankası bankacılık ve girişim finansmanını, 1925 aşarın kaldırılması tarımsal vergi yükünün değişmesini, 1933 Sümerbank sanayi yatırımlarını, 1935 Etibank madencilik ve enerji finansmanını, MTA ise kaynak araştırmasını temsil eder. MTA'nın araştırma, Etibank'ın işletme-finansman ve Sümerbank'ın sanayi rolleri üretim zincirinde farklı aşamalardır.",
           "examples": "1923 İzmir İktisat Kongresi; 1924 İş Bankası; 1925 aşarın kaldırılması; 1933 Sümerbank; 1935 Etibank ve MTA.",
-          "distinction": "Sümerbank sanayileşme ve tekstil; Etibank madencilik ve enerjiyle ilişkilidir.",
           "source": [
             "Atatürk Araştırma Merkezi",
             "https://atam.gov.tr/"
@@ -945,9 +919,8 @@ export const studyGroups = {
         {
           "id": "siyaset",
           "title": "Cumhuriyetin ilk siyasi partileri ve olaylar",
-          "note": "Çok partili hayata geçiş denemeleri, siyasi ve toplumsal gelişmelerle birlikte değerlendirilir.",
+          "note": "Cumhuriyetin ilk döneminde siyasi partiler ve çok partili hayat denemeleri yeni rejimin kurumsallaşması ve toplumsal gerilimler bağlamında ortaya çıktı. Halk Fırkası 1923'te, Terakkiperver Cumhuriyet Fırkası 1924'te, Serbest Cumhuriyet Fırkası 1930'da kuruldu. 1925 Şeyh Said İsyanı ve 1930 Menemen Olayı farklı siyasi ve toplumsal krizlerdir. Bir partinin kuruluşu, kapanması veya feshi ile ayrı bir toplumsal olay arasında ilişki kurulurken tarihler kadar somut siyasi bağlam ve kararlar da dikkate alınmalıdır.",
           "examples": "1923 Halk Fırkası; 1924 Terakkiperver Cumhuriyet Fırkası; 1925 Şeyh Said İsyanı; 1930 Serbest Cumhuriyet Fırkası; 1930 Menemen Olayı.",
-          "distinction": "Serbest Cumhuriyet Fırkası ile Terakkiperver Cumhuriyet Fırkası farklı girişimlerdir.",
           "source": [
             "Atatürk Araştırma Merkezi",
             "https://atam.gov.tr/"
@@ -956,9 +929,8 @@ export const studyGroups = {
         {
           "id": "kadin",
           "title": "Kadınların siyasi hakları ve toplumsal reformlar",
-          "note": "Medeni hukukta ve siyasi katılımda farklı tarihlerde değişiklikler yapıldı. Kadınlara belediye seçimlerine katılım, köy yönetimi ve milletvekili seçme-seçilme hakkı aşamalı olarak tanındı.",
+          "note": "Kadınların yurttaşlık haklarında medeni hukuk ile siyasi katılım farklı alanlardır. 1926 Medeni Kanun aile ve kişi hukukunu dönüştürdü; 1930 belediye seçimleri, 1933 köy yönetimi, 5 Aralık 1934 milletvekili seçme ve seçilme hakkı siyasi temsilin farklı düzeylerini genişletti. Bir kişinin medeni haklara sahip olması siyasi temsil hakkının aynı tarihte ve aynı düzenlemeyle tanındığı anlamına gelmez. Reformların hangi kurumda hangi yetkiyi tanıdığı üzerinden kronoloji kurulur.",
           "examples": "1930 belediye seçimleri; 1933 köy muhtarlığı ve ihtiyar heyeti; 5 Aralık 1934 milletvekili seçme ve seçilme hakkı.",
-          "distinction": "1926 Medeni Kanun siyasi hakların tümünü tek seferde tanıyan düzenleme değildir.",
           "source": [
             "Atatürk Araştırma Merkezi",
             "https://atam.gov.tr/"
@@ -973,9 +945,8 @@ export const studyGroups = {
         {
           "id": "dunya",
           "title": "Dünya savaşları arası ve II. Dünya Savaşı",
-          "note": "1929 ekonomik buhranı, totaliter rejimlerin yükselişi ve uluslararası gerilim II. Dünya Savaşı’na giden süreci etkiledi.",
+          "note": "İki dünya savaşı arasındaki dönemde ekonomik kriz, savaş sonrası antlaşmalar, rejim değişimleri ve yayılmacı politikalar uluslararası istikrarı zayıflattı. 1929 Büyük Buhran ekonomik ve toplumsal baskıları artırdı; 1939'da II. Dünya Savaşı başladı, 1945'te sona erdi. Türkiye savaşın büyük kısmında fiilen çatışmanın dışında kaldı. Birleşmiş Milletler savaş sonrasında uluslararası barış ve işbirliği için kuruldu. Ekonomik kriz, ideolojik değişim ve askerî çatışma birbirini etkileyebilir ancak tek bir nedene indirgenemez.",
           "examples": "1929 Büyük Buhran; 1939 savaşın başlaması; 1945 sona ermesi ve BM'nin kuruluşu.",
-          "distinction": "Türkiye savaşın büyük bölümünde fiilen savaş dışında kaldı.",
           "source": [
             "MEB · Tarih çalışma materyalleri",
             "https://ogmmateryal.eba.gov.tr/beceri-temelli-kitaplar/tarih"
@@ -984,9 +955,8 @@ export const studyGroups = {
         {
           "id": "soguk",
           "title": "Soğuk Savaş ve uluslararası kurumlar",
-          "note": "ABD ve SSCB çevresinde iki kutuplu düzen gelişti; NATO ve Varşova Paktı askerî ittifaklardı. Avrupa bütünleşmesi ekonomik ve siyasi işbirliğiyle gelişti.",
+          "note": "Soğuk Savaş'ta ABD ve SSCB çevresindeki askerî, ideolojik ve ekonomik rekabet iki kutuplu bir düzen oluşturdu. NATO (1949) ve Varşova Paktı (1955) askerî ittifaklardı; Türkiye 1952'de NATO'ya katıldı. Avrupa bütünleşmesi ise ekonomik ve siyasi kurumlar üzerinden gelişti. 1989 Berlin Duvarı'nın yıkılması ve 1991 SSCB'nin dağılması iki kutuplu düzenin dönüşümünü gösterir. BM küresel işbirliği, NATO kolektif savunma, Avrupa Birliği bölgesel bütünleşme işlevleriyle ayrılır.",
           "examples": "1949 NATO; 1952 Türkiye'nin NATO üyeliği; 1955 Varşova Paktı; 1989 Berlin Duvarı'nın yıkılması; 1991 SSCB'nin dağılması.",
-          "distinction": "BM, NATO ve Avrupa Birliği farklı amaç ve üyeliklere sahiptir.",
           "source": [
             "MEB · Tarih çalışma materyalleri",
             "https://ogmmateryal.eba.gov.tr/beceri-temelli-kitaplar/tarih"
@@ -995,9 +965,8 @@ export const studyGroups = {
         {
           "id": "turkiye-1945",
           "title": "Türkiye’nin çok partili hayata geçişi",
-          "note": "II. Dünya Savaşı sonrasında iç ve dış koşullar çok partili siyasetin gelişmesini etkiledi. 1946’da çok partili genel seçim yapıldı; 1950’de iktidar seçim yoluyla el değiştirdi.",
+          "note": "II. Dünya Savaşı sonrasında Türkiye'nin çok partili siyasete geçişi iç toplumsal talepler, ekonomik koşullar ve uluslararası ilişkilerle bağlantılıdır. 1945 Millî Kalkınma Partisi ve 1946 Demokrat Parti yeni siyasi rekabet alanını açtı. 1946 genel seçimi çok partili yarışın erken aşaması, 1950 seçimi iktidarın seçim yoluyla el değiştirmesi açısından önemlidir. 1960 askerî müdahalesi ve 1961 Anayasası ise farklı bir kurumsal dönüşümü temsil eder. Çok partili seçimin yapılması ile rekabetin koşulları ve iktidar değişimi aynı tarihsel ölçüt değildir.",
           "examples": "1945 Millî Kalkınma Partisi; 1946 Demokrat Parti; 1950 genel seçimi; 1960 askerî müdahalesi; 1961 Anayasası.",
-          "distinction": "1946 ile 1950 seçimlerini sonuç ve seçim koşulları bakımından ayır.",
           "source": [
             "MEB · OGM Materyal",
             "https://ogmmateryal.eba.gov.tr/"
@@ -1014,9 +983,8 @@ export const studyGroups = {
         {
           "id": "norm",
           "title": "Hukuk kuralları ve yaptırımlar",
-          "note": "Hukuk kuralları devlet gücüyle desteklenir. Ceza, cebrî icra, tazminat, geçersizlik ve iptal farklı hukuki sonuçlardır.",
+          "note": "Hukuk kuralının ayırt edici yönü kamu gücüyle desteklenmesi ve ihlalinde hukuk düzeninin belirli sonuçlar öngörmesidir. Ceza suç teşkil eden fiile, tazminat zararın giderilmesine, cebrî icra yükümlülüğün zorla yerine getirilmesine, geçersizlik hukukî işlemin sonuç doğurmamasına, iptal hukuka aykırı işlemin ortadan kaldırılmasına yönelir. Aynı olay birden fazla hukukî sonuç doğurabilir; sözleşmeye aykırılık tek başına suç değildir. Yaptırımı sınıflandırırken korunan menfaat, ihlal edilen kural ve yaptırımın amacı belirlenir.",
           "examples": "Sözleşme ihlalinde tazminat; idari işlemin hukuka aykırılığında iptal gündeme gelebilir.",
-          "distinction": "Her hukuka aykırılık ceza hukuku suçu değildir.",
           "source": [
             "AYM · Anayasa metni",
             "https://www.anayasa.gov.tr/tr/mevzuat/anayasa"
@@ -1025,9 +993,8 @@ export const studyGroups = {
         {
           "id": "dallar",
           "title": "Kamu hukuku ve özel hukuk",
-          "note": "Kamu hukuku devletin kamu gücüyle ilişkilerini, özel hukuk kişiler arasındaki ilişkileri düzenleyen alanları kapsar. Karma özellikli dallar da bulunur.",
+          "note": "Kamu hukuku devletin kamu gücü kullanımı ve kamu düzeniyle, özel hukuk kişiler arasındaki eşitlik esaslı ilişkilerle ilgilenir. Anayasa, idare ve ceza kamu hukuku; medeni hukuk ve borçlar hukuku özel hukuk örnekleridir. Ancak bir kamu tüzel kişisi sözleşmede özel hukuk tarafı olabilir. Ayrımı belirleyen yalnız taraflardan birinin devlet olması değil, ilişkinin hukukî niteliği, kamu gücü ayrıcalığı ve uygulanacak kurallardır.",
           "examples": "Anayasa, idare, ceza: kamu; medeni ve borçlar: özel.",
-          "distinction": "Kamu tüzel kişisi her işleminde kamu gücü kullanmaz.",
           "source": [
             "AYM · Anayasa metni",
             "https://www.anayasa.gov.tr/tr/mevzuat/anayasa"
@@ -1036,9 +1003,8 @@ export const studyGroups = {
         {
           "id": "kisilik",
           "title": "Kişilik ve ehliyet",
-          "note": "Hak ehliyeti haklara ve borçlara sahip olabilme; fiil ehliyeti kendi işlemleriyle hak ve borç doğurabilme yeteneğidir. Tam fiil ehliyeti ayırt etme gücü, erginlik ve kısıtlı olmamayı gerektirir.",
+          "note": "Hak ehliyeti hukuk düzeninde hak ve borç sahibi olabilme, fiil ehliyeti kişinin kendi hukukî işlemleriyle sonuç doğurabilme yeteneğidir. Küçük bir çocuk mirasçı olabilir; bu hak ehliyetidir. Kendi başına bağlayıcı sözleşme yapabilmesi ise fiil ehliyeti ve işlemin türüne bağlıdır. Tam fiil ehliyeti için ayırt etme gücü, erginlik ve kısıtlı olmama şartları birlikte aranır. Kişinin bir hakkı taşıması, o hakkı her durumda tek başına kullanabileceği anlamına gelmez.",
           "examples": "Küçük kişi hak sahibi olabilir; hukuki işlemlerinde temsil veya izin gerekebilir.",
-          "distinction": "Hak ehliyeti ile fiil ehliyeti ayrı kavramlardır.",
           "source": [
             "AYM · Anayasa metni",
             "https://www.anayasa.gov.tr/tr/mevzuat/anayasa"
@@ -1047,9 +1013,8 @@ export const studyGroups = {
         {
           "id": "tuzel",
           "title": "Tüzel kişiler, dernek ve vakıf",
-          "note": "Tüzel kişilik, belirli kişi veya mal topluluklarının hukuk düzenince ayrı hak ve borç sahibi kabul edilmesidir. Dernek kişi topluluğu, vakıf ise belirli amaç için tahsis edilmiş mal topluluğudur.",
+          "note": "Tüzel kişilik, kişi veya mal topluluğunun üyelerinden veya kurucularından ayrı hak ve borç sahibi olmasını sağlar. Dernek, ortak ve kazanç paylaşma dışında bir amaç etrafında en az yedi gerçek veya tüzel kişinin oluşturduğu kişi topluluğudur; vakıf, belirli ve sürekli amaca tahsis edilen yeterli mal ve haklardan oluşur. Dernekte üyelik ve kişi iradesi, vakıfta amaç ve tahsis edilen malvarlığı kurucu unsurdur. TMK m.56 ve m.101 bu farkı düzenler; kuruluş ve organlara ilişkin koşullar ayrıca mevzuattan okunmalıdır.",
           "examples": "4721 sayılı TMK m.56: dernek; m.101: vakıf. Dernek için en az yedi kurucu gerekir.",
-          "distinction": "Dernek ile vakfın kuruluş yöntemi ve organları farklıdır.",
           "source": [
             "Mevzuat Bilgi Sistemi · 4721 sayılı Türk Medeni Kanunu",
             "https://www.mevzuat.gov.tr/"
@@ -1058,9 +1023,8 @@ export const studyGroups = {
         {
           "id": "kaynak",
           "title": "Hukuk kaynakları ve norm ilişkisi",
-          "note": "Anayasa, kanunlar, usulüne göre yürürlüğe konulmuş milletlerarası antlaşmalar, Cumhurbaşkanlığı kararnameleri ve yönetmelikler farklı hukukî kaynaklardır. Anayasal yetki ve norm çatışması kuralları uygulanır.",
+          "note": "Hukuk normları yalnız adlarına göre değil, onları çıkaran organın yetkisine ve üst normlarla ilişkilerine göre değerlendirilir. Anayasa bütün organları bağlar; kanun TBMM'nin, olağan dönem Cumhurbaşkanlığı kararnamesi yürütmenin anayasal sınırları içindeki düzenleme aracıdır. Yönetmelik üst normların uygulanmasına hizmet eder. Kanun ile CBK çatışırsa kanun uygulanır; temel haklara ilişkin yürürlükteki uluslararası antlaşma ile kanunun aynı konuda farklı hüküm içermesi hâlinde Anayasa m.90 özel çatışma kuralı getirir. Her norm çatışması yalnız genel bir piramit çizilerek çözülemez; özel anayasal kurallar önemlidir.",
           "examples": "Anayasa m.11, 90, 104 ve 124. Temel haklara ilişkin antlaşma ile kanun çatışmasında m.90 hükmü önemlidir.",
-          "distinction": "CBK kanunla çelişirse kanun uygulanır; yetki alanı ayrıca değerlendirilir.",
           "source": [
             "AYM · 2709 sayılı Anayasa",
             "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
@@ -1075,9 +1039,8 @@ export const studyGroups = {
         {
           "id": "temel",
           "title": "Devletin nitelikleri ve temel ilkeler",
-          "note": "Anayasa’nın ilk maddeleri devlet biçimi ve temel nitelikleri düzenler; demokratik, laik, sosyal hukuk devleti ve insan haklarına saygı temel çerçeveyi oluşturur.",
+          "note": "Anayasa devletin kuruluşunu, yetki dağılımını ve temel haklarla sınırlandırılmasını düzenler. İlk üç madde devletin Cumhuriyet oluşunu, niteliklerini ve temel unsurlarını belirler; dördüncü madde bunların değiştirilmesini ve değiştirilmesinin teklifini yasaklar. Millî egemenlik yetkinin kaynağını, yasama-yürütme-yargı ayrımı ise bu yetkinin hangi organlar aracılığıyla kullanıldığını açıklar. Hukuk devleti, kamu gücünün hukukla bağlılığı ve yargısal denetim gibi güvenceler gerektirir.",
           "examples": "Anayasa m.1–4; egemenlik m.6; yasama, yürütme, yargı m.7–9.",
-          "distinction": "İlk üç maddenin değiştirilmesi veya değiştirilmesinin teklif edilmesi yasaktır.",
           "source": [
             "AYM · Anayasa metni",
             "https://www.anayasa.gov.tr/tr/mevzuat/anayasa"
@@ -1086,9 +1049,8 @@ export const studyGroups = {
         {
           "id": "haklar",
           "title": "Temel hakların sınıflandırılması",
-          "note": "Kişi hakları, sosyal ve ekonomik haklar, siyasi hak ve ödevler anayasal düzenin farklı bölümlerinde yer alır.",
+          "note": "Temel haklar anayasal sistemde korudukları hukukî ilişki ve amaçlarına göre gruplandırılır. Kişi hakları bireyin özgürlük ve güvenliğini; sosyal ve ekonomik haklar çalışma, eğitim ve sosyal güvenlik gibi alanları; siyasi haklar kamu yönetimine ve temsil süreçlerine katılımı düzenler. Bu sınıflar bir hakkın mutlak olup olmadığını tek başına belirlemez. Sınırlama değerlendirmesinde ilgili hak maddesi, Anayasa m.13 ve varsa özel anayasal hükümler birlikte incelenir.",
           "examples": "Kişi dokunulmazlığı, eğitim hakkı, seçme ve seçilme hakkı farklı gruplardadır.",
-          "distinction": "Hakların sınırlanması için anayasal koşullar ve ölçülülük ilkesi önemlidir.",
           "source": [
             "AYM · Anayasa metni",
             "https://www.anayasa.gov.tr/tr/mevzuat/anayasa"
@@ -1097,9 +1059,8 @@ export const studyGroups = {
         {
           "id": "yasama",
           "title": "Yasama ve TBMM",
-          "note": "Yasama yetkisi TBMM’ye aittir ve devredilemez. Kanun yapmak, değiştirmek ve kaldırmak ile bütçe ve kesin hesap kanun tekliflerini görüşmek görevler arasındadır.",
+          "note": "Yasama yetkisi genel ve soyut hukuk kuralları koyma, değiştirme ve kaldırma yetkisidir; Anayasa m.7 uyarınca TBMM'ye aittir ve devredilemez. Meclisin bütçe, kesin hesap ve bilgi edinme-denetim görevleri de vardır. Cumhurbaşkanlığı kararnamesi kanunla aynı yetkinin kullanılması değildir; yürütmeye Anayasa'nın çizdiği ayrı düzenleme alanı tanınmıştır. Bir işlemin yasama işlemi olup olmadığını çıkaran organ, hukukî biçim ve anayasal yetki üzerinden belirlemek gerekir.",
           "examples": "Anayasa m.7, 75 ve 87. Meclisin bilgi edinme ve denetim yolları m.98.",
-          "distinction": "Kanun ile Cumhurbaşkanlığı kararnamesi farklı norm ve yetki alanlarına sahiptir.",
           "source": [
             "AYM · Anayasa metni",
             "https://www.anayasa.gov.tr/tr/mevzuat/anayasa"
@@ -1108,9 +1069,8 @@ export const studyGroups = {
         {
           "id": "yurutme",
           "title": "Yürütme ve Cumhurbaşkanı",
-          "note": "Anayasal yürütme yetkisi Cumhurbaşkanına aittir. Cumhurbaşkanı görevleri ve kararname çıkarma sınırları Anayasa'da düzenlenir.",
+          "note": "Yürütme yetkisi Anayasa m.8 uyarınca Cumhurbaşkanına aittir ve Anayasa ile kanunlara uygun kullanılır. Cumhurbaşkanının görevleri, atama ve düzenleme yetkileri m.104 ve ilgili hükümlerde yer alır. Cumhurbaşkanlığı kararnamesinin olağan dönem kapsamı yürütme konularıyla sınırlıdır; belirli hak alanları ve münhasıran kanunla düzenlenecek konular kapsam dışıdır. İdari uygulama ile norm koyma yetkisi, kanunla ve anayasal yetki sınırlarıyla bağlı farklı işlevlerdir.",
           "examples": "Anayasa m.8 ve 104; Cumhurbaşkanı yardımcıları ve bakanlar m.106.",
-          "distinction": "Temel hakların belirli alanları ve kanunla düzenlenmesi öngörülen konular kararnameye kapalıdır.",
           "source": [
             "AYM · Anayasa metni",
             "https://www.anayasa.gov.tr/tr/mevzuat/anayasa"
@@ -1119,9 +1079,8 @@ export const studyGroups = {
         {
           "id": "yargi",
           "title": "Yargı ve yüksek mahkemeler",
-          "note": "Yargı yetkisi bağımsız ve tarafsız mahkemelerce kullanılır. Adli ve idari yargı farklı görev alanlarına sahiptir.",
+          "note": "Yargı uyuşmazlıkları hukuk kurallarına göre çözen bağımsız ve tarafsız mahkemelerin faaliyetidir. Adli yargıda özel hukuk ve ceza uyuşmazlıkları, idari yargıda idari işlem ve eylemlerden doğan uyuşmazlıklar öne çıkar. Yargıtay adli, Danıştay idari yargının yüksek mahkemesidir; Anayasa Mahkemesi anayasal denetim ve bireysel başvuru, Uyuşmazlık Mahkemesi yargı kolları arasındaki görev ve hüküm uyuşmazlıklarıyla ilgilenir. Sayıştay'ın hesap yargısı ve mali denetim işlevi ayrıca düzenlenmiştir. Mahkemeleri dava konusuna ve denetim türüne göre ayırmak gerekir.",
           "examples": "Yargıtay adli yargı; Danıştay idari yargı; AYM anayasal denetim; Uyuşmazlık Mahkemesi görev ve hüküm uyuşmazlıkları.",
-          "distinction": "Sayıştay, Anayasa'nın yargı bölümünde düzenlenen mali denetim ve hesap yargısı kurumudur; Yargıtay değildir.",
           "source": [
             "AYM · Anayasa metni",
             "https://www.anayasa.gov.tr/tr/mevzuat/anayasa"
@@ -1130,9 +1089,8 @@ export const studyGroups = {
         {
           "id": "aym",
           "title": "Anayasa Mahkemesi ve bireysel başvuru",
-          "note": "Norm denetimi ile bireysel başvuru ayrı işlevlerdir. Bireysel başvuru anayasal ve Avrupa İnsan Hakları Sözleşmesi kapsamındaki ortak koruma alanına giren hak ihlallerini konu alır; olağan başvuru yollarının tüketilmesi gerekir.",
+          "note": "Anayasa Mahkemesinin norm denetimi bir hukuk kuralının Anayasa'ya uygunluğunu, bireysel başvuru ise kamu gücü nedeniyle ortak koruma alanındaki temel bir hakkın ihlal edilip edilmediğini inceler. Bireysel başvuruda olağan başvuru yollarının tüketilmesi gibi kabul edilebilirlik koşulları vardır. Mahkeme her maddi veya hukuki hatayı yeniden değerlendiren genel bir temyiz mercii değildir. Başvurunun konusu anayasal hak ihlalidir; normun iptali ve bireysel ihlalin giderilmesi farklı sonuçlar doğurabilir.",
           "examples": "Anayasa m.148–153.",
-          "distinction": "Bireysel başvuru olağan kanun yolu veya her hatayı yeniden inceleme yolu değildir.",
           "source": [
             "AYM · Anayasa metni",
             "https://www.anayasa.gov.tr/tr/mevzuat/anayasa"
@@ -1141,9 +1099,8 @@ export const studyGroups = {
         {
           "id": "hak-sinir",
           "title": "Temel hakların sınırlanması ve durdurulması",
-          "note": "Olağan sınırlama Anayasa m.13 uyarınca kanunla ve ilgili anayasal sebeplerle yapılır; hakkın özü ve ölçülülük korunur. Savaş, seferberlik ve OHAL koşullarında m.15 özel rejimi düzenler.",
+          "note": "Anayasa m.13 olağan dönemde temel hakların yalnız kanunla, ilgili maddelerdeki sebeplere bağlı, özüne dokunmadan ve ölçülülüğe uygun sınırlanmasını öngörür. Ölçülülük, aracın amaca elverişli olması, daha hafif yeterli aracın bulunmaması ve yükün amaçla orantılı olması üzerinden değerlendirilir. m.15 savaş, seferberlik ve OHAL'de özel bir rejim getirir; durumun gerektirdiği ölçü, uluslararası yükümlülükler ve çekirdek güvenceler korunur. Olağan sınırlama ile olağanüstü koşullardaki kullanımın durdurulması farklı anayasal rejimlerdir.",
           "examples": "Ölçülülüğün elverişlilik, gereklilik ve orantılılık boyutları vardır. m.15 bazı çekirdek güvenceleri korur.",
-          "distinction": "Olağan sınırlama ile olağanüstü dönemde kullanımın durdurulması aynı değildir.",
           "source": [
             "AYM · 2709 sayılı Anayasa",
             "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
@@ -1152,9 +1109,8 @@ export const studyGroups = {
         {
           "id": "anayasa-tarih",
           "title": "Türk anayasa tarihi",
-          "note": "1876 Kanun-ı Esasi Osmanlı anayasal düzeninin başlangıcıdır. 1921, 1924, 1961 ve 1982 anayasaları farklı siyasi ve kurumsal yapılara aittir.",
+          "note": "Anayasa tarihini kurumların ve egemenlik anlayışının değişimiyle okumak gerekir. 1876 Kanun-ı Esasi Osmanlı anayasal monarşisini, 1921 Teşkilat-ı Esasiye millî egemenlik ve meclis hükümeti düzenini, 1924 Anayasası Cumhuriyet'in kuruluş dönemindeki kurumları, 1961 Anayasası Anayasa Mahkemesi ve çift meclis gibi yapıları, 1982 Anayasası tek meclisli düzeni ve sonraki değişiklikleri kapsar. 1982 metninin ilk hâli ile bugün yürürlükteki değiştirilmiş hükümler farklı olabilir. Tarihsel anayasa sorusuyla güncel mevzuat sorusunda referans metin aynı değildir.",
           "examples": "1921: millî egemenlik ve meclis hükümeti; 1924: Cumhuriyet düzeni; 1961: AYM ve çift meclis; 1982: tek meclis ve sonraki değişiklikler.",
-          "distinction": "1982 Anayasası ile ilk kabul edildiği tarih ve güncel değiştirilmiş metin birbirinden ayrılmalıdır.",
           "source": [
             "AYM · 2709 sayılı Anayasa",
             "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
@@ -1163,9 +1119,8 @@ export const studyGroups = {
         {
           "id": "parti",
           "title": "Siyasi partiler ve üyelik koşulları",
-          "note": "Anayasa m.68 siyasi parti kurma, üye olma ve üyelikten ayrılma hakkını düzenler. Üyelik için 18 yaş şartı ve bazı görev/statülere ilişkin yasaklar vardır; Siyasi Partiler Kanunu ek koşullar içerir.",
+          "note": "Siyasi parti üyeliği bir siyasi katılım hakkıdır; Anayasa m.68 bu hakkın yaş ve statü bakımından sınırlarını belirler. Üyelik için 18 yaş koşulu aranır; hâkim ve savcılar, TSK mensupları ve Anayasa'da belirtilen kamu görevlileri bakımından yasaklar vardır. Yükseköğretim elemanları ve öğrencileri için kanuni düzenlemeler bulunur. Yasakların amacı ve kapsamı görevin statüsüne bağlı olduğundan her kamu çalışanını tek kategoride değerlendirmek doğru değildir. Somut üyelik koşulları Anayasa ve güncel Siyasi Partiler Kanunu birlikte okunarak belirlenir.",
           "examples": "Hâkim ve savcılar, TSK mensupları ve işçi niteliği taşımayan belirli kamu görevlileri üye olamaz. Yükseköğretim elemanları ve öğrencileri için özel düzenlemeler bulunur.",
-          "distinction": "Kamu kurumunda işçi statüsü, memur statüsüyle aynı değildir; somut şartlar güncel mevzuattan kontrol edilmelidir.",
           "source": [
             "AYM · 2709 sayılı Anayasa",
             "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
@@ -1174,9 +1129,8 @@ export const studyGroups = {
         {
           "id": "cbk",
           "title": "Kanun, Cumhurbaşkanlığı kararnamesi ve yönetmelik",
-          "note": "Kanun yasama organı tarafından yapılır. CBK yürütme yetkisine ilişkin konularda ve anayasal sınırlar içinde çıkarılabilir. Yönetmelik üst normların uygulanmasını sağlamak amacıyla düzenlenir.",
+          "note": "Kanun, CBK ve yönetmelik arasındaki fark onları çıkaran organ ve düzenleme yetkisinin kapsamıdır. Kanun TBMM'nin yasama işlemi; olağan dönem CBK Cumhurbaşkanının yürütme alanındaki anayasal düzenleme aracıdır. Anayasa m.104'te belirlenen alanlarda CBK çıkarılamaz; kanunda açıkça düzenlenen konularda ve kanun-CBK çatışmasında kanun esas alınır. Yönetmelik kanun ve CBK'lerin uygulanmasını sağlamak üzere çıkarılır, üst normlara aykırı olamaz. OHAL kararnameleri ayrı anayasal şart ve usullere tabidir.",
           "examples": "Anayasa m.104 ve 124; münhasıran kanunla düzenlenen konularda olağan dönem CBK çıkarılamaz.",
-          "distinction": "Olağan dönem ve OHAL Cumhurbaşkanlığı kararnameleri aynı kurallara tabi değildir.",
           "source": [
             "AYM · 2709 sayılı Anayasa",
             "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
@@ -1191,9 +1145,8 @@ export const studyGroups = {
         {
           "id": "merkez",
           "title": "Merkezden ve yerinden yönetim",
-          "note": "Merkezden yönetim devlet tüzel kişiliği içinde hiyerarşiyle örgütlenir. Yerinden yönetim kuruluşları ayrı kamu tüzel kişiliklerine sahip olabilir.",
+          "note": "Merkezden yönetimde devlet tüzel kişiliği içinde örgütlenme ve hiyerarşi bulunur; il ve ilçe taşra birimleridir. Yetki genişliği merkezî idarenin ildeki temsilcisinin belirli kararları merkez adına alabilmesini sağlar. Yerinden yönetimde mahallî veya hizmet bakımından ayrı kamu tüzel kişiliği ve belirli karar yetkileri bulunabilir. Belediyeler yerel ihtiyaçlar, bazı kamu kurumları uzmanlaşmış hizmetler için örgütlenir. İdari vesayet ayrı tüzel kişilikler arasında kanunla sınırlı denetimdir; merkezî teşkilatın iç hiyerarşisi değildir.",
           "examples": "İl ve ilçe merkezi idarenin taşra örgütüdür; belediyeler yerel yönetimlerdir.",
-          "distinction": "Yetki genişliği merkezi idare içinde; idari vesayet ayrı kamu tüzel kişileri arasında kanunla belirlenir.",
           "source": [
             "AYM · Anayasa metni",
             "https://www.anayasa.gov.tr/tr/mevzuat/anayasa"
@@ -1202,9 +1155,8 @@ export const studyGroups = {
         {
           "id": "vesayet",
           "title": "Hiyerarşi ve idari vesayet",
-          "note": "Hiyerarşi aynı örgüt içindeki ast-üst ilişkisidir. İdari vesayet kanuni sınırlar içinde merkezî idarenin yerinden yönetim üzerinde denetimidir.",
+          "note": "Hiyerarşi aynı kamu tüzel kişiliği içinde ast-üst ilişkisine dayanır; üst, yetki sınırları içinde talimat ve denetim yetkisi kullanır. İdari vesayet merkezî idarenin yerinden yönetim üzerindeki kanunla öngörülen sınırlı denetimidir. Bir müdürün bağlı personele emir vermesi iç hiyerarşi, belediye üzerinde özel kanunda belirtilen denetim yetkisi vesayettir. Ayrımı belirleyen denetleyen ve denetlenenin aynı tüzel kişilik içinde olup olmadığı ve denetim yetkisinin hukukî kaynağıdır.",
           "examples": "Müdürün personeline emir vermesi hiyerarşi; kanunda öngörülen yerel yönetim denetimi vesayet.",
-          "distinction": "Vesayet genel ve sınırsız emir yetkisi değildir.",
           "source": [
             "AYM · Anayasa metni",
             "https://www.anayasa.gov.tr/tr/mevzuat/anayasa"
@@ -1213,9 +1165,8 @@ export const studyGroups = {
         {
           "id": "islem",
           "title": "İdari işlem ve idari yargı",
-          "note": "İdari işlemlerin yetki, şekil, sebep, konu ve maksat unsurları incelenir. İptal davası hukuka aykırı işlemi ortadan kaldırmaya, tam yargı davası hak ihlalinden kaynaklanan zararın giderilmesine yönelir.",
+          "note": "İdari işlemin hukuka uygunluğu yetki, şekil, sebep, konu ve maksat unsurlarına göre incelenir. Yetki işlemi kimin yapabileceği, şekil nasıl yapılacağı, sebep dayanak oluşturan olgu ve hukukî neden, konu doğan sonuç, maksat kamu yararı yönelimidir. İptal davası hukuka aykırı idari işlemin ortadan kaldırılmasına, tam yargı davası idari işlem veya eylem nedeniyle ihlal edilen hakkın giderilmesine yönelir. Dava türü, istenen hukukî sonuç ve uyuşmazlığın niteliğine göre belirlenir.",
           "examples": "İdari işlemle ilgili uyuşmazlıklarda görevli yargı ve süre somut duruma göre belirlenir.",
-          "distinction": "İptal ile tazminat farklı sonuçlardır.",
           "source": [
             "AYM · Anayasa metni",
             "https://www.anayasa.gov.tr/tr/mevzuat/anayasa"
@@ -1224,9 +1175,8 @@ export const studyGroups = {
         {
           "id": "mahalli",
           "title": "Mahallî idareler ve organları",
-          "note": "Mahallî idareler il, belediye ve köy halkının ortak yerel ihtiyaçları için kurulan kamu tüzel kişileridir. Organları ilgili kuruluş kanunlarında düzenlenir.",
+          "note": "Mahallî idareler yerel ortak ihtiyaçları karşılamak için ayrı kamu tüzel kişiliğiyle örgütlenir. Belediyede başkan, meclis ve encümen; il özel idaresinde vali, il genel meclisi ve il encümeni; köyde muhtar, ihtiyar meclisi ve köy derneği farklı karar, yürütme ve danışma işlevleri taşır. Büyükşehirlerde il özel idarelerinin kaldırılması nedeniyle kurum yapısı her ilde aynı değildir. Vali merkezî idarenin ildeki temsilcisi olmakla birlikte il özel idaresinin de organıdır. Kurumun tüzel kişiliği, organın görevi ve seçilme veya atanma biçimi ayrı ayrı belirlenir.",
           "examples": "Belediye: başkan, meclis, encümen. İl özel idaresi: vali, il genel meclisi, il encümeni. Köy: muhtar, ihtiyar meclisi, köy derneği.",
-          "distinction": "Vali il özel idaresinde organ olsa da seçimle göreve gelen belediye başkanıyla aynı statüde değildir; büyükşehirlerde il özel idareleri kaldırılmıştır.",
           "source": [
             "AYM · 2709 sayılı Anayasa",
             "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
@@ -1235,9 +1185,8 @@ export const studyGroups = {
         {
           "id": "kamu-hizmet",
           "title": "Kamu hizmeti ve kolluk",
-          "note": "Kamu hizmeti ortak ihtiyaçların karşılanmasına, kolluk kamu düzeninin korunmasına yönelir. Kamu düzeni güvenlik, esenlik ve sağlık gibi unsurlar içerir.",
+          "note": "Kamu hizmeti ortak ihtiyaçların sürekli ve düzenli karşılanmasına yönelik faaliyetleri; idari kolluk kamu düzeninin korunması için önleyici ve düzenleyici faaliyetleri ifade eder. Belediye su sağlaması hizmet, trafik düzenini korumaya yönelik önleyici tedbir kolluk örneğidir. Adli kolluk suçun soruşturulmasıyla bağlantılı görev yürütür. Aynı personelin farklı faaliyetleri olabilir; ayrımı belirleyen faaliyetin amacı ve hukukî yetkisidir.",
           "examples": "Belediye su hizmeti kamu hizmeti; trafik düzeni ve genel güvenliğe ilişkin önleyici faaliyetler idari kolluk örnekleridir.",
-          "distinction": "İdari kolluk önleyici, adli kolluk suç soruşturmasıyla ilişkili görevler üstlenir.",
           "source": [
             "AYM · 2709 sayılı Anayasa",
             "https://www.anayasa.gov.tr/tr/mevzuat/anayasa/"
@@ -1254,9 +1203,8 @@ export const studyGroups = {
         {
           "id": "bm",
           "title": "Birleşmiş Milletler sistemi",
-          "note": "BM 1945'te kuruldu. Genel Kurul bütün üye devletleri kapsar; Güvenlik Konseyi uluslararası barış ve güvenlik alanında temel sorumluluk taşır. İhtisas kuruluşlarının ayrı görev alanları bulunur.",
+          "note": "Birleşmiş Milletler sistemi küresel barış ve işbirliğini farklı yetki alanlarına sahip organ ve kuruluşlarla yürütür. Genel Kurul tüm üye devletlerin temsil edildiği müzakere organı, Güvenlik Konseyi barış ve güvenlikte temel sorumluluğu taşıyan organdır. UNESCO eğitim, bilim ve kültür; WHO sağlık; FAO gıda ve tarım; ILO çalışma alanında uzmanlaşır. Kurumların kısaltmasını değil hangi toplumsal ihtiyaca ve hangi yetki alanına karşılık geldiğini öğrenmek yeni kurum sorularını çözmeyi kolaylaştırır.",
           "examples": "UNESCO: eğitim, bilim, kültür; WHO: sağlık; FAO: gıda ve tarım; ILO: çalışma.",
-          "distinction": "UNESCO Dünya Mirası Listesi ile Somut Olmayan Kültürel Miras listeleri farklıdır.",
           "source": [
             "Birleşmiş Milletler · Resmî portal",
             "https://www.un.org/"
@@ -1265,9 +1213,8 @@ export const studyGroups = {
         {
           "id": "nato",
           "title": "NATO, Avrupa Konseyi ve AB",
-          "note": "NATO kolektif savunma ittifakı; Avrupa Konseyi insan hakları, demokrasi ve hukuk devleti alanlarında işbirliği örgütü; AB siyasi ve ekonomik bütünleşme yapısıdır.",
+          "note": "NATO üyelerin güvenliğine yönelik kolektif savunma ittifakı, Avrupa Konseyi insan hakları ve hukuk devleti alanında işbirliği örgütü, Avrupa Birliği ekonomik ve siyasi bütünleşme kurumudur. Türkiye NATO ve Avrupa Konseyi üyesidir; AB üyesi değildir. Avrupa Konseyi'nin Avrupa İnsan Hakları Sözleşmesi sistemi ile AB'nin kurumsal yapısı farklıdır. Bir örgütü tanımlarken üyelik coğrafyası kadar kuruluş amacı, karar ve yükümlülük türü belirleyicidir.",
           "examples": "Türkiye NATO ve Avrupa Konseyi üyesidir; AB üyelik statüsü farklıdır.",
-          "distinction": "Avrupa Konseyi ile Avrupa Birliği kurumları karıştırılmamalıdır.",
           "source": [
             "Birleşmiş Milletler · Resmî portal",
             "https://www.un.org/"
@@ -1276,9 +1223,8 @@ export const studyGroups = {
         {
           "id": "miras",
           "title": "Kültürel ve doğal miras",
-          "note": "Dünya mirası, insanlığın ortak değer taşıyan kültürel veya doğal alanlarıyla ilişkilidir. Listeye giriş yılları ve yeni alanlar değişebilir.",
+          "note": "Kültürel ve doğal miras alanları insanlığın ortak değer taşıyan tarihî, arkeolojik, mimari veya doğal özellikleriyle değerlendirilir. Göbeklitepe erken tarih öncesi anıtsal yapıları, Hattuşa Hitit başkenti kalıntılarını, Efes antik kent dokusunu, Pamukkale-Hierapolis doğal travertenler ile tarihî yerleşimi birlikte temsil eder. Safranbolu tarihsel kent mimarisiyle ilişkilidir. Miras alanlarını yalnız şehir adlarıyla değil, hangi dönemi, yapıyı ve değer türünü temsil ettikleriyle bağlamak gerekir.",
           "examples": "Göbeklitepe (Şanlıurfa), Hattuşa (Çorum), Efes (İzmir), Pamukkale-Hierapolis (Denizli), Safranbolu (Karabük).",
-          "distinction": "Bir yapının yerini, dönemini ve miras türünü ayrı ayrı çalış.",
           "source": [
             "Birleşmiş Milletler · Resmî portal",
             "https://www.un.org/"
@@ -1287,9 +1233,8 @@ export const studyGroups = {
         {
           "id": "bilim",
           "title": "Bilim, teknoloji ve ödüller",
-          "note": "Bilimsel kurumları görevleriyle, ödülleri alan ve verildiği yılla, uzay görevlerini amaç ve tarihleriyle kaydet.",
+          "note": "Bilim ve teknoloji sorularında kurum, proje, bilimsel sonuç ve ödül farklı bilgi türleridir. TÜBİTAK araştırma ve destek faaliyetleriyle, Türkiye Uzay Ajansı uzay politikası ve programıyla ilişkilidir. Nobel gibi ödüllerde alan, ödül yılı ve ödül gerekçesi; bir uzay görevinde görev amacı, taşıyıcı/araç ve gerçekleşme tarihi farklı bağlamları gösterir. Güncel kazanan veya görev durumu sabit genel kültür bilgisi gibi verilmemeli, tarihli kurumsal kaynakla doğrulanmalıdır.",
           "examples": "TÜBİTAK bilimsel araştırma; TUA uzay programı; Nobel ödülleri çeşitli alanlarda verilir.",
-          "distinction": "Güncel kazananlar ve görevler tarihli kaynak olmadan ezberlenmemelidir.",
           "source": [
             "Birleşmiş Milletler · Resmî portal",
             "https://www.un.org/"
@@ -1298,9 +1243,8 @@ export const studyGroups = {
         {
           "id": "edebiyat",
           "title": "Dünya edebiyatında eser-yazar ilişkileri",
-          "note": "Eserleri yazarları ve edebî dönemleriyle birlikte çalışmak kültür sorularında yararlıdır.",
+          "note": "Eser-yazar eşleşmesini tür, dönem ve temayla ilişkilendirmek benzer başlıkları ayırt etmeyi sağlar. Mary Shelley'nin Frankenstein'ı yaratılış, bilim ve sorumluluk temalarını; Bram Stoker'ın Drakula'sı gotik vampir anlatısını; Cervantes'in Don Kişot'u şövalye anlatılarının eleştirisini; Goethe'nin Faust'u bilgi, arzu ve insanın sınırlarını; Dostoyevski'nin Suç ve Ceza'sı suçun ahlaki ve psikolojik sonuçlarını işler. Eserleri yalnız ortak karanlık veya fantastik temalara göre aynı yazarla eşleştirmek yanıltır.",
           "examples": "Bram Stoker–Drakula; Mary Shelley–Frankenstein; Goethe–Faust; Dostoyevski–Suç ve Ceza; Cervantes–Don Kişot.",
-          "distinction": "Aynı tür veya benzer temalar, eserlerin aynı yazara ait olduğu anlamına gelmez.",
           "source": [
             "Kültür ve Turizm Bakanlığı · Kütüphaneler",
             "https://kygm.ktb.gov.tr/"
@@ -1309,9 +1253,8 @@ export const studyGroups = {
         {
           "id": "sahne",
           "title": "Türk tiyatrosu ve sineması",
-          "note": "Sahne sanatlarında sanatçı, kurum, eser ve ödül bilgileri tarihleriyle çalışılmalıdır.",
+          "note": "Tiyatro ve sinemada sanatçının adı kadar üstlendiği rol ve katkı önemlidir. Muhsin Ertuğrul tiyatro ve sinemanın kurumsallaşmasıyla, Yıldız ve Müşfik Kenter oyunculuk ve tiyatro topluluklarıyla, Gülriz Sururi ve Haldun Dormen sahne sanatlarıyla ilişkilidir. Devlet Tiyatroları ve şehir tiyatroları kurum; oyuncu, yönetmen ve oyun yazarı farklı mesleki rollerdir. Ödül, festival ve görev bilgileri dönemsel olduğundan biyografik ve kurumsal kaynaklardan tarihleriyle doğrulanmalıdır.",
           "examples": "Muhsin Ertuğrul, Yıldız Kenter, Müşfik Kenter, Gülriz Sururi, Haldun Dormen; Devlet Tiyatroları ve İstanbul Şehir Tiyatroları.",
-          "distinction": "Sanatçı biyografileri ve festival ödülleri resmî veya kurumsal kaynaklardan doğrulanmalıdır.",
           "source": [
             "Devlet Tiyatroları",
             "https://www.devtiyatro.gov.tr/"
@@ -1320,9 +1263,8 @@ export const studyGroups = {
         {
           "id": "miras-2",
           "title": "UNESCO miras türleri ve Türkiye örnekleri",
-          "note": "Dünya Mirası Sözleşmesi kültürel ve doğal alanları, somut olmayan miras sözleşmesi ise yaşayan kültürel uygulamaları ele alır.",
+          "note": "UNESCO Dünya Mirası Sözleşmesi belirli fiziksel kültürel veya doğal alanların korunmasıyla, Somut Olmayan Kültürel Miras Sözleşmesi yaşayan uygulamalar, beceriler, sözlü gelenekler ve aktarım süreçleriyle ilgilidir. Divriği Ulu Camii ve Darüşşifası ile Hattuşa fiziksel miras alanları; Türk kahvesi kültürü ve geleneği yaşayan kültürel uygulamadır. Bir gelenek belirli mekânlarda uygulanabilir fakat mirasın konusu mekân değil uygulamanın kendisidir. Liste kapsamı ve eklenme tarihi için UNESCO'nun ilgili ayrı kayıtlarına bakılır.",
           "examples": "Kapadokya ve Göreme; Divriği Ulu Camii ve Darüşşifası; Hattuşa; geleneksel Türk kahvesi kültürü ve geleneği.",
-          "distinction": "Bir unsurun somut olmayan miras listesinde yer alması fiziksel alanın Dünya Mirası Listesi'nde olduğu anlamına gelmez.",
           "source": [
             "UNESCO · Türkiye miras alanları",
             "https://whc.unesco.org/en/statesparties/tr"
