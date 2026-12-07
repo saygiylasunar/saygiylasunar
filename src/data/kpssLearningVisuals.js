@@ -1061,6 +1061,90 @@ export const learningVisuals = {
         "text": "Tevhid-i Tedrisat eğitim kurumlarını birleştirir; millî birlik ve laik eğitim düzeni açısından farklı işlevleri vardır. İlke ilişkisini kurarken reformun hangi sonucunun vurgulandığı önemlidir.",
         "tone": "context"
       }
+    ],
+    "ankara-savasi": [
+      {
+        "type": "timeline",
+        "title": "Anadolu'daki siyasi dönüşüm: iki ayrı tarihsel kriz",
+        "items": [
+          [
+            "1243",
+            "Kösedağ",
+            "Anadolu Selçuklularının Moğollar karşısındaki yenilgisi"
+          ],
+          [
+            "1256",
+            "İlhanlılar",
+            "İran merkezli yeni Moğol hanedanı"
+          ],
+          [
+            "1335",
+            "İlhanlı otoritesinin parçalanması",
+            "Yerel siyasi güçlerin hareket alanı genişler"
+          ],
+          [
+            "1370",
+            "Timur",
+            "Mâverâünnehir'de yeni iktidar"
+          ],
+          [
+            "1398",
+            "Sivas ve Tokat",
+            "Bayezid'in doğudaki hâkimiyet alanı genişler"
+          ],
+          [
+            "1402",
+            "Ankara Savaşı",
+            "Osmanlı merkezî otoritesinde kriz"
+          ],
+          [
+            "1413",
+            "Fetret'in sonu",
+            "I. Mehmed merkezî hükümdarlığı yeniden kurar"
+          ]
+        ],
+        "caption": "Tıklayarak tarihsel evreleri incele. Kösedağ ile Ankara aynı savaş veya aynı istila süreci değildir; kronoloji tek başına doğrudan nedensellik göstermez."
+      },
+      {
+        "type": "compare",
+        "title": "Aynı bölge, iki farklı siyasi kırılma",
+        "items": [
+          [
+            "1243 · Kösedağ",
+            "Anadolu Selçukluları – Moğollar. Sultanlık bir süre daha varlığını korur; dışa bağımlılık artar."
+          ],
+          [
+            "1402 · Ankara",
+            "Osmanlı – Timur. Bazı beylikler yeniden güçlenir; hanedan içi mücadele başlar."
+          ]
+        ],
+        "caption": "Karşılaştırma ölçütleri: taraf, dönemin yönetim yapısı ve yenilginin siyasi sonucu."
+      }
+    ],
+    "fetret": [
+      {
+        "type": "compare",
+        "title": "Fetret Devri'nde siyasi merkezler",
+        "items": [
+          [
+            "Süleyman Çelebi",
+            "Rumeli ve Edirne"
+          ],
+          [
+            "İsa Çelebi",
+            "Bursa çevresi"
+          ],
+          [
+            "Mehmed Çelebi",
+            "Amasya ve çevresi"
+          ],
+          [
+            "Musa Çelebi",
+            "Daha sonraki evrede Rumeli"
+          ]
+        ],
+        "caption": "Bunlar aynı anda değişmez sınırlarla yönetilen dört devlet değildir; iktidar alanları süreç içinde değişmiştir."
+      }
     ]
   },
   "vatandaslik": {
