@@ -8,7 +8,13 @@ const router = createRouter({
   scrollBehavior(to, from, savedPosition) {
     if (savedPosition) return savedPosition
     if (to.path === from.path && !to.hash) return false
-    if (to.hash) return { el: to.hash, behavior: 'auto', top: to.meta.kpssLayout ? (window.innerWidth <= 780 ? 132 : 88) : 48 }
+    if (to.hash) {
+      if (to.meta.kpssLayout) {
+        const top = (document.querySelector('.kp-top')?.getBoundingClientRect().height || (window.innerWidth <= 780 ? 108 : 64)) + 18
+        return { el: to.hash, behavior: 'auto', top }
+      }
+      return { el: to.hash, behavior: 'smooth', top: 48 }
+    }
     return { top: 0 }
   },
   routes: [
