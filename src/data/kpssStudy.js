@@ -1,4 +1,4 @@
-// Original study summaries. Source links are starting references, not proof of each individual statement.
+// Original study summaries; sources are starting references.
 export const studyGroups = {
   "turkce": [
     {
@@ -8,9 +8,8 @@ export const studyGroups = {
         {
           "id": "sozcuk",
           "title": "Sözcükte anlam",
-          "note": "Gerçek anlam sözcüğün olağan kullanımını, mecaz anlam bağlamda farklılaşan kullanımı, terim anlam bir alanın özel kavramını ifade eder.",
+          "note": "Sözcüğün anlamı, sözlükteki olası anlamları ile içinde bulunduğu bağlamın kesişiminde belirlenir. Keskin bıçakta keskinlik fiziksel, keskin sözde ise söyleyişin etkisine aktarılmıştır. Matematikte kök sözcüğü özel bir kavramı karşılar. Bir sözcüğün mecaz veya terim olması sözcüğün kendisinden değil, hangi varlığı veya ilişkiyi karşıladığından anlaşılır. Yakın anlamlı sözcükleri değiştirerek cümlede anlam ve çağrışımın korunup korunmadığını sınayabiliriz.",
           "examples": "Keskin bıçak (gerçek); keskin söz (mecaz); üçgenin kenarı (terim).",
-          "distinction": "Anlamı tek sözcükten değil cümleden belirle.",
           "source": [
             "MEB · OGM Materyal ders anlatımları",
             "https://ogmmateryal.eba.gov.tr/ders-sunulari"
@@ -19,9 +18,8 @@ export const studyGroups = {
         {
           "id": "cumle",
           "title": "Cümlede anlam ilişkileri",
-          "note": "Neden-sonuç gerçekleşen bir olayın nedenini, amaç-sonuç hedefi, koşul ise gerçekleşme şartını gösterir. Öznel yargı kişisel değerlendirme, nesnel yargı doğrulanabilir bilgi taşır.",
+          "note": "Neden-sonuç ilişkisi gerçekleşen bir durumun gerekçesini, amaç-sonuç ilişkisi eylemin ulaşmayı hedeflediği sonucu ifade eder. 'Yağmur yağdığı için döndü' cümlesinde yağmur gerçekleşmiştir; 'seni görmek için geldi' cümlesinde görme eyleminin gerçekleşmesi zorunlu değildir. Koşul ilişkisi bir yargının başka bir koşula bağlılığını kurar. Nesnel yargının doğruluğu dış ölçütlerle sınanabilir, öznel yargı değerlendirme içerir. Bağlaç veya ek tek başına sınıfı belirlemez; cümlede kurduğu mantıksal ilişki belirler.",
           "examples": "Yağmur yağdığı için dönmüş (neden); seni görmek için geldi (amaç); çalışırsan başarırsın (koşul).",
-          "distinction": "İçin sözcüğü hem neden hem amaç bildirebilir.",
           "source": [
             "MEB · OGM Materyal ders anlatımları",
             "https://ogmmateryal.eba.gov.tr/ders-sunulari"
@@ -30,9 +28,8 @@ export const studyGroups = {
         {
           "id": "ana",
           "title": "Paragrafta konu, ana düşünce ve yardımcı düşünce",
-          "note": "Konu metnin ne hakkında olduğunu, ana düşünce yazarın o konu hakkında ilettiği temel yargıyı ifade eder. Yardımcı düşünceler ana düşünceyi destekler.",
+          "note": "Konu metnin ele aldığı varlık veya olgu, ana düşünce yazarın onun hakkında ileri sürdüğü temel yargıdır. Bir metin okuma alışkanlığından söz edip düzenli okumanın düşünceyi geliştirdiğini savunabilir; ilki konu, ikincisi ana düşüncedir. Yardımcı düşünceler bu yargıyı gerekçelendirir, sınırlandırır veya örnekler. Ana düşünceyi ararken bir seçeneğin bütün cümleleri açıklayıp açıklamadığını kontrol et; tek örneği genelleştiren veya metinde olmayan iddiayı ekleyen seçenek kapsam dışındadır.",
           "examples": "Konu: okuma alışkanlığı. Ana düşünce: düzenli okuma, düşünceyi geliştirir.",
-          "distinction": "Ana düşünce, metindeki en sık geçen kelime değil bütün paragrafı kapsayan yargıdır.",
           "source": [
             "MEB · OGM Materyal ders anlatımları",
             "https://ogmmateryal.eba.gov.tr/ders-sunulari"
@@ -41,9 +38,8 @@ export const studyGroups = {
         {
           "id": "yapi",
           "title": "Paragraf yapısı ve akış",
-          "note": "Giriş konuyu açar; gelişme açıklama, örnekleme ve gerekçelerle ilerler; sonuç toparlar. Bağlaçlar, zamirler ve tekrarlar cümleler arasındaki bağlantıyı sağlar.",
+          "note": "Paragrafın sırası cümlelerin içerdiği göndergeler ve mantıksal ilişkilerle kurulur. 'Bu yöntem' önce açıklanmış bir yöntemi, 'ancak' önceki bir yargıya karşıtlığı, 'bu nedenle' önceki bir nedenin sonucunu gerektirir. Giriş cümlesi genellikle önceki cümleye bağımlı olmayan bir çerçeve açar. Gelişme açıklama ve örneklerle ilerler. Sıralama sorusunda yalnız konu benzerliğine değil, her cümlenin öncesinde hangi bilginin gerekli olduğuna bakılır; akışı bozan cümle aynı konuyla ilgili olsa bile mantıksal zincire uymayabilir.",
           "examples": "Ancak karşıtlık; çünkü gerekçe; bu nedenle sonuç; örneğin somutlaştırma.",
-          "distinction": "Cümle sıralamada önce göndergesi bulunan zamirlerin hangi cümleyi izlediğini belirle.",
           "source": [
             "MEB · OGM Materyal ders anlatımları",
             "https://ogmmateryal.eba.gov.tr/ders-sunulari"
@@ -52,9 +48,8 @@ export const studyGroups = {
         {
           "id": "anlatim",
           "title": "Anlatım biçimleri ve düşünceyi geliştirme",
-          "note": "Açıklama bilgilendirir; tartışma görüş savunur; betimleme görünüşü canlandırır; öyküleme olay akışı kurar. Tanımlama, örnekleme, karşılaştırma ve tanık gösterme düşünceyi geliştirme yollarıdır.",
+          "note": "Anlatım biçimini metnin baskın iletişim amacı belirler. Açıklama bir olguyu anlaşılır kılar, tartışma bir görüşü gerekçeler ve karşı görüşle ilişki kurar, betimleme duyusal özellikleri canlandırır, öyküleme zaman içinde gelişen olayları aktarır. Tanımlama, örnekleme ve karşılaştırma ise bu amaçlara hizmet eden düşünce geliştirme yöntemleridir. Açıklayıcı bir paragraf aynı anda örnek ve benzetme içerebilir; örnekleme bulunması metnin anlatım biçimini tek başına değiştirmez.",
           "examples": "Bir kavramın ne olduğunu açıklama tanımlama; iki olayın ortak yönünü gösterme karşılaştırmadır.",
-          "distinction": "Benzetme ile karşılaştırma, anlatım biçimi ile düşünceyi geliştirme yolu aynı kategori değildir.",
           "source": [
             "MEB · OGM Materyal ders anlatımları",
             "https://ogmmateryal.eba.gov.tr/ders-sunulari"
@@ -63,9 +58,8 @@ export const studyGroups = {
         {
           "id": "cikarim",
           "title": "Çıkarım ve örtülü anlam",
-          "note": "Metinde doğrudan yazılmayan fakat verilen bilgilerden zorunlu veya güçlü biçimde çıkarılabilen sonuç aranır. Yazarın söylemediği bilgiyi dışarıdan ekleme.",
+          "note": "Çıkarım metinde açıkça yazılmayan fakat verilen öncüllerden desteklenen bir sonuçtur. 'Bu yıl da birinci oldu' sözü daha önce birincilik yaşandığını ima eder; hangi yılda veya kaç kez olduğunu göstermez. Kesin çıkarımda sonucun metinden zorunlu olarak çıkması gerekir, olası yorumda yalnız uyumlu olması yeterlidir. Soruda istenen kesinlik düzeyini belirle ve her seçeneğin dayandığı öncülü metinde bul; dünya bilgisiyle mümkün olan bir sonuç metnin sonucu olmak zorunda değildir.",
           "examples": "'Bu yıl da birinci oldu' ifadesi önceki bir birinciliği ima eder.",
-          "distinction": "Olabilir türü olasılık, kesin çıkarım değildir.",
           "source": [
             "MEB · OGM Materyal ders anlatımları",
             "https://ogmmateryal.eba.gov.tr/ders-sunulari"
@@ -74,9 +68,8 @@ export const studyGroups = {
         {
           "id": "bosluk",
           "title": "Boşluk doldurma ve bağlam",
-          "note": "Boşluğun hangi dil bilgisel görevi üstlendiğini ve önceki-sonraki sözcüklerle kurduğu anlam ilişkisini incele. İki boşluk varsa seçenekleri tek tek değil çift hâlinde dene.",
+          "note": "Boşluk doldurmada sözcüğün dil bilgisel uyumu ile düşünce akışı ayrı ayrı sınanır. Önce boşluğun fiil, isim, bağlayıcı veya niteleyici gibi hangi görevi üstlendiğini belirle. Sonra önceki-sonraki cümlelerle neden, karşıtlık, amaç ya da zaman ilişkisini kontrol et. Birden çok boşlukta seçenek çifti birlikte değerlendirilir. Anlamca yakın iki sözcük farklı fiillerle veya farklı üslupta kullanılabileceğinden, yalnız sözlük eş anlamlılığı yeterli ölçüt değildir.",
           "examples": "'Uzun süren çalışmalar sonunda beklenen sonuç elde edildi.' Neden, süreç ve sonuç uyumu bir cümlede birlikte değerlendirilir.",
-          "distinction": "Sözlükte yakın anlamlı iki sözcük, her bağlamda birbirinin yerine kullanılamaz.",
           "source": [
             "MEB · OGM Materyal",
             "https://ogmmateryal.eba.gov.tr/"
@@ -85,9 +78,8 @@ export const studyGroups = {
         {
           "id": "baslik",
           "title": "Paragraf başlığı ve paragrafın cevapladığı soru",
-          "note": "Başlık metnin tamamını kapsayan kısa bir ifadedir. Cevaplanan soruyu ararken paragrafın temel yargısını soru biçimine dönüştür ve kapsamı dar/geniş seçenekleri ele.",
+          "note": "Başlık metnin konusunu ve yaklaşımını yoğunlaştırır; paragrafın cevapladığı soru ise ana yargının hangi bilgi ihtiyacına karşılık geldiğini gösterir. Düzenli uykunun dikkati nasıl etkilediğini açıklayan bir metin için 'Uyku ve dikkat' başlığı uygun olabilirken 'Dikkat nasıl ölçülür?' sorusu başka bir bilgi ister. Seçeneğin kapsamını tüm paragrafla karşılaştır: yalnız bir ayrıntıya veya metnin savunmadığı daha geniş bir iddiaya dayanıyorsa uygun değildir.",
           "examples": "Bir metin düzenli uykunun dikkat üzerindeki etkisini açıklıyorsa 'Düzenli uyku dikkati nasıl etkiler?' uygun bir soru olabilir.",
-          "distinction": "Bir örnek veya tek ayrıntı metnin ana sorusu değildir.",
           "source": [
             "MEB · OGM Materyal",
             "https://ogmmateryal.eba.gov.tr/"
@@ -102,9 +94,8 @@ export const studyGroups = {
         {
           "id": "kok",
           "title": "Kök, gövde ve ekler",
-          "note": "Kök anlamlı en küçük birimdir. Yapım eki yeni sözcük türetir; çekim eki sözcüğün cümledeki görevini veya biçimini değiştirir.",
+          "note": "Kök anlam ilişkisi korunarak ulaşılan en küçük dil birimidir. Yapım eki yeni sözlük birimi, çekim eki ise sözcüğün sayı, kişi, durum veya başka dil bilgisel özelliklerini oluşturur. Göz-lük-çü-ler dizisinde -lük gözden yeni bir nesne adı, -çü meslek adı türetir; -ler çoğulluk bildirir. Aynı biçimli ekler farklı görevlerde bulunabilir. Bir parçanın kök olup olmadığını yalnız harf ortaklığıyla değil, sözcükle kurduğu anlam bağıyla değerlendir.",
           "examples": "Göz-lük-çü-ler: göz kök, -lük ve -çü yapım, -ler çekim ekidir.",
-          "distinction": "Ekleri ayırırken kökle sözcük arasındaki anlam bağını koru.",
           "source": [
             "MEB · OGM Materyal ders anlatımları",
             "https://ogmmateryal.eba.gov.tr/ders-sunulari"
@@ -113,9 +104,8 @@ export const studyGroups = {
         {
           "id": "ses",
           "title": "Ses bilgisi",
-          "note": "Ünlü düşmesi, daralması, türemesi; ünsüz benzeşmesi, yumuşaması, düşmesi ve türemesi ses olaylarıdır.",
+          "note": "Ses olayları bir sözcüğün ek alması veya başka bir sesle karşılaşması sırasında ortaya çıkan değişimlerdir. Ağız→ağzı örneğinde bir ünlü kaybolur; başla→başlıyor örneğinde geniş ünlü daralır; kitap→kitabı örneğinde son ünsüz yumuşar; ağaç+da→ağaçta örneğinde ek ünsüzü sertleşir. Önce sözcüğün ek almadan önceki biçimini ve ekin normal biçimini karşılaştır. Değişen sesin kökte mi ekte mi olduğuna bakmak, ünsüz benzeşmesiyle yumuşamayı ayırır.",
           "examples": "Ağız → ağzı (düşme); başla → başlıyor (daralma); kitap → kitabı (yumuşama); ağaç + da → ağaçta (benzeşme).",
-          "distinction": "Her sert ünsüzle biten sözcük yumuşamaz: hukuk → hukuku.",
           "source": [
             "MEB · OGM Materyal ders anlatımları",
             "https://ogmmateryal.eba.gov.tr/ders-sunulari"
@@ -124,9 +114,8 @@ export const studyGroups = {
         {
           "id": "tur",
           "title": "Sözcük türleri",
-          "note": "İsim varlık/kavramı, sıfat ismi niteler veya belirtir, zamir ismin yerini tutar, zarf fiili/sıfatı/zarfı niteler. Edat ilişki kurar, bağlaç bağlar, ünlem duygu veya seslenme bildirir.",
+          "note": "Sözcük türü bir sözcüğün cümlede hangi ilişkiyi kurduğuna göre belirlenir. 'Güzel ev' ifadesinde güzel ismi nitelediği için sıfat, 'güzel konuştu' ifadesinde eylemi nitelediği için zarftır. Zamir bir ismin yerini tutar, bağlaç eş veya bağlantılı birimleri birleştirir, edat anlam ilişkisi kurar. Tür, sözcüğün sözlükteki anlamından otomatik olarak çıkmaz; nitelediği, karşıladığı veya bağladığı birim belirleyicidir.",
           "examples": "Güzel ev (sıfat); güzel konuştu (zarf); bazıları geldi (zamir).",
-          "distinction": "Sözcük türü bağlamdaki göreve göre değişebilir.",
           "source": [
             "MEB · OGM Materyal ders anlatımları",
             "https://ogmmateryal.eba.gov.tr/ders-sunulari"
@@ -135,9 +124,8 @@ export const studyGroups = {
         {
           "id": "fiil",
           "title": "Fiiller, kip ve kişi",
-          "note": "Fiil çekiminde zaman veya dilek kipleri ve kişi ekleri bulunur. Haber kipleri zaman; dilek kipleri istek, gereklilik, şart, emir anlamı taşır.",
+          "note": "Çekimli fiil bir eylem veya oluşu kip ve kişiyle yargıya dönüştürür. Haber kipleri zamanla, dilek kipleri istek, gereklilik, koşul ve emirle ilişkilidir. 'Geliyorum' biçiminde şimdiki zaman eki bulunsa da 'yarın geliyorum' ifadesi gelecek anlamı taşıyabilir. Biçimsel kip ile bağlamdaki zaman veya niyet ayrı analiz edilir. Kişi eki özneyle ilişki kurar, zaman ifadesi ise yargının ne zaman gerçekleştiğini gösterebilir.",
           "examples": "Gel-di-m; gel-meli-y-im; gel-se-k; gel-e-yim.",
-          "distinction": "Kip eki ile cümlenin zaman anlamı her zaman örtüşmez.",
           "source": [
             "MEB · OGM Materyal ders anlatımları",
             "https://ogmmateryal.eba.gov.tr/ders-sunulari"
@@ -146,9 +134,8 @@ export const studyGroups = {
         {
           "id": "fiilimsi",
           "title": "Fiilimsiler",
-          "note": "İsim-fiiller -ma, -mak, -ış; sıfat-fiiller -an, -ası, -mez, -ar, -dik, -ecek, -miş; zarf-fiiller -ken, -ince, -erek, -ip, -meden, -dikçe gibi eklerle yapılır (ses uyumlu biçimleriyle).",
+          "note": "Fiilimsi, fiilden türeyip çekimli yargı kurmak yerine isim, sıfat veya zarf görevi üstlenen biçimdir. İsim-fiil eylemi bir kavram olarak sunar: okumak, okuma, okuyuş. Sıfat-fiil eylem üzerinden ismi niteler: gelen kişi, okunacak kitap. Zarf-fiil başka bir eylemin zamanını, durumunu veya koşulunu belirtir: gülerek konuştu, gelince ara. -ma eki 'okumayı sever' cümlesinde isim-fiil, 'okuma!' cümlesinde olumsuz emir biçiminin parçasıdır; dondurma ise kalıcı isim olabilir. Sınıflandırma ek listesiyle başlar, cümledeki görevle tamamlanır.",
           "examples": "Okumak güzeldir (isim-fiil); gelen kişi (sıfat-fiil); gülerek konuştu (zarf-fiil).",
-          "distinction": "Kalıcı isim olan dondurma ve çekimli fiil olan gelmiş, sırf ek nedeniyle fiilimsi sayılmaz.",
           "source": [
             "MEB · OGM Materyal ders anlatımları",
             "https://ogmmateryal.eba.gov.tr/ders-sunulari"
@@ -157,9 +144,8 @@ export const studyGroups = {
         {
           "id": "cati",
           "title": "Fiilde çatı",
-          "note": "Özne-yüklem ilişkisi bakımından etken, edilgen, dönüşlü, işteş; nesne-yüklem bakımından geçişli, geçişsiz, oldurgan ve ettirgen yapılar incelenir.",
+          "note": "Çatı, fiilin özne ve nesneyle kurduğu anlam ve biçim ilişkisini gösterir. 'Çocuk kapıyı açtı' cümlesinde özne eylemi yapar ve kapı etkilenir; 'kapı açıldı' biçiminde eylemi yapan belirtilmez, etkilenen unsur özne konumuna gelir. Dönüşlüde eylemin özneye yönelmesi, işteşte birlikte veya karşılıklı gerçekleşmesi öne çıkar. Geçişlilik nesne alabilme, ettirgenlik eylemi başkasına yaptırma ile ilgilidir. Ek tek başına belirleyici değildir; öznenin rolü ve fiilin nesne yapısı incelenir.",
           "examples": "Çocuk kapıyı açtı (etken/geçişli); kapı açıldı (edilgen); çocuk giyindi (dönüşlü).",
-          "distinction": "Çatı değerlendirmesi fiil yüklemlerinde yapılır.",
           "source": [
             "MEB · OGM Materyal ders anlatımları",
             "https://ogmmateryal.eba.gov.tr/ders-sunulari"
@@ -168,9 +154,8 @@ export const studyGroups = {
         {
           "id": "oge",
           "title": "Cümlenin ögeleri",
-          "note": "Yüklemi önce belirle; özne eylemi yapan veya yargının konusu, nesne eylemden etkilenen, yer tamlayıcısı yer/yön, zarf tümleci durum/zaman/neden/miktar bildirir.",
+          "note": "Cümle ögeleri, sözcüklerin tek tek türlerinden ziyade yüklemle kurdukları görev ilişkileridir. Önce yargıyı taşıyan yüklemi, sonra yargının öznesini belirle. Nesne fiilin yöneldiği varlığı, yer tamlayıcısı yönelme/bulunma/ayrılma ilişkisini, zarf tümleci zaman, durum, neden ve miktar gibi ilişkileri kurar. 'Ece dün okulda kitabını okudu' örneğinde dün zaman, okulda yer, kitabını nesnedir. 'Kırmızı kapının önünde' gibi söz grupları tek öge olabilir; ek veya sözcük türü tek başına yeterli değildir.",
           "examples": "Ece | dün | okulda | kitabını | okudu. Özne | zarf tümleci | yer tamlayıcısı | belirtili nesne | yüklem.",
-          "distinction": "Sözcük gruplarını bölmeden yükleme soru sor.",
           "source": [
             "MEB · OGM Materyal ders anlatımları",
             "https://ogmmateryal.eba.gov.tr/ders-sunulari"
@@ -179,9 +164,8 @@ export const studyGroups = {
         {
           "id": "cumletur",
           "title": "Cümle türleri",
-          "note": "Yüklemin türüne göre isim/fiil; yerine göre kurallı/devrik; anlamına göre olumlu/olumsuz/soru; yapısına göre tek yüklemli, fiilimsi içeren, birden çok yüklemli ve bağlaçlı yapılar değerlendirilir.",
+          "note": "Cümle sınıflandırması farklı eksenleri birlikte kullanır: yüklemin türü isim/fiil, konumu kurallı/devrik, anlamı olumlu/olumsuz/soru, yapısı ise yargıların ve fiilimsi gruplarının ilişkisi bakımından değerlendirilir. Aynı cümle hem fiil hem devrik hem olumsuz olabilir; bunlar rakip sınıflar değildir. 'Gelmez olur mu?' biçimsel olumsuzluk taşımasına rağmen bağlamda olumlu anlam verebilir. Yapı incelenirken yüklem sayısı ile fiilimsi sayısı ayrı değerlendirilir.",
           "examples": "Geldim (fiil, kurallı); Ne güzel bir gün! (isim cümlesi bağlama göre eksiltili).",
-          "distinction": "Olumsuzluk eki bulunması her zaman olumsuz anlam yaratmaz.",
           "source": [
             "MEB · OGM Materyal ders anlatımları",
             "https://ogmmateryal.eba.gov.tr/ders-sunulari"
@@ -190,9 +174,8 @@ export const studyGroups = {
         {
           "id": "yazim",
           "title": "Yazım kuralları",
-          "note": "Bağlaç olan de/da ayrı; bulunma hâli eki bitişik yazılır. Soru eki mi ayrı yazılır; bağlaç ki çoğunlukla ayrı, sıfat yapan -ki bitişiktir. Özel adlara gelen çekim ekleri genel olarak kesmeyle ayrılır; kurum adları ve bazı yapılar istisnadır.",
+          "note": "Yazım kuralları biçimce benzer dil birimlerinin işlevlerini ayırt eder. 'Evde kaldı' cümlesinde -de bulunma eki olarak isme bağlıdır; 'Ece de kaldı' cümlesinde de katılma anlamlı bağlaçtır. Soru eki mi ayrı yazılır; kendisinden sonra gelen kişi/zaman ekleri ona bağlanabilir. 'Evdeki' sıfat yapan -ki, 'biliyorum ki' bağlaçtır. Özel isimlere gelen çekim eklerinde kesme kuralı ve kurum adları gibi istisnalar için TDK yazım kılavuzuna başvurulur.",
           "examples": "Evde kaldı / Ece de kaldı; geldin mi; biliyorum ki; evdeki.",
-          "distinction": "Yazım istisnalarını TDK kılavuzundan kontrol et.",
           "source": [
             "MEB · OGM Materyal ders anlatımları",
             "https://ogmmateryal.eba.gov.tr/ders-sunulari"
@@ -201,9 +184,8 @@ export const studyGroups = {
         {
           "id": "nokta",
           "title": "Noktalama",
-          "note": "Nokta tamamlanan yargıyı, virgül eş görevli öğeleri veya ara sözleri, noktalı virgül virgüllü grupları ayırabilir. İki nokta açıklama ve örnekten önce; kesme özel adlarda ilgili ekleri ayırmak için kullanılır.",
+          "note": "Noktalama işaretleri yazıda söz dizimi ve anlam ilişkilerini görünür kılar. Virgül eş görevli birimleri veya ara sözü, noktalı virgül kendi içinde virgül bulunan grupları ayırabilir. İki nokta kendisinden sonra gelecek açıklama veya örneği hazırlar. Noktalama yalnız konuşurken durulan yere göre yapılmaz: özne ve yüklem arasında sözdizimsel gerekçe yoksa sırf duraklama için virgül konmaz. İşaretin ayırdığı iki birimin ilişkisini belirlemek gerekir.",
           "examples": "Meyveler: elma, armut, erik; sebzeler: biber, patlıcan.",
-          "distinction": "Özne ve yüklem arasına sırf duraklama için virgül konmaz.",
           "source": [
             "MEB · OGM Materyal ders anlatımları",
             "https://ogmmateryal.eba.gov.tr/ders-sunulari"
@@ -212,9 +194,8 @@ export const studyGroups = {
         {
           "id": "bozuk",
           "title": "Anlatım bozuklukları",
-          "note": "Gereksiz sözcük, yanlış anlam, mantık hatası ve belirsizlik anlamsal; özne-yüklem uyumsuzluğu, öğe eksikliği, yanlış ek veya tamlama dil bilgisel sorun yaratabilir.",
+          "note": "Anlatım bozukluğunda iki düzlem incelenir: iletilen anlamın tutarlılığı ve dil bilgisel yapının bu anlamı doğru kurması. Gereksiz tekrar, yanlış sözcük, belirsiz gönderge veya mantık çelişkisi anlam düzleminde; yanlış ek, eksik öge veya uyumsuz tamlama yapı düzleminde sorun oluşturabilir. Bir ortak nesne birden çok yükleme hizmet edebilir fakat her yüklem o nesneyi aynı hâl ekiyle kabul etmiyorsa sorun doğabilir. Cümleyi düzeltirken yalnız kısaltmak değil, hedef anlamı en az değişiklikle geri kurmak önemlidir.",
           "examples": "'Kesinlikle gelebilir' bağlama göre çelişkili; 'Kitabı aldım ve okudum' ortak nesne kullanılabilir.",
-          "distinction": "Her uzun cümle bozuk değildir; anlamı ve dil bilgisel bağlantıyı incele.",
           "source": [
             "MEB · OGM Materyal ders anlatımları",
             "https://ogmmateryal.eba.gov.tr/ders-sunulari"
@@ -223,9 +204,8 @@ export const studyGroups = {
         {
           "id": "tamlama",
           "title": "İsim ve sıfat tamlamaları",
-          "note": "İsim tamlaması iki isim veya isim görevli unsur arasında aitlik/ilişki kurar. Belirtili tamlamada tamlayan ilgi, tamlanan iyelik eki alır; belirtisizde tamlayan ilgi eki almaz. Sıfat tamlamasında niteleyen veya belirten sıfat, ismin önüne gelir.",
+          "note": "Tamlamada belirleyici ilişki iki unsurun birbirini nasıl tamamladığıdır. 'Evin kapısı' belirli bir eve ait kapıyı, 'okul kapısı' bir kapı türünü veya işlevini, 'kırmızı kapı' ise kapının niteliğini ifade eder. İlkinde tamlayan ilgi, tamlanan iyelik eki taşır; ikincide tamlayan ilgi eki almaz; üçüncüde sıfat isimden önce gelir. 'Okulun bahçe kapısı' bir tamlamanın başka bir tamlamaya katıldığı zincirleme yapıdır. Öge çözümlemesinde tüm grup bir bütün olarak yüklemle ilişkilendirilebilir.",
           "examples": "Evin kapısı (belirtili); okul kapısı (belirtisiz); kırmızı kapı (sıfat); okulun bahçe kapısı (zincirleme).",
-          "distinction": "Tamlama cümlenin tek ögesi olabilir; sıfat-fiil grubu da bir ismi niteleyebilir.",
           "source": [
             "MEB · OGM Materyal",
             "https://ogmmateryal.eba.gov.tr/"
@@ -256,9 +236,8 @@ export const studyGroups = {
         {
           "id": "ekfiil",
           "title": "Ek fiil ve birleşik çekimler",
-          "note": "Ek fiil isim soylu sözcüklerin yüklem olmasını ve çekimli fiillerin birleşik zamanlı biçimlerini sağlar. Hikâye (-idi), rivayet (-imiş) ve şart (-ise) biçimleri bitişik veya ayrı kullanılabilir.",
+          "note": "Ek fiil iki farklı görevde ortaya çıkar: isim soylu bir birimi yüklem hâline getirir veya çekimli fiile ikinci bir kip/zaman katmanı ekler. 'Öğrenciydi' isim yüklemine geçmiş anlamı, 'çalışıyordu' şimdiki zaman biçimine hikâye anlamı, 'gelirmiş' geniş zaman biçimine rivayet anlamı ekler. Ek fiilin şart biçimi 'gelirse' gibi yapılarda koşul kurar. Aynı -di görünümü basit geçmiş zaman veya birleşik çekimin ikinci katmanı olabilir; öncesindeki sözcük ve kip incelenir.",
           "examples": "Öğrenciydi; çalışıyordu (çalış-ıyor-du); gelirmiş (gel-ir-miş); gelirse (gel-ir-se).",
-          "distinction": "Geçmiş zaman eki ile ek fiilin hikâye biçimini görev açısından ayır.",
           "source": [
             "MEB · OGM Materyal",
             "https://ogmmateryal.eba.gov.tr/"
@@ -267,9 +246,8 @@ export const studyGroups = {
         {
           "id": "zamir",
           "title": "Zamir çeşitleri",
-          "note": "Kişi zamirleri kişiyi, işaret zamirleri işaret edilen varlığı, belgisiz zamirler belirsiz varlığı, soru zamirleri soru yoluyla ismi karşılar. Dönüşlülük zamiri kendidir.",
+          "note": "Zamirler bir varlığı yeniden adlandırmak yerine ona gönderimde bulunur. 'Bu kitap' ifadesinde bu, kitabı belirten sıfat; 'bu benim' cümlesinde ismin yerini tutan zamirdir. Kişi, işaret, belgisiz, soru ve dönüşlülük zamirleri göndergenin nasıl belirlendiği bakımından ayrılır. 'Benimki' biçimindeki -ki daha önce anılan bir ismin yerini tutabilir. Zamiri tanımak için hangi ismin yerine geçtiği ve cümlede hangi görevi üstlendiği araştırılır.",
           "examples": "Ben, sen, o; bunu; kimileri; hangisi; kendi. 'Bu kitap' işaret sıfatı, 'bu' tek başına işaret zamiri olabilir.",
-          "distinction": "İlgi zamiri -ki bir ismin yerini tutar: benimki.",
           "source": [
             "MEB · OGM Materyal",
             "https://ogmmateryal.eba.gov.tr/"
@@ -278,9 +256,8 @@ export const studyGroups = {
         {
           "id": "edat",
           "title": "Edat ve bağlaç ayrımı",
-          "note": "Edat tek başına tam anlam taşımayan ve sözcükler arasında anlam ilişkisi kuran görevli sözcüktür. Bağlaç eş görevli unsurları veya cümleleri bağlar.",
+          "note": "Bağlaç iki birimi bir araya getirir; edat bir birim ile diğeri arasında araç, amaç, karşılaştırma veya benzeri anlam ilişkisi kurar. 'Ece ile Ali geldi' cümlesinde ile eş görevli özneleri bağlar; 'kalem ile yazdı' cümlesinde araç ilişkisi kurar. 'Yalnız' ve 'ancak' da bağlama göre farklı görevler üstlenebilir. Sözcüğü ve ile değiştirme deneyi bazı kullanımlarda bağlaç işlevini ortaya çıkarır fakat anlam ve sözdizimi birlikte değerlendirilmelidir.",
           "examples": "Senin için geldim (edat); Ece ve Ali geldi (bağlaç); kalem ile yazdım (edat); Ece ile Ali (bağlaç).",
-          "distinction": "İle, yalnız ve ancak bağlama göre farklı görevler üstlenebilir.",
           "source": [
             "MEB · OGM Materyal",
             "https://ogmmateryal.eba.gov.tr/"
@@ -289,9 +266,8 @@ export const studyGroups = {
         {
           "id": "yazim-2",
           "title": "Birleşik sözcükler ve ayrı yazılan yapılar",
-          "note": "Birleşik sözcüklerde anlam değişmesi, ses olayları ve gelenekleşmiş yazım önemlidir. Yardımcı fiille kurulan yapılarda ses düşmesi veya türemesi varsa çoğu kez bitişik yazılır.",
+          "note": "Birleşik sözcüklerin yazımında anlam değişmesi, ses olayı ve yerleşmiş kural birlikte değerlendirilir. 'His etmek' birleşiminde ses türemesi hiss-etmek, 'kayıp olmak' birleşiminde ses düşmesi kaybolmak biçimini doğurur. Fark etmek ve terk etmek gibi yapılarda ses değişimi olmadığından ayrı yazım kullanılır. 'Her şey' ile 'hiçbir' gibi kalıplar kılavuzda farklı yazılır. Genel kuralları bilmek örüntü tanımayı sağlar, yerleşik istisnalar TDK'den doğrulanır.",
           "examples": "Hissetmek, affetmek, kaybolmak; fark etmek, arz etmek, terk etmek; her şey, hiçbir, bir şey.",
-          "distinction": "Yazım kılavuzundaki özel örnekleri kontrol et.",
           "source": [
             "TDK · Yazım kılavuzu",
             "https://tdk.gov.tr/kategori/icerik/yazim-kurallari/"
@@ -308,9 +284,8 @@ export const studyGroups = {
         {
           "id": "sayi",
           "title": "Sayı kümeleri ve işlem önceliği",
-          "note": "Doğal, tam, rasyonel, irrasyonel ve gerçek sayıları ayır. Önce parantez, üs/kök, sonra çarpma-bölme, ardından toplama-çıkarma.",
+          "note": "Sayı kümeleri bir sayının hangi işlemlerde ve hangi gösterimle kullanılabileceğini belirler. Tam sayılar negatifleri, rasyonel sayılar iki tam sayının sıfır olmayan paydalı oranlarını içerir; irrasyoneller böyle bir oranla gösterilemez. İşlem önceliği aynı ifadenin tek anlamlı olmasını sağlar. Üs, önündeki eksi işaretinden önce uygulanır: −3²=−9, (−3)²=9. Parantez hangi ifadenin işlemin girdisi olduğunu gösterir; işlemleri soldan sağa körlemesine yürütmek bu yapıyı bozabilir.",
           "examples": "-3² = -9; (-3)² = 9. 2+3×4=14.",
-          "distinction": "Negatif tabanı parantezli olup olmadığına göre değerlendir.",
           "source": [
             "MEB · OGM Materyal ders kitapları",
             "https://ogmmateryal.eba.gov.tr/"
@@ -319,9 +294,8 @@ export const studyGroups = {
         {
           "id": "bolunme",
           "title": "Bölünebilme ve kalan",
-          "note": "2 için son rakam çift, 3 ve 9 için rakamlar toplamı, 4 için son iki basamak, 5 için son rakam 0/5, 6 için 2 ve 3; 11 için alternatif basamak toplamlarının farkı kontrol edilir.",
+          "note": "Bölünebilme kuralları onluk sayı sisteminin modüler özelliklerinden doğar. 10 sayısı 3 ve 9'a göre 1 kalanını verdiği için basamakların toplamı sayıyla aynı kalana sahiptir. 100, 4'e bölündüğünden yalnız son iki basamak yeterlidir. 10, 11'e göre −1 olduğundan alternatif basamak toplamlarının farkı kullanılır. Bölme algoritması a=bq+r ve 0≤r<b koşullarıyla kalanı tekleştirir. Kuralı anlamak, ezberlenmemiş sayıların kalanını da basamak yapısından çıkarmayı sağlar.",
           "examples": "234 sayısı 3'e bölünür: 2+3+4=9. a=bq+r ve 0≤r<b.",
-          "distinction": "Kalan bölenin altında ve negatif olmayan tam sayıdır.",
           "source": [
             "MEB · OGM Materyal ders kitapları",
             "https://ogmmateryal.eba.gov.tr/"
@@ -330,9 +304,8 @@ export const studyGroups = {
         {
           "id": "ebob",
           "title": "Asal çarpanlar, EBOB ve EKOK",
-          "note": "Asal çarpanlara ayır. EBOB ortak asal çarpanların küçük, EKOK tüm asal çarpanların büyük üsleriyle kurulur.",
+          "note": "EBOB iki sayıyı kalansız bölebilen en büyük ortak birimi; EKOK iki sayının da bölebildiği en küçük pozitif ortak katı bulur. Asal çarpan ayrışımında EBOB ortak üslerin küçüğünü, EKOK tüm üslerin büyüğünü alır. 12 ve 18 için ortak paket büyüklüğü en çok 6, eşzamanlı tekrar döngüsü en erken 36 birimdir. Bir soruda eşit parçalara ayırma varsa ortak bölen, döngülerin yeniden aynı anda buluşması varsa ortak kat modeli aranır.",
           "examples": "12=2²·3; 18=2·3²; EBOB=6, EKOK=36.",
-          "distinction": "Pozitif iki tam sayı için EBOB·EKOK çarpımı sayıların çarpımına eşittir.",
           "source": [
             "MEB · OGM Materyal ders kitapları",
             "https://ogmmateryal.eba.gov.tr/"
@@ -341,9 +314,8 @@ export const studyGroups = {
         {
           "id": "basamak",
           "title": "Basamak, faktöriyel ve ardışık sayılar",
-          "note": "İki basamaklı ab sayısı 10a+b. n! = 1·2·…·n, 0!=1. Ardışık tamsayıların farkı 1, ardışık çift/tek sayıların farkı 2.",
+          "note": "Onluk gösterimde rakamın katkısı konumuna bağlıdır: üç basamaklı abc=100a+10b+c. Faktöriyel n!'de son sıfırlar 10=2×5 çarpanlarından gelir; 2'ler genellikle fazla olduğundan 5 çarpanlarının toplam sayısı hesaplanır. Ardışık sayılarda sabit fark 1, ardışık çift/tek sayılarda 2'dir. Ardışık terimlerin toplamı terim sayısı ile ortalama terimin çarpımıdır. Bu üç modelin ortak yönü sayının görünen biçimini değil, altında yatan basamak veya çarpan yapısını kullanmasıdır.",
           "examples": "1+…+n=n(n+1)/2. n! sonundaki sıfır sayısı 5'in kuvvetlerine bölümlerin tam kısımları toplamıdır.",
-          "distinction": "Rakam ile sayı aynı kavram değildir.",
           "source": [
             "MEB · OGM Materyal ders kitapları",
             "https://ogmmateryal.eba.gov.tr/"
@@ -352,9 +324,8 @@ export const studyGroups = {
         {
           "id": "kesir",
           "title": "Kesirler, ondalık ve oran",
-          "note": "Kesirlerde toplama için paydaları eşitle; çarpma pay ve paydayı çarpar; sıfır olmayan kesre bölme tersini çarpmaktır.",
+          "note": "Kesir bir bütünün eş parçaları üzerinden oran ifade eder. Toplamada paydalar aynı birime dönüştürülür: 3/4+1/6=9/12+2/12=11/12. Çarpma bir miktarın başka bir oranını alma, bölme bir miktarda bölen büyüklüğünden kaç tane olduğunu bulma olarak yorumlanabilir. a/b=c/d eşitliğinde paydalar sıfır değilse ad=bc elde edilir. Kesirlerle çalışırken paydanın sıfır olmaması ve birimlerin aynı olması işlemin anlamını korur.",
           "examples": "3/4+1/6=11/12. a/b=c/d ise ad=bc.",
-          "distinction": "Payda sıfır olamaz.",
           "source": [
             "MEB · OGM Materyal ders kitapları",
             "https://ogmmateryal.eba.gov.tr/"
@@ -363,9 +334,8 @@ export const studyGroups = {
         {
           "id": "us",
           "title": "Üslü ve köklü ifadeler",
-          "note": "Aynı tabanlı çarpımda üsler toplanır, bölümde çıkarılır. (aᵐ)ⁿ=aᵐⁿ. Gerçek sayılarda √(a²)=|a|.",
+          "note": "Üsler tekrarlı çarpımın kısaltmasıdır; aynı tabanlı ifadeler çarpıldığında çarpan sayıları toplandığından üsler toplanır. Kök işlemi belirli bir üssün ters ilişkisidir; karekök gerçek sayılarda negatif olmayan sonucu seçer. Bu yüzden √(a²)=|a|. √72=√(36×2)=6√2 olur. Kök çarpım üzerinde uygun tanım koşullarında ayrılabilir ama toplam üzerinde genel olarak ayrılamaz. Özdeşlikleri kullanmadan önce tabanın ve kökün tanım kümesi denetlenir.",
           "examples": "2³·2⁴=2⁷; √72=6√2.",
-          "distinction": "√(a+b) genel olarak √a+√b değildir.",
           "source": [
             "MEB · OGM Materyal ders kitapları",
             "https://ogmmateryal.eba.gov.tr/"
@@ -374,9 +344,8 @@ export const studyGroups = {
         {
           "id": "denklem",
           "title": "Denklem, eşitsizlik ve mutlak değer",
-          "note": "Denklemde eşitliği koruyan işlemler uygulanır. Eşitsizliği negatif sayıyla çarpar veya bölersen yönü değiştir. |x| sıfıra uzaklıktır.",
+          "note": "Denklem bilinmeyenin hangi değerlerinde iki ifadenin eşit olduğunu, eşitsizlik hangi değerlerde sıralama ilişkisinin sağlandığını sorar. Her iki tarafa aynı tersinir işlemi uygulamak çözüm kümesini korur. Negatif sayıyla çarpma sayı doğrusundaki sıralamayı tersine çevirir; −2x<6 ise x>−3. Mutlak değer bir uzaklıktır: |x−2|=3, x'in 2'ye üç birim uzakta olduğu iki noktayı verir. Kare alma gibi tersinir olmayan dönüşümler ek çözümler doğurabileceğinden sonuç ilk ifadede sınanır.",
           "examples": "2x+5=13 → x=4. -2x<6 → x>-3. |x−2|=3 → x=5 veya -1.",
-          "distinction": "Kare alma yeni, geçersiz kökler üretebilir; kontrol et.",
           "source": [
             "MEB · OGM Materyal ders kitapları",
             "https://ogmmateryal.eba.gov.tr/"
@@ -385,9 +354,8 @@ export const studyGroups = {
         {
           "id": "carpan",
           "title": "Çarpanlara ayırma ve özdeşlik",
-          "note": "Ortak çarpanı ayır; iki kare farkı, tam kare veya gruplandırmayı kullan.",
+          "note": "Çarpanlara ayırma bir toplamı çarpım biçimine dönüştürerek ortak yapıların görünmesini sağlar. a²−b²=(a−b)(a+b) özdeşliği dağıtma işlemiyle doğrulanır. (a+b)² açılımında iki ab çapraz çarpanı vardır; bunları atlamak eşitliği bozar. Denklemde çarpım sıfırsa en az bir çarpan sıfırdır. Özdeşlik her uygun değişken için doğruyken denklem yalnız belirli değerler için doğru olabilir; bu ayrım hangi işlemin yapılacağını belirler.",
           "examples": "a²−b²=(a−b)(a+b); (a+b)²=a²+2ab+b².",
-          "distinction": "(a+b)²=a²+b² değildir.",
           "source": [
             "MEB · OGM Materyal ders kitapları",
             "https://ogmmateryal.eba.gov.tr/"
@@ -396,9 +364,8 @@ export const studyGroups = {
         {
           "id": "fonksiyon",
           "title": "Kümeler ve fonksiyonlar",
-          "note": "Birleşim tüm elemanları, kesişim ortak elemanları kapsar. Fonksiyonda her girdi tek çıktı verir; bileşkede iç fonksiyondan başlanır.",
+          "note": "Küme eleman topluluğudur; birleşim her iki kümedeki elemanları, kesişim ortak olanları içerir. Fonksiyon her tanım kümesi elemanına tek bir çıktı atayan eşlemedir. Bileşke ardışık dönüşümdür: f(g(3)) önce g'nin çıktısını, sonra f'nin o çıktı üzerindeki değerini alır. f(x)=2x ve g(x)=x+1 için f(g(3))=8, g(f(3))=7 olur. İşlem sırası değiştiğinde girdi değiştiği için bileşke genellikle değişmelidir.",
           "examples": "|A∪B|=|A|+|B|−|A∩B|. f(x)=2x, g(x)=x+1 ise f(g(3))=8.",
-          "distinction": "f(g(x)) ile g(f(x)) genellikle eşit değildir.",
           "source": [
             "MEB · OGM Materyal ders kitapları",
             "https://ogmmateryal.eba.gov.tr/"
@@ -407,9 +374,8 @@ export const studyGroups = {
         {
           "id": "basit-esit",
           "title": "Basit ve bileşik eşitsizlikler",
-          "note": "Bir eşitsizliğin iki yanına aynı sayı eklenebilir. Pozitif sayıyla çarpım yönü korur, negatif sayıyla çarpım yönü tersine çevirir. Bileşik eşitsizlikte işlem tüm taraflara uygulanır.",
+          "note": "Eşitsizlik çözümü sayı doğrusunda bir aralık bulmaktır. 2<3x−1≤8 ifadesinin tüm taraflarına 1 ekleyip 3'e bölünce 1<x≤3 elde edilir. Negatif katsayıyla bölme yönü tersine çevirir. |x|<a koşulu (a>0) sıfıra uzaklığı a'dan küçük noktaları, yani −a<x<a aralığını gösterir; |x|>a ise iki dış aralığı verir. Birden fazla koşul birlikte isteniyorsa kesişim, alternatif olarak isteniyorsa birleşim alınır.",
           "examples": "2<3x−1≤8 → 1<x≤3. |x|<a (a>0) → −a<x<a.",
-          "distinction": "Aralıkların birleşim ve kesişimini sayı doğrusunda kontrol et.",
           "source": [
             "MEB · OGM Materyal",
             "https://ogmmateryal.eba.gov.tr/"
@@ -418,9 +384,8 @@ export const studyGroups = {
         {
           "id": "mod",
           "title": "Modüler aritmetik ve son basamak",
-          "note": "a ve b'nin m ile bölümünden kalan aynıysa a≡b (mod m). Toplama ve çarpmada kalanlar üzerinden işlem yapılabilir.",
+          "note": "Modüler aritmetikte sayılar bölenle bölümünden kalanlarına göre eşdeğer sınıflara ayrılır. Mod 10'da 2'nin kuvvetleri 2,4,8,6,2 biçiminde dört adımda döngüye girer; 11. üs döngünün üçüncü elemanına karşılık geldiğinden son basamak 8'dir. Toplama ve çarpma kalanları koruyan işlemlerdir. Bölme için bölenin modüler tersinin var olması gerekir; sıradan kesir sadeleştirme kuralları her modülde geçerli değildir.",
           "examples": "2'nin kuvvetlerinin birler basamakları 2,4,8,6 döngüsünü izler. 2¹¹'in birler basamağı 8'dir.",
-          "distinction": "Bölme işlemi modüler aritmetikte her zaman doğrudan uygulanamaz.",
           "source": [
             "MEB · OGM Materyal",
             "https://ogmmateryal.eba.gov.tr/"
@@ -429,9 +394,8 @@ export const studyGroups = {
         {
           "id": "dizi",
           "title": "Aritmetik ve geometrik diziler",
-          "note": "Aritmetik dizide sabit fark d için aₙ=a₁+(n−1)d ve Sₙ=n(a₁+aₙ)/2. Geometrik dizide sabit çarpan r için aₙ=a₁rⁿ⁻¹; r≠1 ise Sₙ=a₁(rⁿ−1)/(r−1).",
+          "note": "Aritmetik dizide her adım aynı miktarı ekler; geometrik dizide her adım aynı katsayıyla çarpar. Bu fark doğrusal ve üstel büyüme modellerini ayırır. Aritmetik dizinin n. terimi a₁+(n−1)d, toplamı n(a₁+aₙ)/2'dir. Geometrik dizinin n. terimi a₁rⁿ⁻¹, r≠1 için toplamı a₁(rⁿ−1)/(r−1)'dir. Dizi sorusunda önce ardışık terimlerin farkının mı, oranının mı sabit olduğunu kontrol et; her örüntü bu iki türden biri olmak zorunda değildir.",
           "examples": "3,7,11,15 dizisinin farkı 4; 2,6,18,54 dizisinin oranı 3.",
-          "distinction": "Sabit fark ile sabit oran farklı örüntülerdir.",
           "source": [
             "MEB · OGM Materyal",
             "https://ogmmateryal.eba.gov.tr/"
@@ -440,9 +404,8 @@ export const studyGroups = {
         {
           "id": "sistem",
           "title": "Birden çok bilinmeyenli denklem sistemleri",
-          "note": "Her bağımsız koşulu ayrı denklemle ifade et. Yerine koyma veya yok etme yoluyla bilinmeyenleri azalt. Birimler ve doğal sayı kısıtları çözümü sınırlar.",
+          "note": "Denklem sistemi birden fazla koşulu aynı anda sağlayan değişken değerlerini arar. x+y=20 ve 2x+3y=54 koşullarında ilk denklemden x=20−y yazılır; ikinciye yerleştirince y=14, x=6 çıkar. Geometrik olarak iki bağımsız doğrusal denklem genellikle kesişim noktası belirler; aynı doğruyu ifade eden denklemler yeni bilgi katmaz, paralel ve farklı doğrular ortak çözüm vermez. Problemlerde tam sayı, pozitiflik ve birim koşulları da çözüm kümesinin parçasıdır.",
           "examples": "x+y=20 ve 2x+3y=54 → x=6, y=14.",
-          "distinction": "Denklemlerin sayısı tek başına tek çözüm garantisi değildir; bağımsızlık gerekir.",
           "source": [
             "MEB · OGM Materyal",
             "https://ogmmateryal.eba.gov.tr/"
@@ -457,9 +420,8 @@ export const studyGroups = {
         {
           "id": "oran",
           "title": "Oran-orantı ve paylaştırma",
-          "note": "Doğru orantıda x/y sabit, ters orantıda xy sabittir. Toplamı oranlara göre bölüştürmek için oran birimlerini topla.",
+          "note": "Oran iki miktarı karşılaştırır; orantı iki oranın eşitliğidir. Doğru orantıda y=kx, ters orantıda xy=k sabittir. 50 birimi 2:3 oranında paylaştırmak beş eş oran birimi oluşturur; her birim 10 olduğundan paylar 20 ve 30'dur. Aynı iş miktarında eş hızlı işçi sayısı iki katına çıkarsa süre yarıya iner; fakat toplam iş veya hız da değişiyorsa basit ters orantı kurulamaz.",
           "examples": "2:3 oranında 50 → 20 ve 30.",
-          "distinction": "İşçi sayısı artınca aynı işin süresi ters orantılıdır, hızlar eşitse.",
           "source": [
             "MEB · OGM Materyal ders kitapları",
             "https://ogmmateryal.eba.gov.tr/"
@@ -468,9 +430,8 @@ export const studyGroups = {
         {
           "id": "yuzde",
           "title": "Yüzde, kâr-zarar ve indirim",
-          "note": "Yüzde değişimi başlangıç değerine göre hesaplanır. Artış çarpanı 1+p/100, azalış 1−p/100.",
+          "note": "Yüzde bir miktarın hangi referans değerine göre ölçüldüğünü belirtir. %20 artış 1,20 ile, %10 azalış 0,90 ile çarpmaktır; 200×1,20×0,90=216. Azalış ikinci adımın yeni tabanına uygulandığından yüzdeler doğrudan toplanmaz. Kâr oranı maliyete, indirim oranı indirimsiz fiyata göre hesaplanır. Aynı yüzde ifadesi farklı tabanlarda farklı mutlak değişim yaratır.",
           "examples": "200 TL %20 artıp %10 azalırsa 216 TL. Kâr oranı = kâr/maliyet ×100.",
-          "distinction": "Ardışık artış ve azalış aynı oranda olsa da birbirini götürmez.",
           "source": [
             "MEB · OGM Materyal ders kitapları",
             "https://ogmmateryal.eba.gov.tr/"
@@ -479,9 +440,8 @@ export const studyGroups = {
         {
           "id": "yas",
           "title": "Yaş ve sayı problemleri",
-          "note": "Bugünkü yaşı x al; t yıl sonra x+t, t yıl önce x−t. İki kişinin yaş farkı sabittir.",
+          "note": "Yaş problemlerinde zaman tüm kişilere aynı miktarda eklenir veya çıkarılır; iki kişinin yaş farkı sabit kalırken yaş oranı değişir. Bugünkü yaşları x ve y olan kişiler t yıl sonra x+t ve y+t yaşındadır. 'Üç katı' gibi bir oran hangi zamana aitse denklem o anda kurulur. Bir çözüm negatif yaş veya zaman koşuluyla çelişiyorsa matematiksel sonuç problem bağlamında geçerli değildir.",
           "examples": "Yaşları 20 ve 32 olan iki kişinin farkı her yıl 12'dir.",
-          "distinction": "Yaş oranı zamanla değişebilir.",
           "source": [
             "MEB · OGM Materyal ders kitapları",
             "https://ogmmateryal.eba.gov.tr/"
@@ -490,9 +450,8 @@ export const studyGroups = {
         {
           "id": "is",
           "title": "İşçi ve havuz problemleri",
-          "note": "Bir işi a sürede yapanın hızı 1/a'dır. Eş zamanlı çalışma hızları toplanır; boşaltma hızı çıkarılır.",
+          "note": "İş problemlerinde işin tamamını 1 olarak alırsak a saatte tamamlayan işçinin hızı 1/a iş/saat olur. Eşzamanlı bağımsız hızlar toplanır: 6 ve 3 saatte bitirenler birlikte 1/6+1/3=1/2 iş/saat üretir ve iki saatte bitirir. Bir çıkış musluğu suyu azalttığında hızı negatif işaretle eklenir. Süreleri toplamak yerine birim zamanda üretilen veya eksiltilen miktarı modellemek gerekir.",
           "examples": "6 ve 3 saatte tek başına bitirenler birlikte 1/(1/6+1/3)=2 saatte bitirir.",
-          "distinction": "Süreler değil birim zamanda yapılan işler toplanır.",
           "source": [
             "MEB · OGM Materyal ders kitapları",
             "https://ogmmateryal.eba.gov.tr/"
@@ -501,9 +460,8 @@ export const studyGroups = {
         {
           "id": "hareket",
           "title": "Hareket ve karşılaşma",
-          "note": "Yol = hız × süre. Karşı yönlerde yaklaşma hızları toplanır; aynı yönde fark alınır. Ortalama hız toplam yol/toplam süredir.",
+          "note": "Hareket problemlerinin temel korunumu alınan yolun hız ve zamanla ilişkisidir. İki araç birbirine yaklaşıyorsa aralarındaki mesafe hızların toplamıyla azalır, aynı yönde ilerliyorsa farkla değişir. Ortalama hız toplam yol/toplam süredir; eşit uzunlukta gidiş-dönüşte 60 ve 40 km/sa hızlar için 120+120 km, 2+3 saat sürer ve ortalama 48 km/sa olur. Hızların aritmetik ortalaması yalnız eşit sürelerle hareket edilirse doğrudan kullanılabilir.",
           "examples": "120 km 60 km/s ile 2 saat; dönüş 40 km/s ile 3 saat; ortalama 240/5=48 km/s.",
-          "distinction": "Eşit yol parçalarında hızların aritmetik ortalaması genellikle yanlış.",
           "source": [
             "MEB · OGM Materyal ders kitapları",
             "https://ogmmateryal.eba.gov.tr/"
@@ -512,9 +470,8 @@ export const studyGroups = {
         {
           "id": "karisim",
           "title": "Karışım ve ortalama",
-          "note": "Saf madde miktarı toplam miktar × oran. Karışımda saf madde miktarlarının toplamını yeni toplam miktara böl.",
+          "note": "Karışımda korunan nicelik toplam madde ve her bileşenin miktarıdır. 100 g %20'lik çözelti 20 g, 300 g %40'lık çözelti 120 g saf madde içerir. Toplam 140/400=%35 olur. Basit aritmetik ortalama yalnız karıştırılan miktarlar eşitse uygun sonuç verir. Buharlaşma yalnız çözücüyü uzaklaştırıyorsa saf madde miktarı sabit kalır ama toplam kütle azalır; model hangi bileşenin değiştiğini izlemelidir.",
           "examples": "100 g %20 + 300 g %40 → 140 g saf madde / 400 g = %35.",
-          "distinction": "Oranlar eşit miktarlar karışmadıkça basit ortalamayla hesaplanmaz.",
           "source": [
             "MEB · OGM Materyal ders kitapları",
             "https://ogmmateryal.eba.gov.tr/"
@@ -523,9 +480,8 @@ export const studyGroups = {
         {
           "id": "olasilik",
           "title": "Sayma ve olasılık",
-          "note": "Sıralama önemliyse permütasyon, yalnız seçim önemliyse kombinasyon. Eş olasılıklı sonlu durumda olasılık uygun sonuç/tüm sonuçtur.",
+          "note": "Sayma problemlerinde önce sonuçların hangi farklılıkla ayırt edildiğini tanımla. Beş kişiden iki kişilik sıralı görev dağılımı 5×4, sırasız ekip seçimi bunun 2! ile bölünmüş hâli olan 10'dur. Olasılık eş olasılıklı sonuçlarda uygun sonuçların tüm sonuçlara oranıdır. Bağımsız olayda bir olayın gerçekleşmesi diğerinin olasılığını değiştirmez; ayrık olaylar birlikte gerçekleşemez. Çakışan olaylarda birleşim hesaplanırken ortak kısım iki kez sayılmamalıdır.",
           "examples": "5 kişiden 2 seçim: 5·4/2=10. Adil zarın çift gelme olasılığı 3/6.",
-          "distinction": "Bağımsız olay ile ayrık olay aynı değildir.",
           "source": [
             "MEB · OGM Materyal ders kitapları",
             "https://ogmmateryal.eba.gov.tr/"
@@ -534,9 +490,8 @@ export const studyGroups = {
         {
           "id": "mantik",
           "title": "Tablo, grafik ve sayısal mantık",
-          "note": "Verileri önce satır/sütun, zaman ve birim bakımından düzenle. Koşulları kesin, olası ve olanaksız olarak ayır; tüm seçenekleri sistemli ele.",
+          "note": "Sayısal mantık sorularında amaç verileri uygun bir temsil sistemine dönüştürmektir. Satırlar kişiler, sütunlar zaman veya görevler olabilir. Önce kesin koşulları yerleştir, çelişkili hücreleri ele, kalan olasılıkları diğer koşullarla birleştir. Bir seçenek yalnız bazı mümkün düzenlerde doğruysa 'kesinlikle' sorusunu cevaplamaz; tüm mümkün düzenlerde doğrulanmalıdır. 'Olabilir' için en az bir tutarlı örnek yeterlidir.",
           "examples": "3 kişi × 3 gün yerleşiminde önce kesin eşleşmeleri yaz, çakışan hücreleri ele.",
-          "distinction": "Grafikte toplam, ortalama ve yüzde değişimi farklı niceliklerdir.",
           "source": [
             "MEB · OGM Materyal ders kitapları",
             "https://ogmmateryal.eba.gov.tr/"
@@ -545,9 +500,8 @@ export const studyGroups = {
         {
           "id": "havuz-ileri",
           "title": "Parçalı iş ve havuz problemleri",
-          "note": "Bir süreçte hız veya çalışan sayısı değişirse her zaman aralığında üretilen iş ayrı hesaplanıp toplanır. Tamamlanan iş 1 olarak modellenebilir.",
+          "note": "Hızın değiştiği işlerde toplam miktar, her zaman dilimindeki hız×süre çarpımlarının toplamıdır. Dört saatte dolan havuza bir saat tek muslukla 1/4 su eklenir. Kalan 3/4, iki eş muslukla 1/2 havuz/saat hızında 1,5 saatte dolar. Bir süreç sırasında çalışan sayısı veya boşaltma hızı değiştiğinde yeni zaman aralığı açılır. Aynı denklemi tüm süreye sabit hızla uygulamak ancak hız gerçekten sabitse geçerlidir.",
           "examples": "Bir musluk 4 saatte havuzu dolduruyorsa 1 saatte 1/4 doluluk sağlar. Kalan 3/4'ü iki eş musluk 1,5 saatte doldurur.",
-          "distinction": "Toplam süreyi değişen hızların ortalamasıyla bulmak yerine iş miktarlarını topla.",
           "source": [
             "MEB · OGM Materyal",
             "https://ogmmateryal.eba.gov.tr/"
@@ -556,9 +510,8 @@ export const studyGroups = {
         {
           "id": "grafik",
           "title": "Tablo ve grafik okuma",
-          "note": "Sütun grafik kategorileri, çizgi grafik zaman içindeki değişimi, daire grafik toplamın paylarını gösterebilir. Eksen ölçeği ve birimler hesaplamayı belirler.",
+          "note": "Grafiği yorumlamadan önce eksenler, birimler ve toplamın kapsamı belirlenir. Çizgi grafik değişimin zaman içindeki seyrini, sütun grafik kategoriler arası farkı, daire grafik bir bütünün paylarını gösterebilir. Dairede 72° toplamın %20'sidir. Bir oran %20'den %30'a çıkarsa 10 yüzde puanı veya başlangıca göre %50 artış vardır. Ekseni sıfırdan başlamayan grafik farkı görsel olarak büyütebilir; sayısal ölçek üzerinden karşılaştırma yapılır.",
           "examples": "Daire grafikte 72° dilim toplamın 72/360=%20'sidir. 50'den 60'a artış %20'dir.",
-          "distinction": "Yüzde puan ile yüzde değişim farklıdır: %20'den %30'a artış 10 yüzde puanı ve %50 göreli artıştır.",
           "source": [
             "MEB · OGM Materyal",
             "https://ogmmateryal.eba.gov.tr/"
@@ -573,9 +526,8 @@ export const studyGroups = {
         {
           "id": "aci",
           "title": "Açılar ve üçgenler",
-          "note": "Üçgen iç açıları 180°, dış açı kendisine komşu olmayan iki iç açının toplamıdır. Üçgen eşitsizliği |a−b|<c<a+b.",
+          "note": "Üçgenin üç iç açısı toplamı 180°'dir; dış açı komşu olmayan iki iç açının toplamına eşittir. Üçgen eşitsizliği iki kenarın uzunluğunun üçüncü kenarı oluşturabilecek aralıkta kalmasını sağlar: |a−b|<c<a+b. Dik üçgende Pisagor bağıntısı dik kenarların kareleri toplamını hipotenüsün karesine bağlar. Benzerlik açıları ve kenar oranlarını korur; alan doğrusal değil, ölçeğin karesiyle değişir.",
           "examples": "Dik üçgende a²+b²=c²; 3-4-5 özel üçgeni.",
-          "distinction": "Benzerlik oranı k ise alan oranı k²'dir.",
           "source": [
             "MEB · OGM Materyal ders kitapları",
             "https://ogmmateryal.eba.gov.tr/"
@@ -584,9 +536,8 @@ export const studyGroups = {
         {
           "id": "alan",
           "title": "Dörtgenler ve çokgenler",
-          "note": "n kenarlı çokgenin iç açılar toplamı (n−2)·180°. Paralelkenar alanı taban×yükseklik, yamuk alanı (a+b)h/2.",
+          "note": "Dörtgenleri ayıran ölçütler kenar paralelliği, uzunluk eşitliği ve açı ilişkileridir. Paralelkenar taban×dik yükseklik, yamuk paralel tabanların ortalaması×dik yükseklik alanına sahiptir. Dikdörtgen bir paralelkenarın dik açılı, kare ise ayrıca tüm kenarları eşit olan özel hâlidir. Çokgeni üçgenlere ayırarak iç açı toplamı (n−2)×180° bulunur. Bir şeklin eğik kenarı ile tabana dik uzaklığı aynı olmadığından alan formülünde doğru yüksekliği kullanmak gerekir.",
           "examples": "Dikdörtgen alanı ab; kare köşegeni a√2.",
-          "distinction": "Yükseklik eğik kenar değildir.",
           "source": [
             "MEB · OGM Materyal ders kitapları",
             "https://ogmmateryal.eba.gov.tr/"
@@ -595,9 +546,8 @@ export const studyGroups = {
         {
           "id": "daire",
           "title": "Çember ve daire",
-          "note": "Çember çevresi 2πr, daire alanı πr². Merkez açısı θ olan dilimin alanı θ/360·πr².",
+          "note": "Çember merkeze eşit uzaklıktaki noktalar kümesidir; daire bu sınırla çevrili bölgeyi de kapsar. Çevre 2πr, alan πr² olduğundan yarıçap iki katına çıkarsa çevre iki, alan dört katına çıkar. Merkez açısı θ olan dilim tüm dairenin θ/360 oranıdır; yay uzunluğu ve dilim alanı bu oranla hesaplanabilir. Açının derece veya radyan biriminde verilmesi formülü değiştirir.",
           "examples": "r=6, θ=90° → alan 9π.",
-          "distinction": "Çember sınır, daire iç bölgeyi de kapsar.",
           "source": [
             "MEB · OGM Materyal ders kitapları",
             "https://ogmmateryal.eba.gov.tr/"
@@ -606,9 +556,8 @@ export const studyGroups = {
         {
           "id": "analitik",
           "title": "Analitik geometri ve katı cisimler",
-          "note": "İki nokta arası uzaklık √((x₂−x₁)²+(y₂−y₁)²); eğim Δy/Δx. Prizma hacmi taban alanı×yükseklik, piramit hacmi bunun üçte biridir.",
+          "note": "Analitik geometri şekilleri koordinat ve cebir ilişkileriyle temsil eder. İki noktanın yatay ve düşey uzaklıklarından Pisagor ile doğru uzaklığı, Δy/Δx oranından eğim elde edilir. Düşey doğrunun Δx=0 olduğundan eğimi tanımsızdır. Katı cisimlerde hacim üç boyutlu ölçüdür: prizma taban alanı×yükseklik, aynı taban ve yükseklikte piramit bunun üçte biri. Uzunluk ölçeği k ise alan k², hacim k³ ile değişir.",
           "examples": "Silindir V=πr²h; küre V=4πr³/3.",
-          "distinction": "Düşey doğrunun eğimi tanımsızdır.",
           "source": [
             "MEB · OGM Materyal ders kitapları",
             "https://ogmmateryal.eba.gov.tr/"
@@ -617,9 +566,8 @@ export const studyGroups = {
         {
           "id": "ucgen-alan",
           "title": "Üçgende alan, benzerlik ve yükseklik",
-          "note": "Alan taban×yükseklik/2. Aynı yüksekliğe sahip üçgenlerde alan oranı taban oranıdır. Benzer üçgenlerde çevre oranı k, alan oranı k² olur.",
+          "note": "Üçgenin alanı seçilen tabana ait dik yükseklikle hesaplanır. Aynı yüksekliğe sahip üçgenlerin alanları tabanları oranındadır; ortak tabana sahip olanlarda yükseklikler oranındadır. Kenarortay karşı kenarı iki eş parçaya böldüğünden iki üçgen aynı yüksekliği paylaşır ve alanları eşittir. Benzer üçgenlerde hem taban hem yükseklik aynı oranda değiştiği için alan oranı k²'dir. Eş alan, kenar ve açıların eşit olmasını gerektirmez.",
           "examples": "Tabanı 10 ve yüksekliği 6 olan üçgenin alanı 30. Bir kenarın orta noktasına çizilen kenarortay alanı iki eş parçaya ayırır.",
-          "distinction": "Aynı alan eş şekil anlamına gelmez.",
           "source": [
             "MEB · OGM Materyal",
             "https://ogmmateryal.eba.gov.tr/"
@@ -628,9 +576,8 @@ export const studyGroups = {
         {
           "id": "ozel-ucgen",
           "title": "Özel üçgenler ve açıortay",
-          "note": "30-60-90 üçgeninde kenarlar 1:√3:2; 45-45-90 üçgeninde 1:1:√2 oranındadır. İç açıortay karşı kenarı komşu iki kenarın oranında böler.",
+          "note": "30-60-90 üçgeni eşkenar üçgenin yarısından, 45-45-90 üçgeni karenin köşegenle ikiye bölünmesinden türetilebilir. Kenar oranları sırasıyla 1:√3:2 ve 1:1:√2'dir. İç açıortay karşı kenarı komşu kenarların oranında böler; kenarortay karşı kenarı eşit, yükseklik ise dik olarak keser. Bu doğrular ancak belirli simetri koşullarında çakışır. Çizimin görünüşüne göre değil verilen eşitlik ve dikliklere göre işlem yapılır.",
           "examples": "Hipotenüs 12 olan 30-60-90 üçgeninin kısa dik kenarı 6, uzun dik kenarı 6√3'tür.",
-          "distinction": "Açıortay, kenarortay ve yükseklik genel üçgende farklı doğrulardır.",
           "source": [
             "MEB · OGM Materyal",
             "https://ogmmateryal.eba.gov.tr/"
