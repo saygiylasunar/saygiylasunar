@@ -8,7 +8,7 @@ const router=useRouter()
 const topbar=ref(null), searchBox=ref(null), searchInput=ref(null), main=ref(null)
 const searchOpen=ref(false), cursor=ref(-1), activeNote=ref(''), headerHeight=ref(64)
 let frame=0, resizeObserver
-const activeSubject=computed(()=>bySubject(route.name==='kpss-atlas'?'cografya':route.params.subject))
+const activeSubject=computed(()=>bySubject(route.name==='kpss-atlas'?'cografya':route.name==='kpss-geometry-lab'?'matematik':route.params.subject))
 const activeChapter=computed(()=>byChapter(activeSubject.value,route.params.chapter))
 const sections=['Genel Yetenek','Genel Kültür']
 const query=ref('')
@@ -70,11 +70,12 @@ onBeforeUnmount(()=>{resizeObserver?.disconnect();cancelAnimationFrame(frame);wi
        <div v-if="activeSubject?.id===s.id" class="kp-chapters">
         <RouterLink v-for="g in s.chapters" :key="g.id" :to="chapterPath(s,g)">{{g.title}}</RouterLink>
         <RouterLink v-if="s.id==='cografya'" to="/kpss/cografya/atlas">İnteraktif atlas</RouterLink>
+        <RouterLink v-if="s.id==='matematik'" to="/kpss/matematik/geometri-laboratuvari">Geometri laboratuvarı</RouterLink>
         <RouterLink :to="subjectPath(s)+'/ornek-sorular'">Örnek sorular</RouterLink>
        </div>
       </div>
      </section>
-     <div class="kp-nav-extra"><RouterLink to="/kpss/cikmis-sorular">Çıkmış sorular</RouterLink><RouterLink to="/kpss/cografya/atlas">Türkiye atlası</RouterLink><RouterLink to="/">Ana site ↗</RouterLink></div>
+     <div class="kp-nav-extra"><RouterLink to="/kpss/cikmis-sorular">Çıkmış sorular</RouterLink><RouterLink to="/kpss/cografya/atlas">Türkiye atlası</RouterLink><RouterLink to="/kpss/matematik/geometri-laboratuvari">Geometri laboratuvarı</RouterLink><RouterLink to="/">Ana site ↗</RouterLink></div>
     </nav>
     <p class="kp-sidebar-note">{{index.length}} konu · Saygıyla Sunar</p>
    </aside>
