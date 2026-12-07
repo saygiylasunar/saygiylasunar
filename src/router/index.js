@@ -8,7 +8,7 @@ const router = createRouter({
   scrollBehavior(to, from, savedPosition) {
     if (savedPosition) return savedPosition
     if (to.path === from.path && !to.hash) return false
-    if (to.hash) return { el: to.hash, behavior: 'smooth', top: 48 }
+    if (to.hash) return { el: to.hash, behavior: 'auto', top: to.meta.kpssLayout ? (window.innerWidth <= 780 ? 132 : 88) : 48 }
     return { top: 0 }
   },
   routes: [
@@ -49,7 +49,26 @@ const router = createRouter({
     { path: '/ogg', name: 'ogg', component: () => import('../views/OggScheduleView.vue'), meta: { seoKey: 'ogg', section: 'security' } },
     { path: '/ogg/:slug', name: 'ogg-lesson', component: () => import('../views/OggLessonView.vue'), meta: { seoKey: 'ogg', section: 'security' } },
 
-    { path: '/kpss', name: 'kpss', component: () => import('../views/KpssView.vue'), meta: { seoKey: 'kpss', section: 'lab', noindex: true } },
+    {
+      path: '/kpss',
+      component: () => import('../views/KpssLayout.vue'),
+      meta: { seoKey: 'kpss', section: 'kpss', noindex: true, kpssLayout: true },
+      children: [
+        {
+          path: '', name: 'kpss', component: () => import('../views/KpssReaderView.vue'),
+          beforeEnter(to) {
+            const s = to.query.subject
+            if (typeof s === 'string' && ['turkce','matematik','tarih','cografya','vatandaslik','guncel'].includes(s)) {
+              return { path: '/kpss/' + s + (s === 'cografya' && to.query.mode === 'map' ? '/atlas' : to.query.mode === 'practice' ? '/ornek-sorular' : ''), hash: to.hash, replace: true }
+            }
+          },
+        },
+        { path: 'cikmis-sorular', name: 'kpss-archive', component: () => import('../views/KpssView.vue') },
+        { path: 'cografya/atlas', name: 'kpss-atlas', component: () => import('../views/KpssView.vue') },
+        { path: ':subject/ornek-sorular', name: 'kpss-practice', component: () => import('../views/KpssView.vue') },
+        { path: ':subject/:chapter?', name: 'kpss-reader', component: () => import('../views/KpssReaderView.vue') },
+      ],
+    },
 
     { path: '/:pathMatch(.*)*', name: 'not-found', component: () => import('../views/NotFoundView.vue'), meta: { seoKey: 'notFound', section: 'studio', noindex: true } },
   ],
