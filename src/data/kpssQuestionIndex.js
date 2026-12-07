@@ -1071,6 +1071,7 @@ export const sourceSections = [
       "tarih/gumru",
       "tarih/moskova",
       "tarih/kars",
+      "tarih/mudanya",
       "tarih/lozan"
     ],
     "patterns": [
