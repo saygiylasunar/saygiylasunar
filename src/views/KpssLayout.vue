@@ -4,7 +4,7 @@ import { RouterLink,RouterView,useRoute } from 'vue-router'
 import { library, index, bySubject, byChapter, subjectPath, chapterPath, noteHash, searchIndex } from '../data/kpssLibrary.js'
 import '../styles/kpss.css'
 const route=useRoute()
-const activeSubject=computed(()=>bySubject(route.params.subject))
+const activeSubject=computed(()=>bySubject(route.name==='kpss-atlas'?'cografya':route.params.subject))
 const activeChapter=computed(()=>byChapter(activeSubject.value,route.params.chapter))
 const sections=['Genel Yetenek','Genel Kültür']
 const query=ref('')
@@ -47,7 +47,7 @@ watch(()=>route.fullPath,()=>{query.value='';mobileNav.value=false})
        </div>
       </div>
      </section>
-     <div class="kp-nav-extra"><RouterLink to="/kpss/cikmis-sorular">Çıkmış sorular</RouterLink><RouterLink to="/kpss/cografya/atlas">Türkiye atlası</RouterLink></div>
+     <div class="kp-nav-extra"><RouterLink to="/kpss/cikmis-sorular">Çıkmış sorular</RouterLink><RouterLink to="/kpss/cografya/atlas">Türkiye atlası</RouterLink><RouterLink to="/">Ana site ↗</RouterLink></div>
     </nav>
     <p class="kp-sidebar-note">{{index.length}} konu · Saygıyla Sunar</p>
    </aside>
