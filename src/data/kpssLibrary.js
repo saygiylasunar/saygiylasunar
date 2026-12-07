@@ -1,6 +1,7 @@
 import { subjects } from './kpss.js'
 import { geographyGroups } from './kpssGeography.js'
 import { studyGroups } from './kpssStudy.js'
+import { knowledgeRelations } from './kpssKnowledgeRelations.js'
 import { questionPatterns, questionSources, sourceSections, questionReferences } from './kpssQuestionIndex.js'
 
 export const library=subjects.map(s=>({...s,chapters:(s.id==='cografya'?geographyGroups:studyGroups[s.id]||[]).map(g=>({...g,slug:({
@@ -40,3 +41,13 @@ export const referencesForTopic=(subject,id)=>questionReferences.filter(r=>r.top
 export const sectionsForTopic=(subject,id)=>sourceSections.filter(r=>r.topics.includes(keyOf(subject,id)))
 export const patternsForTopic=(subject,id)=>(byNote(subject,id)?.patterns||[]).map(patternById).filter(Boolean)
 export const officialQuestionTopics=o=>[byNote(o.subject,o.studyId)].filter(Boolean)
+
+// Preserve direction when traversing incoming and outgoing knowledge links.
+export function knowledgeForTopic(subject,id){
+ const key=keyOf(subject,id)
+ return knowledgeRelations.filter(r=>r.from===key||r.to===key).map(r=>{
+  const outgoing=r.from===key
+  const topic=resolveTopic(outgoing?r.to:r.from)
+  return topic?{...r,topic,outgoing}:null
+ }).filter(Boolean)
+}
