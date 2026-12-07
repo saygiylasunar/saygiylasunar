@@ -1143,8 +1143,8 @@ export const studyGroups = {
           "note": "Lozan, askerî mücadelenin ardından egemenlik ve uluslararası statünün barış antlaşmasıyla düzenlenmesidir. 1 Kasım 1922 saltanatın kaldırılması hanedan yönetimini sona erdirdi; 24 Temmuz 1923 Lozan kapitülasyonların kaldırılması ve yeni devletin uluslararası konumuyla ilişkilidir. 29 Ekim 1923 Cumhuriyet devlet biçimini, 3 Mart 1924 halifeliğin kaldırılması dinî-siyasi kurum düzenini değiştirdi. Musul sorunu Lozan'da kesin çözüme ulaşmadı. Barış antlaşması, rejim değişikliği ve kurum kaldırma farklı siyasi-hukukî işlemlerdir.",
           "examples": "1 Kasım 1922 saltanatın kaldırılması; 24 Temmuz 1923 Lozan; 29 Ekim 1923 Cumhuriyet; 3 Mart 1924 halifeliğin kaldırılması.",
           "source": [
-            "MEB · Tarih çalışma materyalleri",
-            "https://ogmmateryal.eba.gov.tr/beceri-temelli-kitaplar/tarih"
+            "Atatürk Ansiklopedisi · Lozan Barış Antlaşması",
+            "https://ataturkansiklopedisi.gov.tr/detay/627/Lozan-Bar%C4%B1%C5%9F-Antla%C5%9Fmas%C4%B1"
           ]
         },
         {
@@ -1302,6 +1302,16 @@ export const studyGroups = {
           "source": [
             "Atatürk Ansiklopedisi · Kars Antlaşması",
             "https://ataturkansiklopedisi.gov.tr/detay/528/Kars-Antla%C5%9Fmas%C4%B1"
+          ]
+        },
+        {
+          "id": "mudanya",
+          "title": "Mudanya Mütarekesi (1922)",
+          "note": "Büyük Taarruz sonrasında askerî başarıyı diplomatik bir geçiş düzenine dönüştüren ateşkes 11 Ekim 1922'de TBMM Hükümeti ile İngiltere, Fransa ve İtalya arasında imzalandı; Yunanistan daha sonra kabul etti. Doğu Trakya'nın savaşmadan devri öngörüldü. İstanbul ve Boğazlarda nihai statü barış antlaşmasına bırakıldı. Mudanya çatışmanın sona ermesi ve geçici düzen, Lozan ise kapsamlı barış ve egemenlik hükümleri bakımından ayrılır.",
+          "examples": "Büyük Taarruz → Mudanya (ateşkes ve Doğu Trakya) → Lozan (barış antlaşması).",
+          "source": [
+            "Atatürk Ansiklopedisi · Mudanya Mütarekesi",
+            "https://ataturkansiklopedisi.gov.tr/detay/373/Mudanya-M%C3%BCtarekesi"
           ]
         }
       ]
