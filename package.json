@@ -20,7 +20,10 @@
     "@fontsource-variable/exo-2": "^5.3.0",
     "jsxgraph": "1.14.4",
     "katex": "0.16.32",
-    "three": "0.180.0"
+    "three": "0.180.0",
+    "d3-geo": "3.1.1",
+    "topojson-client": "3.1.0",
+    "world-atlas": "2.0.2"
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^5.2.3",
