@@ -1,28 +1,25 @@
 <script setup>
 import {computed,ref} from 'vue'
-import {RouterLink} from 'vue-router'
-import {questionSources,questionPatterns,sourceSections,questionReferences} from '../data/kpssQuestionIndex.js'
-import {topicsForReference,patternById,sourceById} from '../data/kpssLibrary.js'
-const source=ref('yi-history-2026'),pattern=ref('')
-const selected=computed(()=>sourceById(source.value))
-const sections=computed(()=>sourceSections.filter(r=>r.source===source.value&&(!pattern.value||r.patterns.includes(pattern.value))))
-const references=computed(()=>questionReferences.filter(r=>r.source===source.value&&(!pattern.value||r.patterns.includes(pattern.value))))
+import {RouterLink,useRoute} from 'vue-router'
+import {questionPatterns} from '../data/kpssConceptTags.js'
+import {library,index,patternById} from '../data/kpssLibrary.js'
+const route=useRoute()
+const subject=ref(typeof route.query.subject==='string'&&library.some(s=>s.id===route.query.subject)?route.query.subject:'')
+const pattern=ref(typeof route.query.pattern==='string'&&questionPatterns.some(p=>p.id===route.query.pattern)?route.query.pattern:'')
+const entries=computed(()=>index.filter(t=>t.patterns.length&&(!subject.value||t.subject===subject.value)&&(!pattern.value||t.patterns.includes(pattern.value))))
 </script>
 <template>
 <section class="qi-index">
- <nav class="kp-breadcrumb" aria-label="Konum"><RouterLink to="/kpss">Kütüphane</RouterLink><span>/</span><span>Kaynak ve kavram indeksi</span></nav>
- <p class="kp-kicker">BİLGİ HARİTASI</p><h1 class="kp-page-title">Kaynak ve kavram indeksi</h1>
- <p class="kp-lead">Soru metinlerini değil, dayandıkları konuları ve düşünme biçimlerini ilişkilendirir. Kitabındaki sayfa ve soru numarasıyla doğrudan ders notuna ulaşabilirsin.</p>
- <div class="qi-controls"><label>Kaynak<select v-model="source"><option v-for="s in questionSources" :key="s.id" :value="s.id">{{s.title}}</option></select></label><label>Düşünme biçimi<select v-model="pattern"><option value="">Tümü</option><option v-for="p in questionPatterns" :key="p.id" :value="p.id">{{p.title}}</option></select></label></div>
- <p class="qi-caption">{{selected.author}} · {{selected.pdfPages}} PDF sayfası. {{selected.coverage}} Sayfa numaraları basılı kitaba aittir. Dosyalar sitede yayımlanmaz.</p>
+ <nav class="kp-breadcrumb" aria-label="Konum"><RouterLink to="/kpss">Kütüphane</RouterLink><span>/</span><span>Kavram indeksi</span></nav>
+ <p class="kp-kicker">BİLGİ HARİTASI</p><h1 class="kp-page-title">Kavram indeksi</h1>
+ <p class="kp-lead">Konu anlatımlarını ortak düşünme biçimleri ve kavramsal ilişkiler üzerinden keşfet.</p>
+ <div class="qi-controls"><label>Ders<select v-model="subject"><option value="">Tümü</option><option v-for="s in library" :key="s.id" :value="s.id">{{s.title}}</option></select></label><label>Düşünme biçimi<select v-model="pattern"><option value="">Tümü</option><option v-for="p in questionPatterns" :key="p.id" :value="p.id">{{p.title}}</option></select></label></div>
  <aside v-if="pattern" class="qi-context"><strong>{{patternById(pattern)?.title}}</strong><p>{{patternById(pattern)?.description}}</p></aside>
- <h2>Tekil soru referansları <small>{{references.length}}</small></h2>
- <p class="qi-caption">Görülen soru örneklerine ait konum kayıtları; tüm kitap taraması veya sınav sıklığı istatistiği değildir.</p>
- <div v-if="!references.length" class="qi-caption">Bu düşünme biçiminde henüz tekil referans yok.</div>
- <article v-for="r in references" :key="r.id" class="qi-row"><div class="qi-location"><span>Sayfa {{r.page}} · Soru {{r.number}}</span><small>PDF {{r.pdfPage}} · {{r.test}}</small></div><div><div class="qi-tags"><span v-for="p in r.patterns" :key="p">{{patternById(p)?.title}}</span></div><div class="qi-topics"><RouterLink v-for="t in topicsForReference(r)" :key="t.topicKey" :to="{path:t.path,hash:t.hash}">{{t.title}} →</RouterLink></div></div></article>
- <h2>Kitap kapsamı <small>{{sections.length}}</small></h2>
- <p class="qi-caption">İçindekilerden çıkarılan bölüm eşleşmeleri. Kalıp etiketleri aday öğrenme ilişkileridir, tekil soru doğrulaması değildir.</p>
- <article v-for="r in sections" :key="r.source+'-'+r.start" class="qi-row"><div class="qi-location"><span>{{r.title}}</span><small>Basılı s. {{r.start}}{{r.end?'–'+r.end:' ve sonrası'}}</small></div><div><div class="qi-tags"><span v-for="p in r.patterns" :key="p">{{patternById(p)?.title}}</span></div><div class="qi-topics"><RouterLink v-for="t in topicsForReference(r)" :key="t.topicKey" :to="{path:t.path,hash:t.hash}">{{t.title}} →</RouterLink></div></div></article>
+ <h2>İlişkili konular <small>{{entries.length}}</small></h2>
+ <p class="qi-caption">Etiketler öğrenme ilişkilerini gösterir; sınav sıklığı veya soru istatistiği değildir.</p>
+ <p v-if="!entries.length" class="qi-caption">Bu seçim için henüz etiketlenmiş konu yok.</p>
+ <article v-for="t in entries" :key="t.topicKey" class="qi-row"><div class="qi-location"><span>{{t.subjectTitle}}</span><small>{{t.chapter}}</small></div><div><div class="qi-topics"><RouterLink :to="{path:t.path,hash:t.hash}">{{t.title}} →</RouterLink></div><div class="qi-tags"><span v-for="p in t.patterns" :key="p">{{patternById(p)?.title}}</span></div></div></article>
+ <p class="qi-caption"><RouterLink to="/kpss/cikmis-sorular">Resmî çıkmış soru arşivi →</RouterLink></p>
 </section>
 </template>
 <style scoped>
