@@ -76,7 +76,7 @@ onBeforeUnmount(()=>{resizeObserver?.disconnect();cancelAnimationFrame(frame);wi
        </div>
       </div>
      </section>
-     <div class="kp-nav-extra"><RouterLink to="/kpss/kaynak-indeksi">Kaynak ve kavram indeksi</RouterLink><RouterLink to="/kpss/cikmis-sorular">Çıkmış sorular</RouterLink><RouterLink to="/kpss/atlas">Türkiye ve dünya atlası</RouterLink><RouterLink to="/kpss/matematik/geometri-laboratuvari">Geometri laboratuvarı</RouterLink><RouterLink to="/">Ana site ↗</RouterLink></div>
+     <div class="kp-nav-extra"><RouterLink to="/kpss/kaynak-indeksi">Kavram indeksi</RouterLink><RouterLink to="/kpss/cikmis-sorular">Çıkmış sorular</RouterLink><RouterLink to="/kpss/atlas">Türkiye ve dünya atlası</RouterLink><RouterLink to="/kpss/matematik/geometri-laboratuvari">Geometri laboratuvarı</RouterLink><RouterLink to="/">Ana site ↗</RouterLink></div>
     </nav>
     <p class="kp-sidebar-note">{{index.length}} konu · Saygıyla Sunar</p>
    </aside>
