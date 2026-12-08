@@ -42,7 +42,7 @@ const coastal=[[26.8,38.7],[27.5,37.1],[29.7,36.5],[31,37.0],[33,36.6],[35.2,37.
   <p v-if="route.name==='kpss-practice'&&subject" class="kp-lead">Özgün alıştırmalar; ÖSYM soruları ayrı kaynak bağlantılarında yer alır.</p>
   <template v-if="subject">
    <article v-if="current==='cografya' && geoMode==='map'" class="kpss-card atlas-card">
-    <div class="atlas-heading"><div><h3>Tematik coğrafya atlası</h3><small>{{points.length}} konum · {{mapLayers.find(([id])=>id===layer)?.[1]}}</small></div><label class="atlas-palette">Harita paleti <select v-model="paletteId" aria-label="Harita renk paleti"><option v-for="p in atlasPalettes" :key="p.id" :value="p.id">{{p.label}}</option></select></label></div><div class="kpss-tabs atlas-layers" role="group" aria-label="Harita katmanları">
+    <p><RouterLink :to="{path:'/kpss/atlas',query:{layer}}">Yeni vektör atlasını aç →</RouterLink></p><div class="atlas-heading"><div><h3>Tematik coğrafya atlası</h3><small>{{points.length}} konum · {{mapLayers.find(([id])=>id===layer)?.[1]}}</small></div><label class="atlas-palette">Harita paleti <select v-model="paletteId" aria-label="Harita renk paleti"><option v-for="p in atlasPalettes" :key="p.id" :value="p.id">{{p.label}}</option></select></label></div><div class="kpss-tabs atlas-layers" role="group" aria-label="Harita katmanları">
      <button v-for="[id,label] in mapLayers" :key="id" type="button" :aria-pressed="layer===id" :class="{active:layer===id}" @click="changeLayer(id)">{{label}}</button>
     </div>
     <div class="atlas-map-frame"><svg viewBox="0 0 680 260" aria-label="Türkiye temsili coğrafya şeması" class="kpss-map" :style="{background:palette.water}">
