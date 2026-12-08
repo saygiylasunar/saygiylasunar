@@ -69,13 +69,14 @@ onBeforeUnmount(()=>{resizeObserver?.disconnect();cancelAnimationFrame(frame);wi
        <RouterLink :to="subjectPath(s)" class="kp-subject-link" :class="{'kp-current-subject':activeSubject?.id===s.id}">{{s.title}} <span>{{s.chapters.reduce((n,g)=>n+g.entries.length,0)}}</span></RouterLink>
        <div v-if="activeSubject?.id===s.id" class="kp-chapters">
         <RouterLink v-for="g in s.chapters" :key="g.id" :to="chapterPath(s,g)">{{g.title}}</RouterLink>
-        <RouterLink v-if="s.id==='cografya'" to="/kpss/cografya/atlas">İnteraktif atlas</RouterLink>
+        <RouterLink v-if="s.id==='cografya'" to="/kpss/atlas?layer=volkan">Türkiye vektör atlası</RouterLink>
+        <RouterLink v-if="s.id==='tarih'" to="/kpss/atlas?layer=antlasmalar">Tarih atlası</RouterLink>
         <RouterLink v-if="s.id==='matematik'" to="/kpss/matematik/geometri-laboratuvari">Geometri laboratuvarı</RouterLink>
         <RouterLink :to="subjectPath(s)+'/ornek-sorular'">Örnek sorular</RouterLink>
        </div>
       </div>
      </section>
-     <div class="kp-nav-extra"><RouterLink to="/kpss/kaynak-indeksi">Kaynak ve kavram indeksi</RouterLink><RouterLink to="/kpss/cikmis-sorular">Çıkmış sorular</RouterLink><RouterLink to="/kpss/cografya/atlas">Türkiye atlası</RouterLink><RouterLink to="/kpss/matematik/geometri-laboratuvari">Geometri laboratuvarı</RouterLink><RouterLink to="/">Ana site ↗</RouterLink></div>
+     <div class="kp-nav-extra"><RouterLink to="/kpss/kaynak-indeksi">Kaynak ve kavram indeksi</RouterLink><RouterLink to="/kpss/cikmis-sorular">Çıkmış sorular</RouterLink><RouterLink to="/kpss/atlas">Türkiye ve dünya atlası</RouterLink><RouterLink to="/kpss/matematik/geometri-laboratuvari">Geometri laboratuvarı</RouterLink><RouterLink to="/">Ana site ↗</RouterLink></div>
     </nav>
     <p class="kp-sidebar-note">{{index.length}} konu · Saygıyla Sunar</p>
    </aside>
