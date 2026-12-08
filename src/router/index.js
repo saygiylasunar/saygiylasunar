@@ -71,6 +71,7 @@ const router = createRouter({
         },
         { path: 'kaynak-indeksi', name: 'kpss-question-index', component: () => import('../views/KpssQuestionIndex.vue') },
         { path: 'cikmis-sorular', name: 'kpss-archive', component: () => import('../views/KpssView.vue') },
+        { path: 'atlas', name: 'kpss-vector-atlas', component: () => import('../views/KpssVectorAtlas.vue') },
         { path: 'cografya/atlas', name: 'kpss-atlas', component: () => import('../views/KpssView.vue') },
         { path: 'matematik/geometri-laboratuvari', name: 'kpss-geometry-lab', component: () => import('../views/KpssGeometryLab.vue') },
         { path: ':subject/ornek-sorular', name: 'kpss-practice', component: () => import('../views/KpssView.vue') },
