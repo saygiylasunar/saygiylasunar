@@ -8,7 +8,13 @@ const router = createRouter({
   scrollBehavior(to, from, savedPosition) {
     if (savedPosition) return savedPosition
     if (to.path === from.path && !to.hash) return false
-    if (to.hash) return { el: to.hash, behavior: 'smooth', top: 48 }
+    if (to.hash) {
+      if (to.meta.kpssLayout) {
+        const top = (document.querySelector('.kp-top')?.getBoundingClientRect().height || (window.innerWidth <= 780 ? 108 : 64)) + 18
+        return { el: to.hash, behavior: 'auto', top }
+      }
+      return { el: to.hash, behavior: 'smooth', top: 48 }
+    }
     return { top: 0 }
   },
   routes: [
@@ -48,6 +54,30 @@ const router = createRouter({
     { path: '/arsalar', name: 'lands', component: () => import('../views/LandPortfolioView.vue'), meta: { seoKey: 'lands', section: 'property' } },
     { path: '/ogg', name: 'ogg', component: () => import('../views/OggScheduleView.vue'), meta: { seoKey: 'ogg', section: 'security' } },
     { path: '/ogg/:slug', name: 'ogg-lesson', component: () => import('../views/OggLessonView.vue'), meta: { seoKey: 'ogg', section: 'security' } },
+
+    {
+      path: '/kpss',
+      component: () => import('../views/KpssLayout.vue'),
+      meta: { seoKey: 'kpss', section: 'kpss', noindex: true, kpssLayout: true },
+      children: [
+        {
+          path: '', name: 'kpss', component: () => import('../views/KpssReaderView.vue'),
+          beforeEnter(to) {
+            const s = to.query.subject
+            if (typeof s === 'string' && ['turkce','matematik','tarih','cografya','vatandaslik','guncel'].includes(s)) {
+              return { path: '/kpss/' + s + (s === 'cografya' && to.query.mode === 'map' ? '/atlas' : to.query.mode === 'practice' ? '/ornek-sorular' : ''), hash: to.hash, replace: true }
+            }
+          },
+        },
+        { path: 'kaynak-indeksi', name: 'kpss-question-index', component: () => import('../views/KpssQuestionIndex.vue') },
+        { path: 'cikmis-sorular', name: 'kpss-archive', component: () => import('../views/KpssView.vue') },
+        { path: 'atlas', name: 'kpss-vector-atlas', component: () => import('../views/KpssVectorAtlas.vue') },
+        { path: 'cografya/atlas', name: 'kpss-atlas', component: () => import('../views/KpssView.vue') },
+        { path: 'matematik/geometri-laboratuvari', name: 'kpss-geometry-lab', component: () => import('../views/KpssGeometryLab.vue') },
+        { path: ':subject/ornek-sorular', name: 'kpss-practice', component: () => import('../views/KpssView.vue') },
+        { path: ':subject/:chapter?', name: 'kpss-reader', component: () => import('../views/KpssReaderView.vue') },
+      ],
+    },
 
     { path: '/:pathMatch(.*)*', name: 'not-found', component: () => import('../views/NotFoundView.vue'), meta: { seoKey: 'notFound', section: 'studio', noindex: true } },
   ],
