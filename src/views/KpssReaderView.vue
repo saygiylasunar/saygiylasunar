@@ -5,6 +5,7 @@ import { library,index,bySubject,byChapter,byNote,subjectPath,chapterPath,noteHa
 import { observed } from '../data/kpss.js'
 import { learningVisuals } from '../data/kpssLearningVisuals.js'
 import KpssLearningVisual from '../components/KpssLearningVisual.vue'
+import { layersForTopic } from '../data/kpssVectorAtlas.js'
 const route=useRoute()
 const mobileOutline=ref(null)
 watch(()=>route.fullPath,()=>{if(mobileOutline.value)mobileOutline.value.open=false})
@@ -31,24 +32,25 @@ const atlasTopics={konum:'uc',jeoloji:'dag',su:'su',iklim:'iklim',tarim:'tarim',
   <p class="kp-kicker">SAYGIYLA SUNAR · KPSS LİSANS</p><h1 class="kp-page-title">Çalışma kütüphanesi</h1><p class="kp-lead">Konuları kendi hızında öğren, kavramlar arasında bağlantı kur ve çıkmış sorularla bilgini pekiştir.</p>
   <p>{{index.length}} konu · {{library.length}} ders · {{observed.length}} soru referansı</p>
   <div v-for="group in ['Genel Yetenek','Genel Kültür']" :key="group"><h2 style="font-size:20px;margin-top:32px">{{group}}</h2><div class="kp-subject-grid"><RouterLink v-for="s in library.filter(x=>x.group===group)" :key="s.id" class="kp-subject-card" :to="subjectPath(s)"><h2>{{s.title}}</h2><p>{{s.chapters.length}} bölüm · {{count(s)}} konu</p></RouterLink></div></div>
-  <div class="kp-inline-links"><RouterLink to="/kpss/cografya/atlas">Türkiye atlası →</RouterLink><RouterLink to="/kpss/matematik/geometri-laboratuvari">Geometri laboratuvarı →</RouterLink><RouterLink to="/kpss/kaynak-indeksi">Kaynak ve kavram indeksi →</RouterLink><RouterLink to="/kpss/cikmis-sorular">Çıkmış soru arşivi →</RouterLink></div>
+  <div class="kp-inline-links"><RouterLink to="/kpss/atlas">Türkiye ve dünya atlası →</RouterLink><RouterLink to="/kpss/matematik/geometri-laboratuvari">Geometri laboratuvarı →</RouterLink><RouterLink to="/kpss/kaynak-indeksi">Kaynak ve kavram indeksi →</RouterLink><RouterLink to="/kpss/cikmis-sorular">Çıkmış soru arşivi →</RouterLink></div>
  </section>
  <section v-else-if="!chapter">
   <nav class="kp-breadcrumb" aria-label="Konum"><RouterLink to="/kpss">Kütüphane</RouterLink><span>/</span><span>{{subject.title}}</span></nav>
   <p class="kp-kicker">{{subject.group}}</p><h1 class="kp-page-title">{{subject.title}}</h1><p class="kp-lead">{{subject.chapters.length}} bölüm, {{count(subject)}} bağımsız çalışma konusu. Dilediğin bölümden başlayabilirsin.</p>
   <ol class="kp-chapter-list"><li v-for="(g,i) in subject.chapters" :key="g.id"><RouterLink :to="chapterPath(subject,g)"><span>{{String(i+1).padStart(2,'0')}} · {{g.title}}</span><small>{{g.entries.length}} konu →</small></RouterLink></li></ol>
-  <div class="kp-inline-links"><RouterLink v-if="subject.id==='cografya'" to="/kpss/cografya/atlas">İnteraktif atlas →</RouterLink><RouterLink v-if="subject.id==='matematik'" to="/kpss/matematik/geometri-laboratuvari">Geometri laboratuvarı →</RouterLink><RouterLink :to="subjectPath(subject)+'/ornek-sorular'">Örnek sorular →</RouterLink></div>
+  <div class="kp-inline-links"><RouterLink v-if="subject.id==='cografya'" to="/kpss/atlas?layer=volkan">Türkiye atlası →</RouterLink><RouterLink v-if="subject.id==='tarih'" to="/kpss/atlas?layer=antlasmalar">Tarih atlası →</RouterLink><RouterLink v-if="subject.id==='matematik'" to="/kpss/matematik/geometri-laboratuvari">Geometri laboratuvarı →</RouterLink><RouterLink :to="subjectPath(subject)+'/ornek-sorular'">Örnek sorular →</RouterLink></div>
  </section>
  <section v-else :key="subject.id+chapter.id">
   <nav class="kp-breadcrumb" aria-label="Konum"><RouterLink to="/kpss">Kütüphane</RouterLink><span>/</span><RouterLink :to="subjectPath(subject)">{{subject.title}}</RouterLink><span>/</span><span>{{chapter.title}}</span></nav>
   <p class="kp-kicker">BÖLÜM {{String(position+1).padStart(2,'0')}} · {{chapter.entries.length}} KONU</p><h1 class="kp-page-title">{{chapter.title}}</h1>
-  <div v-if="subject.id==='cografya'&&atlasTopics[chapter.id]" class="kp-inline-links"><RouterLink :to="{path:'/kpss/cografya/atlas',query:{layer:atlasTopics[chapter.id]}}">Haritada incele →</RouterLink></div>
+  <div v-if="subject.id==='cografya'&&atlasTopics[chapter.id]" class="kp-inline-links"><RouterLink :to="{path:'/kpss/atlas',query:{layer:atlasTopics[chapter.id]}}">Haritada incele →</RouterLink></div>
   <details ref="mobileOutline" class="kp-mobile-outline"><summary>Bu bölümde</summary><RouterLink v-for="e in chapter.entries" :key="e.id" :to="{path:chapterPath(subject,chapter),hash:noteHash(subject,e)}">{{e.title}}</RouterLink></details>
   <div class="kp-reader">
    <article v-for="e in chapter.entries" :key="e.id" :id="noteHash(subject,e).slice(1)" class="kp-note">
     <h2><RouterLink :to="{path:chapterPath(subject,chapter),hash:noteHash(subject,e)}">{{e.title}}<span class="kp-anchor-mark" aria-hidden="true">#</span></RouterLink></h2><p v-for="(paragraph,i) in paragraphs(e.note)" :key="i">{{paragraph}}</p>
     <p v-if="e.examples" class="kp-example">{{e.examples}}</p>
     <div v-if="subject.id==='matematik'&&geometryModels[e.id]" class="kp-inline-links"><RouterLink :to="{path:'/kpss/matematik/geometri-laboratuvari',query:{model:geometryModels[e.id]}}">Dinamik modelde incele →</RouterLink></div>
+    <div v-if="layersForTopic(subject.id,e.id).length" class="kp-inline-links kp-map-links"><RouterLink v-for="l in layersForTopic(subject.id,e.id)" :key="l.id" :to="{path:'/kpss/atlas',query:{layer:l.id,point:l.points.find(p=>p.topics.includes(subject.id+'/'+e.id))?.id}}">Haritada: {{l.title}} →</RouterLink></div>
     <KpssLearningVisual v-for="(block,i) in learningVisuals[subject.id]?.[e.id] || []" :key="e.id+'-'+i" :block="block" />
     <div v-if="e.table?.length" class="kp-table-wrap" tabindex="0" role="region" :aria-label="e.title+' karşılaştırma tablosu'"><table class="kp-table"><thead><tr><th v-for="(h,i) in e.table[0]" :key="i" scope="col">{{h}}</th></tr></thead><tbody><tr v-for="(row,j) in e.table.slice(1)" :key="j"><td v-for="(cell,k) in row" :key="k">{{cell}}</td></tr></tbody></table></div>
     <div v-if="knowledgeForTopic(subject.id,e.id).length" class="kp-knowledge">
