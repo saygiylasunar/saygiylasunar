@@ -1,21 +1,4 @@
 // Developer-side curriculum inventory. Coverage mapping is not fact verification or completion.
-export const curriculumSources = [
-  {
-    "title": "KPSS Tempo · Lisans konu kapsamı",
-    "url": "https://kpsstempo.com/kpss-konulari",
-    "role": "scope comparison"
-  },
-  {
-    "title": "Testyurdu · KPSS konu listesi",
-    "url": "https://www.testyurdu.com/sinav/kpss/konular/",
-    "role": "scope comparison"
-  },
-  {
-    "title": "Sivas Yediiklim · Lisans dağılımı",
-    "url": "https://www.sivasyediiklim.com/duyurular/kpss-lisans-konu-dagilimi-ve-soru-sayilari",
-    "role": "scope comparison"
-  }
-]
 export const curriculum = [
   {
     "id": "turkce/sozcuk",
