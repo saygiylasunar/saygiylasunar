@@ -34,7 +34,7 @@
         <details ref="moreEl" class="nav-more">
           <summary>{{ locale === 'tr' ? 'Keşfet' : 'Explore' }}</summary>
           <div class="nav-more-panel">
-            <RouterLink to="/cuvuk">Kemirkent Wiki</RouterLink>
+            <RouterLink to="/cuvuk">{{ locale === 'tr' ? "Çuvuk'un Maceraları" : "Çuvuk’s Adventures" }}</RouterLink>
             <RouterLink to="/tools">{{ locale === 'tr' ? 'Araçlar' : 'Tools' }}</RouterLink>
             <RouterLink to="/music">{{ locale === 'tr' ? 'Müzik' : 'Music' }}</RouterLink>
             <RouterLink to="/ogg">ÖGG</RouterLink>

@@ -104,7 +104,7 @@ function dynamicRecord(route, localeValue) {
     const entry = getCuvukArticle(route.params.slug) || cuvukIndex
     const title = entry.title[localeValue] || entry.title.tr
     const description = entry.summary[localeValue] || entry.summary.tr
-    return { title: title + ' · Kemirkent Wiki', description,
+    return { title: route.name === 'cuvuk' ? title : title + ' · ' + (cuvukIndex.title[localeValue] || cuvukIndex.title.tr), description,
       structured: { '@context': 'https://schema.org', '@type': route.name === 'cuvuk' ? 'CollectionPage' : 'WebPage', name: title, description, url: SITE_URL + route.path, inLanguage: localeValue, author: { '@id': PERSON_ID } } }
   }
 
