@@ -62,10 +62,31 @@
           <div class="cw-category">{{ tr ? 'Kategori:' : 'Category:' }} <RouterLink :to="{path:'/cuvuk',hash:'#kategori-' + article.group}">{{ L(cuvukGroups.find(g => g.id === article.group).label) }}</RouterLink></div>
         </template>
         <template v-else>
-          <div class="cw-welcome"><div class="cw-welcome-copy"><span class="cw-kicker">{{ tr ? 'Çuvuk evrenine hoş geldin' : 'Welcome to Çuvuk’s universe' }}</span><p class="cw-lead">{{ L(cuvukIndex.summary) }}</p>
-          <p class="cw-intro">{{ tr ? 'Dam’ın bakım tünellerinde başlayan hikâye; kayıt krizi, Segmentasyon ve yeni ittifak üzerinden Kemirkent’in yeniden kuruluşuna, ardından KÖK dönemine uzanır. Bu ansiklopedi, eski baraj medeniyeti ile bugünkü kurgusal kentin ortak tarihini bir araya getirir.' : 'The story begins in Dam’s maintenance tunnels and leads through the records crisis, Segmentation and the new alliance to Kemirkent’s reconstruction and the KÖK era. This encyclopedia brings together the shared history of the old dam civilisation and the present fictional city.' }}</p>
-          <div class="cw-feature"><span>{{ tr ? 'Ana anlatı' : 'Main narrative' }}</span><RouterLink to="/cuvuk/kronoloji">{{ tr ? 'Dam → Kemirkent → KÖK' : 'Dam → Kemirkent → KÖK' }} <span aria-hidden="true">→</span></RouterLink><small>{{ tr ? 'Olay dizisi ve tarihçe' : 'Event sequence and history' }}</small></div>
-          </div><img class="cw-welcome-art" src="/cuvuk/characters/cuvuk.svg" alt="" width="230" height="230" /></div>
+          <div class="cw-welcome cw-universe-intro">
+            <div class="cw-welcome-copy">
+              <span class="cw-kicker">{{ tr ? 'Evrenin hikâyesi' : 'The story of the universe' }}</span>
+              <h2>{{ tr ? 'Bir kunduzun dünyasından bir medeniyete.' : 'From one beaver’s world to a civilisation.' }}</h2>
+              <p class="cw-intro">{{ tr ? 'Çuvuk’un Maceraları; mühendislik, görsel tasarım, edebiyat ve oyun geliştiriciliğini bir araya getiren, Ersen Filiz tarafından oluşturulmuş kurgusal bir anlatı evrenidir. İnsanların gündelik hayatını, mesleklerini, dostluklarını, çelişkilerini ve duygusal deneyimlerini hayvan karakterler üzerinden yeniden yorumlar. Mizah ile melankoli, teknoloji ile doğa, kişisel hikâyeler ile toplumsal meseleler aynı dünyada buluşur.' : 'Çuvuk’s Adventures is a fictional narrative universe created by Ersen Filiz, bringing together engineering, visual design, literature and game development. Through animal characters, it reinterprets everyday life, professions, friendships, contradictions and emotional experiences. Humour meets melancholy, technology meets nature, and personal stories meet social questions in the same world.' }}</p>
+              <RouterLink class="cw-intro-action" to="/cuvuk/cuvuk">{{ tr ? 'Çuvuk’u tanı' : 'Meet Çuvuk' }} <span aria-hidden="true">→</span></RouterLink>
+            </div>
+            <img class="cw-welcome-art" src="/cuvuk/characters/cuvuk.svg" alt="" width="230" height="230" />
+          </div>
+          <section class="cw-section cw-about-universe">
+            <h2>{{ tr ? 'Çuvuk’un Maceraları nedir?' : 'What is Çuvuk’s Adventures?' }}</h2>
+            <p>{{ tr ? 'Hikâyenin merkezinde, dünyaya “Nasıl çözeriz?” sorusuyla bakan bir kunduz vardır. Çuvuk kusursuz bir kahraman değil, kendi kararlarının sonuçlarıyla da yüzleşen bir mühendistir. Etrafındaki karakterler, farklı meslekleri ve insan hâllerini temsil eden özgün kişiliklere sahiptir.' : 'At the heart of the story is a beaver who asks, “How can we solve this?” Çuvuk is not a flawless hero, but an engineer who must also face the consequences of his own decisions. The characters around him have distinct personalities reflecting different professions and human experiences.' }}</p>
+            <p>{{ tr ? 'Ana anlatı, su, enerji ve veri akışı üzerine kurulmuş Dam medeniyetinde başlar. Bir altyapı krizi ve Segmentasyon Operasyonu, bu düzeni sarsar. Sonraki ittifaklar ve yeniden kuruluş süreci Kemirkent’in tarihsel temelini oluşturur; Kemirkent Özel Kuvvetleri (KÖK) ise bu dünyanın sonraki kurumsal döneminde yer alır.' : 'The main narrative begins in Dam, a civilisation built around water, energy and data flows. An infrastructure crisis and the Segmentation Operation disrupt this order. Subsequent alliances and reconstruction form Kemirkent’s historical foundation; Kemirkent Special Forces (KÖK) belongs to the later institutional era of this world.' }}</p>
+            <p>{{ tr ? 'Kemirkent adı, kemirmek fiilinin çağrıştırdığı kemirgenler ile kent kavramının birleşimidir. Bir gerçek şehirden ziyade, karakterlerin ve hikâyelerin ortak yaşama alanını ifade eder. Bu isim, farklı yaratıcı çalışmaların süreklilik içinde buluştuğu yer olarak sanatsal bir anlam taşır.' : 'The name Kemirkent combines the rodent association of the Turkish verb kemirmek (to gnaw) with kent (city). Rather than referring to a real city, it denotes the shared home of these characters and stories. The name has artistic significance as a place where different creative works meet in continuity.' }}</p>
+          </section>
+          <section class="cw-section cw-start-section">
+            <h2>{{ tr ? 'Nereden başlamalı?' : 'Where to begin?' }}</h2>
+            <div class="cw-start-grid">
+              <RouterLink v-for="item in startArticles" :key="item.slug" :to="'/cuvuk/' + item.slug" class="cw-start-card">
+                <span class="cw-start-label">{{ L(item.label) }}</span>
+                <strong>{{ L(item.title) }} <span aria-hidden="true">↗</span></strong>
+                <p>{{ L(item.description) }}</p>
+              </RouterLink>
+            </div>
+          </section>
           <section v-for="group in cuvukGroups" :key="group.id" :id="'kategori-' + group.id" class="cw-section">
             <h2>{{ L(group.label) }}</h2>
             <div v-if="group.id === 'characters'" class="cw-gallery">
@@ -94,6 +115,68 @@ import { RouterLink, useRoute } from 'vue-router'
 import { locale } from '../lib/locale.js'
 import { cuvukArticles, cuvukGroups, cuvukIndex, getCuvukArticle } from '../content/cuvukWiki.js'
 const route = useRoute()
+const startArticles = [
+  {
+    "slug": "dam",
+    "label": {
+      "tr": "01 · Köken",
+      "en": "01 · Origins"
+    },
+    "title": {
+      "tr": "Dam",
+      "en": "Dam"
+    },
+    "description": {
+      "tr": "Baraj medeniyeti ve eski düzen.",
+      "en": "The dam civilisation and the old order."
+    }
+  },
+  {
+    "slug": "kronoloji",
+    "label": {
+      "tr": "02 · Tarihçe",
+      "en": "02 · History"
+    },
+    "title": {
+      "tr": "Ana hikâye",
+      "en": "Main story"
+    },
+    "description": {
+      "tr": "Kırılmadan yeniden kuruluşa.",
+      "en": "From rupture to reconstruction."
+    }
+  },
+  {
+    "slug": "kemirkent",
+    "label": {
+      "tr": "03 · Dünya",
+      "en": "03 · World"
+    },
+    "title": {
+      "tr": "Kemirkent",
+      "en": "Kemirkent"
+    },
+    "description": {
+      "tr": "Kentin kimliği ve tarihsel mirası.",
+      "en": "The city’s identity and historical legacy."
+    }
+  },
+  {
+    "slug": "kok",
+    "label": {
+      "tr": "04 · Kurumlar",
+      "en": "04 · Institutions"
+    },
+    "title": {
+      "tr": "KÖK",
+      "en": "KÖK"
+    },
+    "description": {
+      "tr": "Yeni dönemin özel kuvvetleri.",
+      "en": "Special forces of the new era."
+    }
+  }
+]
 const query = ref('')
 const mobileNav = ref(false)
 function toggleNavigation() { if (query.value.trim()) { query.value = ''; mobileNav.value = false } else mobileNav.value = !mobileNav.value }
