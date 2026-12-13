@@ -99,3 +99,22 @@
   .cw-section { scroll-margin-top: 70px; }
 }
 @media (max-width: 420px) { .cw-mast-meta { display: none; } .cw-gallery { grid-template-columns: repeat(2,minmax(0,1fr)); } .cw-related { columns: 1; } .cw-article { padding: 14px; } }
+
+/* Gamified reference palette: weathered parchment, olive and brass. */
+.cw { --wiki-art-bg: #e4dac4; --wiki-art-border: #ad9b79; }
+.cw-brand img { background: radial-gradient(ellipse at center,#f0e4c9,#d7c9aa); border-color: var(--wiki-art-border); object-fit: contain; padding: 4px; }
+.cw-mast-kok { display:flex; align-items:center; gap:8px; margin-left:auto; padding:4px 10px; color:var(--text); border:1px solid var(--line); background:var(--wiki-soft); }
+.cw-mast-kok img { width:44px;height:54px;object-fit:contain; }
+.cw-mast-kok span { font-weight:800; line-height:1.15; letter-spacing:.04em; }
+.cw-mast-kok small { display:block; font-size:.68rem; font-weight:400; letter-spacing:0; color:var(--muted); margin-top:4px; }
+.cw-infobox h2 { background:#4e5a3f; color:#f2e6c9; border-bottom:2px solid #ad8b55; }
+.cw-gallery-image,.cw-portrait img { background:radial-gradient(ellipse at 50% 42%,#f2e6c9 0%,#e4dac4 65%,#cfc0a5 100%); border-color:var(--wiki-art-border); }
+.cw-gallery-image img { padding:6%; }
+.cw-portrait img { padding:5%; }
+.cw-portrait.cw-variant img { background:radial-gradient(ellipse at 50% 42%,#e4dac4,#b9af99); }
+.cw-portrait.cw-emblem img { background:radial-gradient(ellipse at center,#434a36,#20231b); border-color:#8b7955; padding:7%; }
+.cw-index-link { display:flex; align-items:center; gap:8px; }
+.cw-index-link img { flex:none; width:28px; height:34px; object-fit:contain; }
+.cw-feature { border-left-color:#6c7a59; }
+@media(max-width:760px) { .cw-mast-kok { padding:3px 5px; } .cw-mast-kok img { width:33px;height:42px; } .cw-mast-kok span { display:none; } }
+@media(max-width:420px) { .cw-brand { gap:7px; } .cw-brand img { width:43px;height:43px; } }

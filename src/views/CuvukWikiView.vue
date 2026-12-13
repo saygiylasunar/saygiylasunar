@@ -5,6 +5,7 @@
         <img src="/cuvuk/characters/cuvuk.svg" width="56" height="56" alt="" />
         <span><strong>Kemirkent Wiki</strong><small>{{ L(cuvukIndex.title) }}</small></span>
       </RouterLink>
+      <RouterLink to="/cuvuk/kok" class="cw-mast-kok" :aria-label="tr ? 'Kemirkent Özel Kuvvetleri' : 'Kemirkent Special Forces'"><img src="/cuvuk/kok.svg" alt="KÖK" width="48" height="56" /><span>KÖK<small>{{ tr ? 'Özel Kuvvetler' : 'Special Forces' }}</small></span></RouterLink>
       <div class="cw-mast-meta"><span>{{ tr ? 'Evren ansiklopedisi' : 'Universe encyclopedia' }}</span><small>{{ cuvukArticles.length }} {{ tr ? 'madde' : 'articles' }}</small></div>
     </header>
     <div class="cw-layout">
@@ -33,14 +34,15 @@
           <div class="cw-reading" :class="{ 'cw-has-info': article.facts || portrait(article.slug) }">
             <aside v-if="article.facts || portrait(article.slug)" class="cw-infobox" :aria-label="tr ? 'Karakter bilgi kutusu' : 'Character infobox'">
               <h2>{{ L(article.title) }}</h2>
-              <figure v-if="portrait(article.slug)" class="cw-portrait">
+              <figure v-if="portrait(article.slug)" class="cw-portrait" :class="{ 'cw-emblem': article.slug === 'kok' }">
                 <img :src="portrait(article.slug)" :alt="L(article.title)" width="240" height="240" />
-                <figcaption>{{ tr ? 'Referans çiziminden vektörleştirilmiş görünüm' : 'Vectorised reference artwork' }}</figcaption>
+                <figcaption>{{ article.slug === 'kok' ? (tr ? 'KÖK amblemi' : 'KÖK emblem') : (tr ? 'Karakter referansı' : 'Character reference') }}</figcaption>
               </figure>
               <dl v-if="article.facts" class="cw-facts">
                 <div v-for="fact in article.facts" :key="fact.label.tr"><dt>{{ L(fact.label) }}</dt><dd>{{ L(fact.value) }}</dd></div>
               </dl>
-              <div class="cw-info-foot"><RouterLink to="/cuvuk/kemirkent">Kemirkent</RouterLink> · {{ tr ? 'Karakter arşivi' : 'Character archive' }}</div>
+              <figure v-if="article.slug === 'cuvuk'" class="cw-portrait cw-variant"><img src="/cuvuk/characters/cuvuk-kok.svg" :alt="tr ? 'Çuvuk, KÖK görünümü' : 'Çuvuk, KÖK appearance'" width="240" height="240" loading="lazy" /><figcaption><RouterLink to="/cuvuk/kok">{{ tr ? 'KÖK görünümü' : 'KÖK appearance' }}</RouterLink></figcaption></figure>
+              <div class="cw-info-foot"><RouterLink to="/cuvuk/kemirkent">Kemirkent</RouterLink> · {{ article.group === 'characters' ? (tr ? 'Karakter arşivi' : 'Character archive') : (tr ? 'Kurum arşivi' : 'Institution archive') }}</div>
             </aside>
             <nav class="cw-toc" :aria-label="tr ? 'İçindekiler' : 'Contents'">
               <strong>{{ tr ? 'İçindekiler' : 'Contents' }}</strong>
@@ -68,7 +70,7 @@
               </RouterLink>
             </div>
             <div v-else class="cw-index">
-              <div v-for="a in cuvukArticles.filter(a => a.group === group.id)" :key="a.slug" class="cw-index-row"><RouterLink :to="'/cuvuk/' + a.slug">{{ L(a.title) }}</RouterLink><span>{{ L(a.summary) }}</span></div>
+              <div v-for="a in cuvukArticles.filter(a => a.group === group.id)" :key="a.slug" class="cw-index-row"><RouterLink :to="'/cuvuk/' + a.slug" class="cw-index-link"><img v-if="a.slug === 'kok'" src="/cuvuk/kok.svg" alt="" width="32" height="36" />{{ L(a.title) }}</RouterLink><span>{{ L(a.summary) }}</span></div>
             </div>
           </section>
           <p class="cw-note">{{ tr ? 'Arşiv yaşayan bir kaynaktır. Kesinleşmiş bilgiler ile yorumlar ve geliştirme taslakları ayrı tutulur.' : 'The archive is a living resource. Established information is kept distinct from interpretations and development concepts.' }}</p>
@@ -86,7 +88,7 @@ import { cuvukArticles, cuvukGroups, cuvukIndex, getCuvukArticle } from '../cont
 const route = useRoute()
 const query = ref('')
 const portraitSlugs = new Set(['cuvuk','pacos','kurnik','keleya','fikfik','kirtik','moshi','bambuzor','gidik'])
-const portrait = slug => portraitSlugs.has(slug) ? '/cuvuk/characters/' + slug + '.svg' : null
+const portrait = slug => slug === 'kok' ? '/cuvuk/kok.svg' : portraitSlugs.has(slug) ? '/cuvuk/characters/' + slug + '.svg' : null
 const tr = computed(() => locale.value === 'tr')
 const L = value => value?.[locale.value] ?? value?.tr ?? ''
 const article = computed(() => getCuvukArticle(route.params.slug))
