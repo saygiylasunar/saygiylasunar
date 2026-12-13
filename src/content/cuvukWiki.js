@@ -28,8 +28,8 @@ export const cuvukArticles = [
           "en": "From Dam to Kemirkent"
         },
         "body": {
-          "tr": "Segmentasyon sonrasında şehir dışındaki kamplar ve yeni ittifak, anlatının yeniden kuruluş evresini oluşturur. Birleşik hikâye bağlamında bu evre, eski merkezî düzenden daha geniş bir kent kimliğine geçiştir. Kemirkent, Dam’ın geçmişini silmek yerine onu devralan ve sonuçlarıyla yüzleşen yerleşim olarak gelişir. Resmî isim değişikliği, yönetim biçimi ve kuruluş tarihi henüz belirlenmemiştir.",
-          "en": "After Segmentation, the camps outside the city and the new alliance form the narrative’s reconstruction phase. In the unified story, this phase marks a transition from the old centralised order to a broader urban identity. Kemirkent develops as a settlement that inherits Dam’s past and confronts its consequences rather than erasing it. The formal renaming, form of government and founding date remain unspecified."
+          "tr": "Segmentasyon sonrasında şehir dışındaki kamplar ve yeni ittifak, yeniden kuruluşun temelini oluşturur. Kemirkent, Dam’ın tarihsel mirasını devralarak ortak bir kent düzeni geliştirir. Birleşik anlatının göreli takviminde bu düzenin başlangıcı Yeniden Kuruluş Yılı 0 (YK 0) olarak adlandırılır. Kesin miladi tarih atanmamıştır.",
+          "en": "After Segmentation, the camps outside the city and the new alliance form the basis of reconstruction. Kemirkent inherits Dam’s historical legacy and develops a common civic order. The unified narrative labels the beginning of this order Reconstruction Year 0 (RY 0). No Gregorian date is assigned."
         }
       },
       {
@@ -71,7 +71,10 @@ export const cuvukArticles = [
       "kronoloji",
       "segmentasyon",
       "cografya",
-      "sinir"
+      "sinir",
+      "yeniden-kurulus",
+      "dalgavuklar",
+      "kemirkent-hospital"
     ]
   },
   {
@@ -154,8 +157,8 @@ export const cuvukArticles = [
           "en": "The Kemirkent and KÖK era"
         },
         "body": {
-          "tr": "Şehir dışındaki kamplar ve yeni ittifak, Çuvuk’un teknik bilgi ile toplumsal sorumluluğu yeniden bir araya getirdiği döneme geçişi temsil eder. Sonraki Kemirkent anlatılarında mühendislik, güvenlik ve saha görevleri aynı karakter çizgisinde buluşur. KÖK ile ilişkisi böylece önceki yaşamından kopuk bir kostüm değişikliği değil, anlatısal gelişimin devamıdır. Kesin rütbesi ve kuruma katılma tarihi henüz sabitlenmemiştir.",
-          "en": "The camps outside the city and the new alliance mark a transition in which Çuvuk brings technical knowledge and social responsibility together again. Later Kemirkent stories unite engineering, security and field assignments within the same character arc. His association with KÖK is thus a continuation of narrative development rather than a costume change disconnected from his past. His exact rank and date of entry remain unspecified."
+          "tr": "Kamplar ve yeni ittifak, Çuvuk’un mühendislik bilgisi ile toplumsal sorumluluğu yeniden bir araya getirdiği dönemi temsil eder. Birleşik anlatıda KÖK dönemindeki işlevi saha mühendisi ve ekip sorumlusu olarak belirlenmiştir. Bu, eski bakım mühendisi kimliğinin devamıdır; askerî rütbe yerine işlevsel görev tanımı kullanılır.",
+          "en": "The camps and new alliance mark the period in which Çuvuk brings engineering knowledge and social responsibility together again. In the unified narrative his KÖK role is field engineer and team lead. This extends his former maintenance engineer identity; a functional role is used rather than a military rank."
         }
       }
     ],
@@ -167,7 +170,9 @@ export const cuvukArticles = [
       "segmentasyon",
       "kronoloji",
       "veri-mezarligi",
-      "arinma"
+      "arinma",
+      "yeniden-kurulus",
+      "dalgavuklar"
     ]
   },
   {
@@ -274,8 +279,8 @@ export const cuvukArticles = [
           "en": "Mission and narrative"
         },
         "body": {
-          "tr": "KÖK anlatılarında saha görevleri, istihbarat, teknolojik çevreler, disiplin, mühendislik ve görev dışındaki yaşam işlenir. Kurumun SİNİR’in doğrudan halefi olduğu varsayılmaz; hukuki statüsü, hiyerarşisi, kuruluş kadrosu ve kesin kuruluş tarihi açık bırakılmıştır.",
-          "en": "KÖK stories explore field assignments, intelligence, technological environments, discipline, engineering and life outside duty. The organisation is not assumed to be SİNİR’s direct successor; its legal status, hierarchy, founding personnel and exact founding date remain open."
+          "tr": "KÖK, yeni kent düzeninin güvenliği, saha koordinasyonu ve kritik altyapının sürekliliği bağlamında faaliyet gösterir. SİNİR’in teknik mirasından yararlanır fakat onun doğrudan yeniden adlandırılmış biçimi değildir. Çuvuk saha mühendisliği ve ekip sorumluluğu ile bu dönemde yer alır. Kesin askeri rütbe ve kuruluş kadrosu henüz belirlenmemiştir.",
+          "en": "KÖK operates within the new city's security, field coordination and critical infrastructure continuity. It draws on SİNİR’s technical legacy but is not simply its renamed form. Çuvuk participates through field engineering and team responsibility. Exact military rank and founding personnel remain unspecified."
         }
       }
     ],
@@ -286,7 +291,11 @@ export const cuvukArticles = [
       "dam",
       "segmentasyon",
       "sinir",
-      "kronoloji"
+      "kronoloji",
+      "yeniden-kurulus",
+      "dalgavuklar",
+      "kurnik",
+      "vizzik"
     ]
   },
   {
@@ -301,6 +310,16 @@ export const cuvukArticles = [
       "en": "An important companion of Çuvuk during the Dam era and a participant in the records crisis."
     },
     "sections": [
+      {
+        "title": {
+          "tr": "Kimlik ve görsel kanon",
+          "en": "Identity and visual canon"
+        },
+        "body": {
+          "tr": "Paços, dişi, Scottish Fold esintili bir kedimsi ve tekno-terzidir. Gri yuvarlak yüzü, kıvrık kulakları, kehribar gözleri ve üç renkli zil kolyesi ayırt edici özellikleridir.",
+          "en": "Paços is a female Scottish Fold-inspired feline and techno-tailor. Her rounded grey face, folded ears, amber eyes and three-colour bell necklace are identifying features."
+        }
+      },
       {
         "title": {
           "tr": "Dam dönemindeki rolü",
@@ -328,7 +347,30 @@ export const cuvukArticles = [
       "lore",
       "kronoloji",
       "dam",
-      "segmentasyon"
+      "segmentasyon",
+      "dalgavuklar"
+    ],
+    "facts": [
+      {
+        "label": {
+          "tr": "Tür",
+          "en": "Species"
+        },
+        "value": {
+          "tr": "Scottish Fold esintili kedimsi",
+          "en": "Scottish Fold-inspired feline"
+        }
+      },
+      {
+        "label": {
+          "tr": "Meslek",
+          "en": "Profession"
+        },
+        "value": {
+          "tr": "Tekno-terzi",
+          "en": "Techno-tailor"
+        }
+      }
     ]
   },
   {
@@ -382,6 +424,16 @@ export const cuvukArticles = [
           "tr": "Bu wiki, kamuya açık temel evren bilgilerini derler. Henüz belirlenmemiş ayrıntılar kesin gerçekler gibi yazılmaz; yorumlar, geliştirme taslakları ve alternatif anlatılar kendi bağlamlarıyla ayrılır.",
           "en": "This wiki collects the public foundations of the universe. Unsettled details are not presented as established facts; interpretations, development concepts and alternate narratives are distinguished by context."
         }
+      },
+      {
+        "title": {
+          "tr": "Editoryal ayrım",
+          "en": "Editorial distinction"
+        },
+        "body": {
+          "tr": "Karakterlerin önceki mesleki ve görsel tanımları korunur. ARINMA’nın kriz programı tanımı, Veri Mezarlığı’nın arşiv modeli, YK 0 takvimi, KÖK’ün kurumsal kökeni ve Çuvuk’un işlevsel görevi, mevcut anlatıyı birleştirmek için eklenen yeni kurgu kararlarıdır. Bu kararlar eski konuşmalardan birebir aktarım olarak sunulmaz.",
+          "en": "Earlier professional and visual character definitions are retained. ARINMA’s crisis-programme definition, the Data Graveyard archive model, RY 0 calendar, KÖK’s institutional origins and Çuvuk’s functional role are new fictional decisions added to unify the narrative. They are not presented as verbatim material from earlier discussions."
+        }
       }
     ],
     "related": [
@@ -391,7 +443,9 @@ export const cuvukArticles = [
       "cuvukverse",
       "kronoloji",
       "segmentasyon",
-      "kok"
+      "kok",
+      "dalgavuklar",
+      "yeniden-kurulus"
     ]
   },
   {
@@ -492,8 +546,8 @@ export const cuvukArticles = [
           "en": "V. Kemirkent and KÖK"
         },
         "body": {
-          "tr": "Yeniden kuruluşla birlikte eski barajın teknik mirası ve çevresindeki yerleşimler yeni bir kent anlatısında birleşir. KÖK, sonraki dönemin güvenlik ve saha görevlerini temsil eder. Çuvuk’un mühendislik ve güvenlik kimlikleri böylece aynı tarihsel çizgide devam eder. Bu bağlantı yeni anlatı sentezidir; kesin yıllar, kurucu kişiler ve kurumlar arası devir henüz belirlenmemiştir.",
-          "en": "With reconstruction, the technical legacy of the old dam and the surrounding settlements converge in a new urban narrative. KÖK represents security and field assignments in the subsequent era. Çuvuk’s engineering and security identities thus continue along one historical arc. This connection is the new narrative synthesis; exact years, founders and institutional succession remain unspecified."
+          "tr": "Yeniden Kuruluş Yılı 0, ortak kent düzeninin başlangıcını ifade eder. Eski Dam’ın teknik mirası korunur, KÖK ise sonraki dönemde saha güvenliği ve koordinasyon için ayrı bir kurum olarak gelişir. Çuvuk’un saha mühendisliği ve ekip sorumluluğu, önceki bakım mühendisi kimliğinin devamıdır. Bu yeni anlatı sentezinde kesin yıllar ve kurucu kadrolar atanmamıştır.",
+          "en": "Reconstruction Year 0 marks the beginning of the common civic order. The technical legacy of old Dam is preserved, while KÖK subsequently develops as a separate institution for field security and coordination. Çuvuk’s field engineering and team responsibility extend his earlier maintenance engineer identity. Exact years and founding personnel are not assigned in this new synthesis."
         }
       }
     ],
@@ -505,7 +559,10 @@ export const cuvukArticles = [
       "arinma",
       "segmentasyon",
       "kemirkent",
-      "kok"
+      "kok",
+      "yeniden-kurulus",
+      "dalgavuklar",
+      "bocci"
     ],
     "events": [
       {
@@ -705,6 +762,16 @@ export const cuvukArticles = [
           "tr": "Yanlış mezar, tünel kazası ve örtbas şüphesinin ardından kayıtların güvenilirliğini sorgulatan bir olaydır. Daha sonraki log manipülasyonu ile birlikte hafıza, kurumsal bilgi ve gerçeğe erişim temalarını güçlendirir. Mezarlığın teknik işleyişi ve yanlış mezarın kesin içeriği henüz ayrıntılandırılmamıştır.",
           "en": "Following the tunnel accident and suspected concealment, the wrong grave raises questions about the reliability of records. Together with the later manipulation of logs, it reinforces themes of memory, institutional knowledge and access to truth. The graveyard’s technical operation and the precise contents of the wrong grave remain unspecified."
         }
+      },
+      {
+        "title": {
+          "tr": "Arşiv modeli",
+          "en": "Archive model"
+        },
+        "body": {
+          "tr": "Birleşik anlatıda Veri Mezarlığı, eski sisteme ait erişim dışı kayıtların, yedeklerin ve kayıp hafıza izlerinin bir arada tutulduğu arşiv olarak yorumlanır. Yanlış mezar, bir kaydın ait olması gereken kimlikle uyuşmamasıdır. Bu model yeni kurgusal açıklamadır; kaydın içeriği ve sorumlu kişi açıklanmış değildir.",
+          "en": "In the unified narrative, the Data Graveyard is interpreted as an archive of inaccessible records, backups and traces of lost memory from the old system. The wrong grave is a mismatch between a record and its expected identity. This model is a new fictional explanation; the contents and person responsible are not disclosed."
+        }
       }
     ],
     "related": [
@@ -742,8 +809,8 @@ export const cuvukArticles = [
           "en": "Historical distinction from KÖK"
         },
         "body": {
-          "tr": "SİNİR eski Dam düzeninin kontrol ve teknoloji ekseninde; KÖK ise birleşik anlatıda sonraki Kemirkent döneminin güvenlik ve saha görevleri ekseninde ele alınır. Aralarında doğrudan kurumsal devir veya hiyerarşik bağ kurulmuş değildir. SİNİR’in ARINMA ile kesin ilişkisi de açık bırakılmıştır.",
-          "en": "SİNİR belongs to the old Dam order’s control and technology axis; KÖK belongs to security and field assignments in the later Kemirkent era in the unified narrative. No direct institutional succession or hierarchical connection is established. SİNİR’s exact relationship with ARINMA also remains open."
+          "tr": "Birleşik anlatıda SİNİR’in teknik birikimi ve altyapı kayıtları yeni kent tarafından devralınır. KÖK ise bu mirastan yararlanabilen, ancak güvenlik ve saha koordinasyonu için ayrıca gelişen bir kurumdur. SİNİR ile ARINMA arasındaki emir ilişkisi belirlenmiş değildir.",
+          "en": "In the unified narrative, SİNİR’s technical knowledge and infrastructure records are inherited by the new city. KÖK can draw on that legacy but develops separately for security and field coordination. The command relationship between SİNİR and ARINMA is not established."
         }
       }
     ],
@@ -751,7 +818,8 @@ export const cuvukArticles = [
       "dam",
       "arinma",
       "kok",
-      "kemirkent"
+      "kemirkent",
+      "yeniden-kurulus"
     ]
   },
   {
@@ -778,12 +846,12 @@ export const cuvukArticles = [
       },
       {
         "title": {
-          "tr": "Sınırlar",
-          "en": "Limits"
+          "tr": "Birleşik anlatıdaki tanım",
+          "en": "Definition in the unified narrative"
         },
         "body": {
-          "tr": "Çuvuk bu gündem karşısında Segmentasyon çözümünü geliştirir. ARINMA’nın tam tanımı, yetki zinciri, teknik uygulaması ve SİNİR ile kurumsal ilişkisi henüz kesinleştirilmiş değildir.",
-          "en": "Çuvuk develops the Segmentation solution in response to this agenda. ARINMA’s exact definition, chain of authority, technical implementation and institutional relationship to SİNİR have not yet been established."
+          "tr": "ARINMA, Dam idaresinin kontrollü taşkın yoluyla mevcut düzeni korumak için gündeme aldığı kriz programının kod adı olarak konumlandırılır. Çuvuk, programın sunduğu ikilemi reddederek Segmentasyon’u geliştirir. Bu tanım yeni anlatı sentezidir; adın bir kısaltma olduğu veya SİNİR’in doğrudan emir verdiği iddia edilmez.",
+          "en": "ARINMA is positioned as the codename of a crisis programme considered by Dam’s administration to preserve the existing order through a controlled flood. Çuvuk rejects the programme’s dilemma and develops Segmentation. This is a new narrative synthesis; the name is not assumed to be an acronym, nor is SİNİR asserted to have issued direct orders."
         }
       }
     ],
@@ -842,6 +910,636 @@ export const cuvukArticles = [
       "dam",
       "kronoloji",
       "kok"
+    ]
+  },
+  {
+    "slug": "kurnik",
+    "group": "characters",
+    "title": {
+      "tr": "Kurnik",
+      "en": "Kurnik"
+    },
+    "summary": {
+      "tr": "Erkek tilki; Hava savunma ve mobil teknoloji uzmanı.",
+      "en": "Male fox; Air defence and mobile technology specialist."
+    },
+    "facts": [
+      {
+        "label": {
+          "tr": "Tür",
+          "en": "Species"
+        },
+        "value": {
+          "tr": "Erkek tilki",
+          "en": "Male fox"
+        }
+      },
+      {
+        "label": {
+          "tr": "Rol",
+          "en": "Role"
+        },
+        "value": {
+          "tr": "Hava savunma ve mobil teknoloji uzmanı",
+          "en": "Air defence and mobile technology specialist"
+        }
+      }
+    ],
+    "sections": [
+      {
+        "title": {
+          "tr": "Kimlik ve meslek",
+          "en": "Identity and profession"
+        },
+        "body": {
+          "tr": "Kurnik, Dalgavuklar topluluğunun hava savunma ve mobil teknoloji alanında uzmanlaşan tilki karakteridir. Teknik ve taktik konulara yatkınlığıyla grubun mühendislik yönünü tamamlar.",
+          "en": "Kurnik is the fox character of the Dalgavuklar group specialising in air defence and mobile technology. His technical and tactical interests complement the group's engineering side."
+        }
+      }
+    ],
+    "related": [
+      "dalgavuklar",
+      "kemirkent",
+      "cuvuk",
+      "kok"
+    ]
+  },
+  {
+    "slug": "keleya",
+    "group": "characters",
+    "title": {
+      "tr": "Keleya",
+      "en": "Keleya"
+    },
+    "summary": {
+      "tr": "Dişi aksolotl; Muhabir ve saha iletişimi.",
+      "en": "Female axolotl; Reporter and field communications."
+    },
+    "facts": [
+      {
+        "label": {
+          "tr": "Tür",
+          "en": "Species"
+        },
+        "value": {
+          "tr": "Dişi aksolotl",
+          "en": "Female axolotl"
+        }
+      },
+      {
+        "label": {
+          "tr": "Rol",
+          "en": "Role"
+        },
+        "value": {
+          "tr": "Muhabir ve saha iletişimi",
+          "en": "Reporter and field communications"
+        }
+      }
+    ],
+    "sections": [
+      {
+        "title": {
+          "tr": "Kimlik ve meslek",
+          "en": "Identity and profession"
+        },
+        "body": {
+          "tr": "Keleya, naif, içten ve neşeli bir aksolotldur. Muhabirlik, saha iletişimi ve sosyal medya alanlarıyla ilişkilidir. Gündelik Kemirkent yaşamı ile saha anlatıları arasında iletişim kuran karakterlerden biridir.",
+          "en": "Keleya is a cheerful, sincere and gentle axolotl associated with reporting, field communications and social media. She connects everyday Kemirkent life with stories from the field."
+        }
+      },
+      {
+        "title": {
+          "tr": "Görsel kanon",
+          "en": "Visual canon"
+        },
+        "body": {
+          "tr": "Pembe yuvarlak yüz, üç kollu mor-lila dış solungaçlar, iri parlak gözler, üç burun çili ve açık gülümseme. Mavi-lila kapüşon, headset ve mikrofon iletişim temalı tasarımlarında yer alabilir.",
+          "en": "A round pink face, three-branched lilac-purple external gills, large bright eyes, three nose freckles and an open smile. A blue-lilac hood, headset and microphone may appear in communications-themed designs."
+        }
+      }
+    ],
+    "related": [
+      "dalgavuklar",
+      "kemirkent",
+      "cuvuk"
+    ]
+  },
+  {
+    "slug": "fikfik",
+    "group": "characters",
+    "title": {
+      "tr": "Fikfik",
+      "en": "Fikfik"
+    },
+    "summary": {
+      "tr": "Erkek beyaz tavşan; Diş hekimi / dişçibaşı.",
+      "en": "Male white rabbit; Dentist / chief dentist."
+    },
+    "facts": [
+      {
+        "label": {
+          "tr": "Tür",
+          "en": "Species"
+        },
+        "value": {
+          "tr": "Erkek beyaz tavşan",
+          "en": "Male white rabbit"
+        }
+      },
+      {
+        "label": {
+          "tr": "Rol",
+          "en": "Role"
+        },
+        "value": {
+          "tr": "Diş hekimi / dişçibaşı",
+          "en": "Dentist / chief dentist"
+        }
+      }
+    ],
+    "sections": [
+      {
+        "title": {
+          "tr": "Kimlik ve meslek",
+          "en": "Identity and profession"
+        },
+        "body": {
+          "tr": "Fikfik, mesleğinde uzman ve ciddi bir diş hekimidir. Kemirkent Hospital sahnelerinde beyaz önlüğüyle görülür. Sağlık ve dişçilik anlatılarının merkezindeki karakterlerdendir.",
+          "en": "Fikfik is a serious and skilled dentist. He appears in a white coat in Kemirkent Hospital scenes and is central to healthcare and dentistry stories."
+        }
+      },
+      {
+        "title": {
+          "tr": "Görsel bağlam",
+          "en": "Visual context"
+        },
+        "body": {
+          "tr": "Beyaz tavşan formu, beyaz önlük, koyu turkuaz-antrasit renkler ve sınırlı turuncu ayrıntılar hastane tasarımlarında kullanılır.",
+          "en": "A white rabbit form, white coat, dark turquoise and charcoal colours, and restrained orange details are used in hospital designs."
+        }
+      }
+    ],
+    "related": [
+      "dalgavuklar",
+      "kemirkent",
+      "cuvuk",
+      "kirtik",
+      "kemirkent-hospital"
+    ]
+  },
+  {
+    "slug": "kirtik",
+    "group": "characters",
+    "title": {
+      "tr": "Kırtık",
+      "en": "Kırtık"
+    },
+    "summary": {
+      "tr": "Erkek sırtlan; Dişçi kalfası.",
+      "en": "Male hyena; Dental assistant."
+    },
+    "facts": [
+      {
+        "label": {
+          "tr": "Tür",
+          "en": "Species"
+        },
+        "value": {
+          "tr": "Erkek sırtlan",
+          "en": "Male hyena"
+        }
+      },
+      {
+        "label": {
+          "tr": "Rol",
+          "en": "Role"
+        },
+        "value": {
+          "tr": "Dişçi kalfası",
+          "en": "Dental assistant"
+        }
+      }
+    ],
+    "sections": [
+      {
+        "title": {
+          "tr": "Kimlik ve meslek",
+          "en": "Identity and profession"
+        },
+        "body": {
+          "tr": "Kırtık, Fikfik’in mesleki çevresindeki dişçi kalfasıdır. Daha rahat ve mizahi tutumu, Fikfik’in ciddi uzman kimliğiyle karşıtlık oluşturur.",
+          "en": "Kırtık is a dental assistant in Fikfik’s professional circle. His more relaxed and humorous manner contrasts with Fikfik’s serious specialist identity."
+        }
+      }
+    ],
+    "related": [
+      "dalgavuklar",
+      "kemirkent",
+      "cuvuk",
+      "fikfik",
+      "kemirkent-hospital"
+    ]
+  },
+  {
+    "slug": "moshi",
+    "group": "characters",
+    "title": {
+      "tr": "Moshi",
+      "en": "Moshi"
+    },
+    "summary": {
+      "tr": "Erkek British Shorthair kedi; Ofis çalışanı.",
+      "en": "Male British Shorthair cat; Office worker."
+    },
+    "facts": [
+      {
+        "label": {
+          "tr": "Tür",
+          "en": "Species"
+        },
+        "value": {
+          "tr": "Erkek British Shorthair kedi",
+          "en": "Male British Shorthair cat"
+        }
+      },
+      {
+        "label": {
+          "tr": "Rol",
+          "en": "Role"
+        },
+        "value": {
+          "tr": "Ofis çalışanı",
+          "en": "Office worker"
+        }
+      }
+    ],
+    "sections": [
+      {
+        "title": {
+          "tr": "Kimlik ve meslek",
+          "en": "Identity and profession"
+        },
+        "body": {
+          "tr": "Moshi, Dalgavuklar’ın ofis yaşamı ve bürokrasiyle ilişkili karakteridir. Sessiz gözlemci ve düzenli çalışma ortamlarına yatkın bir kişilikle tasarlanmıştır.",
+          "en": "Moshi represents office life and bureaucracy among the Dalgavuklar. He was conceived as a quiet observer suited to structured work environments."
+        }
+      }
+    ],
+    "related": [
+      "dalgavuklar",
+      "kemirkent",
+      "cuvuk"
+    ]
+  },
+  {
+    "slug": "bambuzor",
+    "group": "characters",
+    "title": {
+      "tr": "Bambuzor",
+      "en": "Bambuzor"
+    },
+    "summary": {
+      "tr": "Erkek panda; İş bitirici; balıkçılık temalı anlatılar.",
+      "en": "Male panda; Fixer; fishing-themed stories."
+    },
+    "facts": [
+      {
+        "label": {
+          "tr": "Tür",
+          "en": "Species"
+        },
+        "value": {
+          "tr": "Erkek panda",
+          "en": "Male panda"
+        }
+      },
+      {
+        "label": {
+          "tr": "Rol",
+          "en": "Role"
+        },
+        "value": {
+          "tr": "İş bitirici; balıkçılık temalı anlatılar",
+          "en": "Fixer; fishing-themed stories"
+        }
+      }
+    ],
+    "sections": [
+      {
+        "title": {
+          "tr": "Kimlik ve meslek",
+          "en": "Identity and profession"
+        },
+        "body": {
+          "tr": "Bambuzor, grubun pratik işlerini sonuçlandıran, sessiz fakat etkili panda karakteridir. Balıkçı kimliği daha sonraki oyun ve görsel tasarımlarında ayrıca işlenmiştir.",
+          "en": "Bambuzor is a quiet but effective panda who gets practical work done for the group. A fishing identity has also appeared in later game and visual designs."
+        }
+      }
+    ],
+    "related": [
+      "dalgavuklar",
+      "kemirkent",
+      "cuvuk"
+    ]
+  },
+  {
+    "slug": "gidik",
+    "group": "characters",
+    "title": {
+      "tr": "Gıdık",
+      "en": "Gıdık"
+    },
+    "summary": {
+      "tr": "Dişi kuğu; Sunucu ve röportajcı.",
+      "en": "Female swan; Presenter and interviewer."
+    },
+    "facts": [
+      {
+        "label": {
+          "tr": "Tür",
+          "en": "Species"
+        },
+        "value": {
+          "tr": "Dişi kuğu",
+          "en": "Female swan"
+        }
+      },
+      {
+        "label": {
+          "tr": "Rol",
+          "en": "Role"
+        },
+        "value": {
+          "tr": "Sunucu ve röportajcı",
+          "en": "Presenter and interviewer"
+        }
+      }
+    ],
+    "sections": [
+      {
+        "title": {
+          "tr": "Kimlik ve meslek",
+          "en": "Identity and profession"
+        },
+        "body": {
+          "tr": "Gıdık, sunuculuk ve röportaj temalı sahnelerde kullanılan kuğu karakteridir. Pembe mikrofon, bu sahnelerdeki ayırt edici araçlarından biridir. Eski ana kronolojideki rolü belirlenmiş değildir.",
+          "en": "Gıdık is a swan character used in presenter and interview scenes. A pink microphone is a distinctive prop in these scenes. Her role in the original main chronology is not established."
+        }
+      }
+    ],
+    "related": [
+      "dalgavuklar",
+      "kemirkent",
+      "cuvuk",
+      "keleya"
+    ]
+  },
+  {
+    "slug": "vizzik",
+    "group": "characters",
+    "title": {
+      "tr": "Vızzık / Balpetek",
+      "en": "Vızzık / Balpetek"
+    },
+    "summary": {
+      "tr": "Bal arısı; Lojistik ve koruyucu karakter.",
+      "en": "Honeybee; Logistics and protective character."
+    },
+    "facts": [
+      {
+        "label": {
+          "tr": "Tür",
+          "en": "Species"
+        },
+        "value": {
+          "tr": "Bal arısı",
+          "en": "Honeybee"
+        }
+      },
+      {
+        "label": {
+          "tr": "Rol",
+          "en": "Role"
+        },
+        "value": {
+          "tr": "Lojistik ve koruyucu karakter",
+          "en": "Logistics and protective character"
+        }
+      }
+    ],
+    "sections": [
+      {
+        "title": {
+          "tr": "Kimlik ve meslek",
+          "en": "Identity and profession"
+        },
+        "body": {
+          "tr": "Vızzık, Balpetek adıyla da anılan, sıcak, yaşam enerjisi yüksek ve koruyucu bir arı karakteridir. Lojistik, rota ve iletişim temalarında yer alır. Çiçek tacı, bal-altın renkleri ve tüylü tombak biçimi görsel kimliğinin parçalarıdır.",
+          "en": "Vızzık, also known as Balpetek, is a warm, lively and protective bee character. She appears in logistics, routing and communications themes. A floral crown, honey-gold colours and a fluffy rounded form are parts of her visual identity."
+        }
+      }
+    ],
+    "related": [
+      "dalgavuklar",
+      "kemirkent",
+      "cuvuk",
+      "kok"
+    ]
+  },
+  {
+    "slug": "bocci",
+    "group": "characters",
+    "title": {
+      "tr": "Bocci / Cocci",
+      "en": "Bocci / Cocci"
+    },
+    "summary": {
+      "tr": "Uğur böceği; Finans, birikim ve grafikler.",
+      "en": "Ladybird; Finance, savings and charts."
+    },
+    "facts": [
+      {
+        "label": {
+          "tr": "Tür",
+          "en": "Species"
+        },
+        "value": {
+          "tr": "Uğur böceği",
+          "en": "Ladybird"
+        }
+      },
+      {
+        "label": {
+          "tr": "Rol",
+          "en": "Role"
+        },
+        "value": {
+          "tr": "Finans, birikim ve grafikler",
+          "en": "Finance, savings and charts"
+        }
+      }
+    ],
+    "sections": [
+      {
+        "title": {
+          "tr": "Kimlik ve meslek",
+          "en": "Identity and profession"
+        },
+        "body": {
+          "tr": "Bocci, kendinden emin ve rahat ifadeli uğur böceği karakteridir. Finans, birikim ve borsa temalarıyla ilişkilidir. Eski N6 kaydında Cocci’nin grafikleri adı geçer; iki ad aynı karakterin adlandırma varyantları olarak bu arşivde birlikte gösterilir. Bu eşleştirme yeni editoryal kabul olup eski kayıtlarda kesinleştirilmiş değildir.",
+          "en": "Bocci is a self-assured, relaxed ladybird character associated with finance, savings and markets. The original N6 record refers to Cocci’s graphs; the two names are grouped here as naming variants. This is a new editorial assumption, not a distinction established by the older records."
+        }
+      },
+      {
+        "title": {
+          "tr": "Görsel kanon",
+          "en": "Visual canon"
+        },
+        "body": {
+          "tr": "Kanonik baş arşivinde sol kanat yeşil, sağ kanat mercan kırmızısıdır; siyah benekler ve yarı kısık kendinden emin bakış korunur.",
+          "en": "In the canonical head archive, the left wing is green and the right wing coral red; black spots and the self-assured half-lidded gaze are retained."
+        }
+      }
+    ],
+    "related": [
+      "dalgavuklar",
+      "kemirkent",
+      "cuvuk",
+      "kronoloji",
+      "arinma"
+    ]
+  },
+  {
+    "slug": "dalgavuklar",
+    "group": "world",
+    "title": {
+      "tr": "Dalgavuklar",
+      "en": "Dalgavuklar"
+    },
+    "summary": {
+      "tr": "Meslekleri ve farklı kişilikleri bir araya getiren karakter topluluğu.",
+      "en": "An ensemble bringing together different professions and personalities."
+    },
+    "sections": [
+      {
+        "title": {
+          "tr": "Topluluk",
+          "en": "Ensemble"
+        },
+        "body": {
+          "tr": "Dalgavuklar, Çuvuk’un çevresinde mühendislik, teknoloji, iletişim, sağlık, ofis işleri ve diğer mesleki alanlardan karakterleri bir araya getiren topluluktur. Çuvuk lider ve mühendis; Paços tekno-terzi; Kurnik teknoloji uzmanı; Keleya muhabir; Fikfik dişçibaşı; Kırtık dişçi kalfası; Moshi ofisçi; Bambuzor iş bitiricidir.",
+          "en": "Dalgavuklar is an ensemble around Çuvuk drawing on engineering, technology, communications, healthcare, office work and other professions. Çuvuk is leader and engineer; Paços a techno-tailor; Kurnik a technology specialist; Keleya a reporter; Fikfik chief dentist; Kırtık a dental assistant; Moshi an office worker; and Bambuzor a fixer."
+        }
+      },
+      {
+        "title": {
+          "tr": "Tarihsel bağlantı",
+          "en": "Historical connection"
+        },
+        "body": {
+          "tr": "Özgün Dam kronolojisinde Dalgavuk toplantısı N7’de yer alır. Birleşik anlatı için toplantı, dağınık mesleki bilgi ve toplumsal bağların bir araya geldiği dönüm noktası olarak yorumlanır. Bu topluluğun tamamının toplantıda bulunduğu veya sonradan KÖK’e katıldığı varsayılmaz.",
+          "en": "The Dalgavuk meeting occurs at N7 in the original Dam chronology. For the unified story, it is interpreted as a point where distributed professional knowledge and social ties converge. The entire ensemble is not assumed to have attended the meeting or later joined KÖK."
+        }
+      }
+    ],
+    "related": [
+      "cuvuk",
+      "pacos",
+      "kurnik",
+      "keleya",
+      "fikfik",
+      "kirtik",
+      "moshi",
+      "bambuzor",
+      "kronoloji",
+      "bocci",
+      "vizzik",
+      "gidik",
+      "kok"
+    ]
+  },
+  {
+    "slug": "kemirkent-hospital",
+    "group": "world",
+    "title": {
+      "tr": "Kemirkent Hospital",
+      "en": "Kemirkent Hospital"
+    },
+    "summary": {
+      "tr": "Kemirkent’in sağlık ve dişçilik temalı hikâyelerinde yer alan kurum.",
+      "en": "An institution in Kemirkent’s healthcare and dentistry stories."
+    },
+    "sections": [
+      {
+        "title": {
+          "tr": "Anlatıdaki yeri",
+          "en": "Narrative role"
+        },
+        "body": {
+          "tr": "Kemirkent Hospital, Çuvuk’un yazıcı tamiri gibi gündelik mühendislik işleri ile Fikfik’in sağlık ve dişçilik kimliğini aynı ortamda buluşturan kurgusal hastanedir. Kuruluşu ve yönetim yapısı henüz tarihçelendirilmemiştir.",
+          "en": "Kemirkent Hospital is a fictional hospital bringing together Çuvuk’s everyday engineering work, such as printer repair, and Fikfik’s healthcare and dentistry identity. Its founding and management structure have not yet been dated."
+        }
+      }
+    ],
+    "related": [
+      "kemirkent",
+      "fikfik",
+      "kirtik",
+      "cuvuk"
+    ]
+  },
+  {
+    "slug": "yeniden-kurulus",
+    "group": "history",
+    "title": {
+      "tr": "Yeniden Kuruluş",
+      "en": "Reconstruction"
+    },
+    "summary": {
+      "tr": "Dam sonrası ittifaktan Kemirkent’in ortak kent düzenine geçiş.",
+      "en": "Transition from the post-Dam alliance to Kemirkent’s shared civic order."
+    },
+    "sections": [
+      {
+        "title": {
+          "tr": "Yeni ittifak ve ortak düzen",
+          "en": "New alliance and common order"
+        },
+        "body": {
+          "tr": "Yeni anlatı sentezinde N11’deki ittifak, Dam’ın kırılmasından sonra toplumsal yeniden kuruluşun çekirdeğidir. Kamplar ve eski yerleşim arasında ortak hizmetlerin yeniden kurulmasıyla Kemirkent kimliği gelişir. Kuruluş, tek bir kişinin zaferi değil, farklı mesleklerin ve toplulukların ortak çalışması olarak ele alınır.",
+          "en": "In the new narrative synthesis, the N11 alliance is the core of social reconstruction after Dam’s rupture. Kemirkent’s identity develops through the restoration of shared services between camps and the old settlement. Founding is framed as collective work across professions and communities rather than one individual's victory."
+        }
+      },
+      {
+        "title": {
+          "tr": "Takvim",
+          "en": "Calendar"
+        },
+        "body": {
+          "tr": "Kurgusal tarihçe için göreli bir başlangıç kabul edilir: Yeniden Kuruluş Yılı 0 (YK 0), Kemirkent’in ortak kent düzeninin başlangıcını ifade eder. Dam olayları bu başlangıcın öncesinde, KÖK’ün kurumsallaşması ise sonrasında konumlanır. Miladi karşılık ve olaylar arasındaki kesin süreler atanmamıştır.",
+          "en": "A relative starting point is adopted for the fictional chronology: Reconstruction Year 0 (RY 0) marks the beginning of Kemirkent’s shared civic order. Dam events precede it, and KÖK's institutional formation follows it. No Gregorian equivalent or exact intervals are assigned."
+        }
+      },
+      {
+        "title": {
+          "tr": "Kurumsal ayrım",
+          "en": "Institutional separation"
+        },
+        "body": {
+          "tr": "SİNİR’in teknik birikimi ve altyapı kayıtları yeniden kuruluş döneminin mirasıdır. KÖK ise yeni kent düzeninin saha güvenliği ve koordinasyon ihtiyacından gelişen ayrı bir oluşumdur; eski kurumu yalnızca yeniden adlandırmaz. Bu kurumsal bağlantı birleşik anlatı için yeni yazılmıştır.",
+          "en": "SİNİR’s technical knowledge and infrastructure records are inherited during reconstruction. KÖK is a separate organisation arising from the new city order’s field security and coordination needs; it is not merely a renaming of the former institution. This institutional connection is newly written for the unified narrative."
+        }
+      }
+    ],
+    "related": [
+      "kemirkent",
+      "dam",
+      "sinir",
+      "kok",
+      "kronoloji",
+      "segmentasyon",
+      "dalgavuklar"
     ]
   }
 ]
