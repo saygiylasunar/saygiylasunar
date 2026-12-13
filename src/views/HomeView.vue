@@ -42,6 +42,19 @@
             <b aria-hidden="true">↗</b>
           </RouterLink>
         </div>
+        <RouterLink class="home-cuvuk-entry" to="/cuvuk">
+          <div class="home-cuvuk-copy">
+            <span class="home-cuvuk-kicker">{{ locale === 'tr' ? 'Kurgusal evren · Ansiklopedi' : 'Fictional universe · Encyclopedia' }}</span>
+            <h3>{{ localize(cuvukIndex.title) }}</h3>
+            <p>{{ locale === 'tr' ? 'Dam’dan Kemirkent’e uzanan hikâyeler, karakterler ve kurumlar. Bir kunduzun mühendislik, macera ve yeniden kuruluş dünyası.' : 'Stories, characters and institutions from Dam to Kemirkent. A beaver’s world of engineering, adventure and reconstruction.' }}</p>
+            <span class="home-cuvuk-action">{{ locale === 'tr' ? 'Evreni keşfet' : 'Explore the universe' }} <span aria-hidden="true">→</span></span>
+            <small>{{ cuvukArticles.length }} {{ locale === 'tr' ? 'ansiklopedi maddesi' : 'encyclopedia articles' }}</small>
+          </div>
+          <div class="home-cuvuk-art" aria-hidden="true">
+            <img class="home-cuvuk-character" src="/cuvuk/illustrations/cuvuk.svg" alt="" width="220" height="220" />
+            <img class="home-cuvuk-insignia" src="/cuvuk/kok.svg" alt="" width="68" height="82" />
+          </div>
+        </RouterLink>
       </div>
     </section>
 
@@ -132,6 +145,7 @@ import { RouterLink } from 'vue-router'
 import ServiceCard from '../components/ServiceCard.vue'
 import ProjectCard from '../components/ProjectCard.vue'
 import { blogEntries } from '../lib/blog.js'
+import { cuvukArticles, cuvukIndex } from '../content/cuvukWiki.js'
 import { experience, projects, services, site } from '../lib/content.js'
 import { locale, localize } from '../lib/locale.js'
 
@@ -198,3 +212,43 @@ function formatDate(value) {
   }).format(new Date(value))
 }
 </script>
+
+<style scoped>
+.home-cuvuk-entry {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(140px, .36fr);
+  align-items: center;
+  gap: 18px;
+  margin-top: 20px;
+  padding: clamp(20px, 3.3vw, 38px);
+  overflow: hidden;
+  border: 1px solid #ffffff29;
+  border-radius: var(--radius-small, 14px);
+  background: radial-gradient(ellipse at 82% 45%, #638c7659, transparent 55%), linear-gradient(120deg, #19312e, #29544c);
+  color: #f2faf5;
+  text-decoration: none;
+  transition: box-shadow .18s, transform .18s;
+}
+.home-cuvuk-entry:hover { box-shadow: var(--shadow); transform: translateY(-2px); }
+.home-cuvuk-entry:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+.home-cuvuk-copy { min-width: 0; }
+.home-cuvuk-kicker { display: block; font: 600 .76rem/1.4 var(--font-chakra); letter-spacing: .06em; color: #bdddd0; text-transform: uppercase; }
+.home-cuvuk-copy h3 { margin: 9px 0 10px; font: 700 clamp(1.7rem, 3.4vw, 2.7rem)/1.15 var(--font-all-round); color: #fff; }
+.home-cuvuk-copy p { max-width: 58ch; margin: 0 0 18px; font: 400 .97rem/1.7 var(--font-exo); color: #deebe4; }
+.home-cuvuk-action { display: inline-flex; align-items: center; gap: 12px; padding: 9px 14px; border: 1px solid #d0e9db80; border-radius: 8px; background: #ffffff14; font: 700 .9rem/1.4 var(--font-quicksand); }
+.home-cuvuk-entry:hover .home-cuvuk-action { background: #ffffff26; }
+.home-cuvuk-copy small { display: block; margin-top: 10px; color: #bdddd0; font-size: .76rem; }
+.home-cuvuk-art { position: relative; min-width: 0; display: grid; place-items: center; align-self: stretch; }
+.home-cuvuk-character { width: min(100%, 220px); height: auto; object-fit: contain; filter: drop-shadow(0 10px 8px #0e211d80); }
+.home-cuvuk-insignia { position: absolute; width: clamp(36px, 6vw, 68px); height: auto; bottom: 0; right: 0; filter: drop-shadow(0 4px 5px #0e211d80); }
+@media(max-width: 520px) {
+  .home-cuvuk-entry { grid-template-columns: minmax(0, 1fr) 80px; gap: 8px; padding: 17px; }
+  .home-cuvuk-copy h3 { font-size: 1.55rem; }
+  .home-cuvuk-art { align-self: center; padding-bottom: 20px; }
+  .home-cuvuk-insignia { width: 28px; }
+  .home-cuvuk-copy p { font-size: .88rem; }
+}
+@media(prefers-reduced-motion: reduce) { .home-cuvuk-entry { transition: none; } .home-cuvuk-entry:hover { transform: none; } }
+</style>

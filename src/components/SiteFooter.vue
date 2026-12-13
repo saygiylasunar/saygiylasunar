@@ -18,6 +18,7 @@
         <div>
           <strong>{{ locale === 'tr' ? 'Yayınlar / Araçlar' : 'Publishing / Tools' }}</strong>
           <RouterLink to="/blog">Blog</RouterLink>
+          <RouterLink to="/cuvuk">{{ locale === 'tr' ? "Çuvuk’un Maceraları" : "Çuvuk’s Adventures" }}</RouterLink>
           <RouterLink to="/tools">{{ locale === 'tr' ? 'Araçlar' : 'Tools' }}</RouterLink>
           <RouterLink to="/ogg">ÖGG</RouterLink>
           <RouterLink to="/arsalar">{{ locale === 'tr' ? 'Arsalar' : 'Land' }}</RouterLink>

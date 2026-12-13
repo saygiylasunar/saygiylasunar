@@ -3,6 +3,7 @@ import { getProject, getService, site } from './content.js'
 import { getBlogEntry, blogEntries } from './blog.js'
 import { oggLessons } from '../content/oggLessonsFull.js'
 import { localize } from './locale.js'
+import { cuvukIndex, getCuvukArticle } from '../content/cuvukWiki.js'
 
 const SITE_URL = 'https://saygiylasunar.com'
 const SITE_NAME = 'Ersen Filiz · Saygıyla Sunar'
@@ -98,6 +99,14 @@ function staticRecord(route, localeValue) {
 
 function dynamicRecord(route, localeValue) {
   const homeName = localeValue === 'tr' ? 'Ana Sayfa' : 'Home'
+
+  if (route.name === 'cuvuk' || route.name === 'cuvuk-article') {
+    const entry = getCuvukArticle(route.params.slug) || cuvukIndex
+    const title = entry.title[localeValue] || entry.title.tr
+    const description = entry.summary[localeValue] || entry.summary.tr
+    return { title: route.name === 'cuvuk' ? title : title + ' · ' + (cuvukIndex.title[localeValue] || cuvukIndex.title.tr), description,
+      structured: { '@context': 'https://schema.org', '@type': route.name === 'cuvuk' ? 'CollectionPage' : 'WebPage', name: title, description, url: SITE_URL + route.path, inLanguage: localeValue, author: { '@id': PERSON_ID } } }
+  }
 
   if (route.name === 'project-detail') {
     const project = getProject(route.params.slug)

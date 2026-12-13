@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 400" role="img" aria-labelledby="title desc">
+  <title id="title">Çuvuk</title>
+  <desc id="desc">Huysuz bakışlı, boz kafa bantlı, hardal renkli yelekli kunduz. Özgün eğrisel vektör illüstrasyonu.</desc>
+  <defs>
+    <linearGradient id="fur" x1=".15" y1="0" x2=".85" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#D7964E"/><stop offset=".62" stop-color="#B87738"/><stop offset="1" stop-color="#8B5E34"/></linearGradient>
+    <linearGradient id="muzzle" x2=".2" y2="1"><stop stop-color="#F2E6C9"/><stop offset="1" stop-color="#D5AB70"/></linearGradient>
+    <linearGradient id="vest" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E5B34B"/><stop offset="1" stop-color="#B8822D"/></linearGradient>
+    <linearGradient id="band" x2="0" y2="1"><stop stop-color="#999688"/><stop offset="1" stop-color="#66685C"/></linearGradient>
+    <linearGradient id="pants" x2=".25" y2="1"><stop stop-color="#7C816C"/><stop offset="1" stop-color="#4E5A3F"/></linearGradient>
+    <linearGradient id="tail" x2="1" y2="1"><stop stop-color="#8B6947"/><stop offset="1" stop-color="#503926"/></linearGradient>
+    <clipPath id="tail-clip"><path d="M247 270 C285 255 332 270 334 314 C337 355 303 370 251 356 C227 350 220 329 229 306 Z"/></clipPath>
+    <clipPath id="vest-clip"><path d="M125 204 Q172 187 218 205 Q242 224 250 256 L254 315 Q180 330 101 316 L104 255 Q108 225 125 204 Z"/></clipPath>
+  </defs>
+  <g stroke="#3B2D26" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="180" cy="367" rx="136" ry="10" fill="#25342E" opacity=".14" stroke="none"/>
+    <g id="beaver-tail">
+      <path d="M247 270 C285 255 332 270 334 314 C337 355 303 370 251 356 C227 350 220 329 229 306 Z" fill="url(#tail)"/>
+      <g clip-path="url(#tail-clip)" stroke="#59432F" stroke-width="3" opacity=".85">
+        <path d="M221 280 L304 378 M240 264 L328 366 M261 256 L350 352 M285 254 L361 333 M217 324 L291 256 M229 348 L318 268 M249 370 L345 282 M281 378 L351 310" fill="none"/>
+      </g>
+      <path d="M264 277 Q312 272 324 301" stroke="#B28A5C" stroke-width="3" fill="none" opacity=".7"/>
+    </g>
+    <g id="boots">
+      <path d="M112 333 Q126 324 152 329 L159 353 Q155 365 111 361 Q97 359 98 351 Q99 340 112 333Z" fill="url(#fur)"/>
+      <path d="M201 329 Q222 323 239 336 Q254 347 248 357 Q236 365 199 361 Q192 358 193 348Z" fill="url(#fur)"/>
+      <path d="M113 350v7 M125 350v9 M207 350v9 M219 351v9" fill="none" stroke-width="3"/>
+    </g>
+    <g id="pants-shape">
+      <path d="M103 298 Q174 292 253 298 L249 338 Q231 348 192 340 L181 323 L163 341 Q125 347 103 335 Z" fill="url(#pants)"/>
+      <path d="M181 309V323 M108 329Q133 335 157 332 M197 332Q224 335 244 327" stroke="#484B40" fill="none" stroke-width="3"/>
+    </g>
+    <g id="arms">
+      <path d="M126 208 Q97 205 86 233 Q71 263 78 304 Q80 320 93 320 Q107 320 110 303 L132 247Z" fill="url(#fur)"/>
+      <path d="M215 208 Q239 202 253 228 Q273 262 269 302 Q268 319 254 321 Q241 322 235 309 L214 251Z" fill="url(#fur)"/>
+    </g>
+    <g id="sweater">
+      <path d="M125 204 Q172 187 218 205 Q242 224 250 256 L254 315 Q180 330 101 316 L104 255 Q108 225 125 204 Z" fill="url(#vest)"/>
+      <g clip-path="url(#vest-clip)" stroke="none">
+        <path d="M94 278 Q171 288 260 278 V292 Q174 302 94 292Z" fill="#7F8371"/>
+        <path d="M101 305 Q174 318 254 304 V319 H101Z" fill="#A87731" opacity=".5"/>
+      </g>
+      <path d="M126 210 Q173 243 218 210" fill="none" stroke="#8B5E34" stroke-width="4"/>
+      <g id="invader" transform="translate(139 250) scale(5.5)" fill="#514635" stroke="none">
+        <path d="M2 0H3V1H4V2H9V1H10V0H11V2H10V3H12V4H13V8H12V9H10V8H3V9H1V8H0V4H1V3H3V2H2Z M3 4V6H5V4Z M8 4V6H10V4Z" fill-rule="evenodd"/>
+        <path d="M4 9H6V10H4Z M8 9H10V10H8Z"/>
+      </g>
+    </g>
+    <path d="M85 246 Q78 280 82 303 Q87 319 97 314 L105 292" fill="none" stroke="#A16B39" stroke-width="3"/>
+    <path d="M253 243 Q264 278 261 303 Q258 315 252 313" fill="none" stroke="#A16B39" stroke-width="3"/>
+    <g id="head">
+      <path d="M109 82 Q88 72 91 50 Q94 29 114 30 Q136 31 144 54 L139 76Z" fill="url(#fur)"/>
+      <path d="M213 54 Q218 31 239 30 Q259 32 262 51 Q265 70 245 82 L218 76Z" fill="url(#fur)"/>
+      <path d="M105 48 Q118 41 128 57 L122 69 Q103 65 105 48Z M247 48 Q235 41 226 57 L232 69 Q252 64 247 48Z" fill="#976233" stroke="none"/>
+      <path d="M91 112 Q90 69 124 53 Q148 41 177 43 Q215 41 242 62 Q260 77 261 115 Q278 144 270 171 Q263 193 239 204 Q217 222 179 225 Q137 224 112 207 Q86 198 78 177 Q69 151 91 112Z" fill="url(#fur)"/>
+      <path d="M100 79 Q174 59 249 80 L257 105 Q177 93 93 106Z" fill="url(#band)"/>
+      <path d="M100 84 Q177 69 246 84" stroke="#C1BAA3" stroke-width="2.5" opacity=".7" fill="none"/>
+      <path d="M118 68 Q143 52 166 55" stroke="#E9B874" stroke-width="3.5" opacity=".8" fill="none"/>
+      <path d="M111 160 Q130 149 146 154 Q176 143 204 155 Q227 150 241 166 Q248 184 232 198 Q213 215 179 216 Q147 214 127 201 Q108 189 111 160Z" fill="url(#muzzle)" stroke="none"/>
+      <path d="M103 128 Q127 122 153 131 L151 142 Q149 158 131 159 Q113 159 108 145Z" fill="#FFF4D9" stroke-width="3"/>
+      <path d="M201 131 Q226 122 250 128 L245 146 Q239 161 222 159 Q205 158 203 145Z" fill="#FFF4D9" stroke-width="3"/>
+      <path d="M123 130 H145 V141 Q134 153 123 141Z M211 130 H233 V141 Q222 153 211 141Z" fill="#302C27" stroke="none"/>
+      <path d="M103 124 Q126 119 153 126 M201 126 Q227 119 250 124" fill="none" stroke="#4D3828" stroke-width="9"/>
+      <path d="M153 155 Q177 146 198 155 Q203 164 191 172 Q176 182 163 171 Q152 164 153 155Z" fill="#44372D" stroke-width="3"/>
+      <path d="M160 156 Q175 152 190 157" fill="none" stroke="#9F8060" stroke-width="2.6"/>
+      <path d="M176 176 V192 M159 200 Q176 185 194 200" fill="none" stroke-width="3.8"/>
+      <path d="M170 199 L170 207 Q176 210 181 207 L181 199" fill="#F2E6C9" stroke-width="2.2"/>
+      <path d="M104 171l10 2 M111 180l7 1 M240 171l9 -2 M239 180l7 -2" stroke="#996333" stroke-width="3" opacity=".7"/>
+    </g>
+  </g>
+</svg>
