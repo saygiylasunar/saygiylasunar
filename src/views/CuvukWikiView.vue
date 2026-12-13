@@ -70,8 +70,8 @@
               <RouterLink class="cw-intro-action" to="/cuvuk/cuvuk">{{ tr ? 'Çuvuk’u tanı' : 'Meet Çuvuk' }} <span aria-hidden="true">→</span></RouterLink>
             </div>
             <figure class="cw-holo-panel">
-              <img src="/cuvuk/illustrations/cuvuk-wireframe.svg" :alt="tr ? 'Çuvuk’un devre çizgileriyle oluşturulmuş holografik tasviri' : 'Holographic illustration of Çuvuk with circuit traces'" width="460" height="440" />
-              <figcaption><span>ÇUVUK / VECTOR</span><span>{{ tr ? 'Holografik görünüm' : 'Holographic view' }}</span></figcaption>
+              <img src="/cuvuk/illustrations/cuvuk-wireframe.svg" :alt="tr ? 'Çuvuk’un KÖK saha teçhizatlı holografik çizimi' : 'Holographic illustration of Çuvuk in KÖK field gear'" width="460" height="480" />
+              <figcaption><span>ÇUVUK / KÖK</span><span>{{ tr ? 'Saha görünümü' : 'Field appearance' }}</span></figcaption>
             </figure>
           </div>
           <section class="cw-section cw-about-universe">
