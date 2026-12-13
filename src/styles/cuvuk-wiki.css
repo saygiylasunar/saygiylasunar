@@ -155,3 +155,10 @@
 /* Editorial mascot: original scalable Bézier artwork, distinct from the pixel character archive. */
 .cw-welcome-art { max-height:285px; filter:drop-shadow(0 10px 12px #14221c25); }
 .cw-brand img { padding:3px; }
+
+/* Holographic editorial illustration. No filters or animation required. */
+.cw-universe-intro { grid-template-columns:minmax(0,1fr) minmax(160px,36%); }
+.cw-holo-panel { min-width:0; margin:0; border-radius:12px; overflow:hidden; background:radial-gradient(ellipse at center,#1c4541,#112826 75%); border:1px solid #477e70; box-shadow:inset 0 0 22px #3b968c22; }
+.cw-holo-panel img { display:block; width:100%; height:auto; }
+.cw-holo-panel figcaption { display:flex; flex-wrap:wrap; justify-content:space-between; gap:4px 10px; padding:9px 12px; border-top:1px solid #6bd5c43d; font:600 .68rem/1.4 var(--cw-tech); color:#a6e1d0; }
+@media(max-width:620px){.cw-universe-intro{grid-template-columns:minmax(0,1fr)}.cw-holo-panel{width:min(100%,320px);justify-self:center}}

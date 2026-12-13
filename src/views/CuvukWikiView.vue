@@ -69,7 +69,10 @@
               <p class="cw-intro">{{ tr ? 'Çuvuk’un Maceraları; mühendislik, görsel tasarım, edebiyat ve oyun geliştiriciliğini bir araya getiren, Ersen Filiz tarafından oluşturulmuş kurgusal bir anlatı evrenidir. İnsanların gündelik hayatını, mesleklerini, dostluklarını, çelişkilerini ve duygusal deneyimlerini hayvan karakterler üzerinden yeniden yorumlar. Mizah ile melankoli, teknoloji ile doğa, kişisel hikâyeler ile toplumsal meseleler aynı dünyada buluşur.' : 'Çuvuk’s Adventures is a fictional narrative universe created by Ersen Filiz, bringing together engineering, visual design, literature and game development. Through animal characters, it reinterprets everyday life, professions, friendships, contradictions and emotional experiences. Humour meets melancholy, technology meets nature, and personal stories meet social questions in the same world.' }}</p>
               <RouterLink class="cw-intro-action" to="/cuvuk/cuvuk">{{ tr ? 'Çuvuk’u tanı' : 'Meet Çuvuk' }} <span aria-hidden="true">→</span></RouterLink>
             </div>
-            <img class="cw-welcome-art" src="/cuvuk/illustrations/cuvuk.svg" alt="" width="230" height="230" />
+            <figure class="cw-holo-panel">
+              <img src="/cuvuk/illustrations/cuvuk-wireframe.svg" :alt="tr ? 'Çuvuk’un devre çizgileriyle oluşturulmuş holografik tasviri' : 'Holographic illustration of Çuvuk with circuit traces'" width="460" height="440" />
+              <figcaption><span>ÇUVUK / VECTOR</span><span>{{ tr ? 'Holografik görünüm' : 'Holographic view' }}</span></figcaption>
+            </figure>
           </div>
           <section class="cw-section cw-about-universe">
             <h2>{{ tr ? 'Çuvuk’un Maceraları nedir?' : 'What is Çuvuk’s Adventures?' }}</h2>
