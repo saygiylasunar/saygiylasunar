@@ -1,5 +1,6 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import HomeView from '../views/HomeView.vue'
+import { cuvukArticles } from '../content/cuvukWiki.js'
 
 const LORAVOW_URL = 'https://loravow.com'
 
@@ -78,6 +79,9 @@ const router = createRouter({
         { path: ':subject/:chapter?', name: 'kpss-reader', component: () => import('../views/KpssReaderView.vue') },
       ],
     },
+
+    { path: '/cuvuk', name: 'cuvuk', component: () => import('../views/CuvukWikiView.vue'), meta: { seoKey: 'cuvuk', section: 'studio' } },
+    { path: `/cuvuk/:slug(${cuvukArticles.map(a => a.slug).join('|')})`, name: 'cuvuk-article', component: () => import('../views/CuvukWikiView.vue'), meta: { seoKey: 'cuvuk', section: 'studio' } },
 
     { path: '/:pathMatch(.*)*', name: 'not-found', component: () => import('../views/NotFoundView.vue'), meta: { seoKey: 'notFound', section: 'studio', noindex: true } },
   ],

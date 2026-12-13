@@ -1,5 +1,6 @@
 import { readFileSync, writeFileSync } from 'node:fs'
 import { oggLessons } from '../src/content/oggLessonsFull.js'
+import { cuvukArticles } from '../src/content/cuvukWiki.js'
 
 const siteUrl = 'https://saygiylasunar.com'
 const projects = JSON.parse(readFileSync(new URL('../src/content/projects.json', import.meta.url), 'utf8'))
@@ -14,6 +15,8 @@ const staticPaths = [
 
 const rows = [
   ...staticPaths.map((path) => ({ path })),
+  { path: '/cuvuk' },
+  ...cuvukArticles.map(a => ({ path: `/cuvuk/${a.slug}` })),
   ...services.map((item) => ({ path: `/services/${item.slug}` })),
   ...projects.map((item) => ({ path: `/projects/${item.slug}` })),
   ...blog
