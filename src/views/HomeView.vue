@@ -51,7 +51,7 @@
             <small>{{ cuvukArticles.length }} {{ locale === 'tr' ? 'ansiklopedi maddesi' : 'encyclopedia articles' }}</small>
           </div>
           <div class="home-cuvuk-art" aria-hidden="true">
-            <img class="home-cuvuk-character" src="/cuvuk/characters/cuvuk.svg" alt="" width="220" height="220" />
+            <img class="home-cuvuk-character" src="/cuvuk/illustrations/cuvuk.svg" alt="" width="220" height="220" />
             <img class="home-cuvuk-insignia" src="/cuvuk/kok.svg" alt="" width="68" height="82" />
           </div>
         </RouterLink>

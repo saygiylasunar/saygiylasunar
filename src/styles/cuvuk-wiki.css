@@ -151,3 +151,7 @@
 .cw-start-card p { color:var(--cw-muted); font-size:.88rem; line-height:1.5; }
 @media(max-width:620px) { .cw-universe-intro { grid-template-columns:minmax(0,1fr); } }
 @media(max-width:420px) { .cw-start-grid { grid-template-columns:1fr; } }
+
+/* Editorial mascot: original scalable Bézier artwork, distinct from the pixel character archive. */
+.cw-welcome-art { max-height:285px; filter:drop-shadow(0 10px 12px #14221c25); }
+.cw-brand img { padding:3px; }
